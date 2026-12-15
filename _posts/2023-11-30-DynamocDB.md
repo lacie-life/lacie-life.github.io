@@ -4,7 +4,7 @@ title: Amazon DynamoDB
 #   name: Life Zero
 #   link: https://github.com/lacie-life
 date:  2023-11-30 11:11:14 +0700
-categories: [Devops]
+categories: [DevOps]
 tags: [Tutorial]
 img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false

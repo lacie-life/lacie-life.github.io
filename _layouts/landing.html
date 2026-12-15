@@ -1,0 +1,57 @@
+---
+layout: page
+refactor: true
+---
+
+<div class="post-content landing">
+
+  <section class="landing-intro">
+    <h1 class="landing-name">{{ site.social.name }}</h1>
+    <p class="landing-role">PhD candidate in AI and Robotics · Intelligent Vehicle Perception Group, Sejong University, Seoul</p>
+    {{ content }}
+    <div class="landing-links">
+      <a href="mailto:{{ site.social.email }}"><i class="fas fa-envelope"></i> Email</a>
+      {% for c in site.data.contact %}
+        {% if c.type == 'scholar' %}<a href="{{ c.url }}"><i class="{{ c.icon }}"></i> Google Scholar</a>{% endif %}
+      {% endfor %}
+      <a href="https://github.com/{{ site.github.username }}"><i class="fab fa-github"></i> GitHub</a>
+      {% for c in site.data.contact %}
+        {% if c.type == 'linkedin' %}<a href="{{ c.url }}"><i class="{{ c.icon }}"></i> LinkedIn</a>{% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <h2>Research interests</h2>
+  <ul class="landing-interests">
+    <li>LiDAR-camera fusion and 3D object detection on embedded hardware</li>
+    <li>Mobile robot navigation: ROS 2 Navigation2, MPPI, human-aware navigation</li>
+    <li>3D scene graphs for scene understanding and language-grounded reasoning</li>
+    <li>Human-robot interaction</li>
+    <li>Multi-robot control under communication constraints</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="row project-grid">
+    {% assign featured = site.data.projects | where: 'featured', true %}
+    {% for p in featured %}
+      {% include project-card.html p=p %}
+    {% endfor %}
+  </div>
+  <p><a href="{{ '/projects/' | relative_url }}">All projects →</a></p>
+
+  <h2>Recent posts</h2>
+  <ul class="landing-recent">
+    {% assign recent = site.posts | where_exp: 'item', 'item.hidden != true' %}
+    {% for p in recent limit: 6 %}
+      <li>
+        <span class="text-muted">{{ p.date | date: '%Y-%m-%d' }}</span>
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+  <p>
+    <a href="{{ '/notes/' | relative_url }}">Study notes by series →</a> &nbsp;·&nbsp;
+    <a href="{{ '/archives/' | relative_url }}">All posts →</a>
+  </p>
+
+</div>

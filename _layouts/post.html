@@ -79,6 +79,15 @@ tail_includes:
 
 </div> <!-- .post-meta -->
 
+{% include series-lookup.html path=page.path %}
+{% if series_hit and series_hit.source != "" %}
+<blockquote class="prompt-info series-source">
+  <p><strong>Study notes, {{ series_hit.title }}.</strong>
+  {{ series_hit.source | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+  <a href="{{ '/notes/' | relative_url }}">All notes</a></p>
+</blockquote>
+{% endif %}
+
 <div class="post-content">
   {{ content }}
 </div>

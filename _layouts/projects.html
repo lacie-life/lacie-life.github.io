@@ -1,0 +1,12 @@
+---
+layout: page
+---
+
+<p>Small, reproducible projects: each one has a public repository with step-by-step tags and a write-up that explains the results.</p>
+
+<div class="row project-grid">
+  {% assign projects = site.data.projects | sort: 'year' | reverse %}
+  {% for p in projects %}
+    {% include project-card.html p=p %}
+  {% endfor %}
+</div>

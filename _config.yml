@@ -18,12 +18,12 @@ timezone: Asia/Ho_Chi_Minh
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Life Zero Blog # the main title
+title: Truong Son Nguyen # the main title
 
-tagline: Life is hard but it's fair # it will display as the sub-title
+tagline: PhD candidate in AI & Robotics · perception, navigation, scene understanding # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  Robotics enthusiast with a strong background in Computer Vision and Electrical Engineering, complemented by a minor in Computer Science. Experienced in research and development of UAVs, Robotics, and IoT embedded systems.
+  Truong Son Nguyen, PhD candidate in AI and Robotics at Sejong University. LiDAR-camera perception, mobile robot navigation, 3D scene graphs and human-robot interaction; project write-ups and study notes.
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
 url: "https://lacie-life.github.io"
@@ -37,7 +37,7 @@ linkedin:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Life Zero
+  name: Truong Son Nguyen
   email: truongsonlifezero@gmail.com # change to your email address
   links:
     # The first element serves as the copyright owner's link
@@ -112,7 +112,7 @@ assets:
 pwa:
   enabled: true # the option for PWA feature
 
-paginate: 10
+# paginate is not used: the home page is a landing page, the full post list is in Archives
 
 # ------------ The following options are not recommended to be modified ------------------
 

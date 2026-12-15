@@ -1,0 +1,9 @@
+# Projects shown on the home page (featured: true) and on the Projects tab.
+- title: Tactile edge AI on FPGA
+  summary: "A 3-axis tactile sensor stream classified by a multiplier-free reservoir and an int8 readout, written in Verilog and verified bit-exact against Python, step by step on WSL2 with open-source tools."
+  image: /assets/img/post_assest/tactile-fpga/tactile-fpga-s1_signals.png
+  tags: [FPGA, Verilog, Reservoir computing, Tactile sensing]
+  code: https://github.com/lacie-life/tactile-fpga-example
+  post: /posts/Tactile-Edge-AI-FPGA/
+  year: 2026
+  featured: true

@@ -1,0 +1,8 @@
+{%- comment -%} Sets `series_hit` to the entry of _data/series.yml whose `match` is in include.path {%- endcomment -%}
+{%- assign series_hit = nil -%}
+{%- for s in site.data.series -%}
+  {%- for m in s.match -%}
+    {%- if include.path contains m -%}{%- assign series_hit = s -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if series_hit -%}{%- break -%}{%- endif -%}
+{%- endfor -%}

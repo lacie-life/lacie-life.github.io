@@ -1,0 +1,29 @@
+---
+layout: page
+---
+
+<p>Study notes I wrote while following university courses and books. They summarise other people's material:
+each series names its source, and the original course or book is what should be cited.
+Project write-ups are under <a href="{{ '/projects/' | relative_url }}">Projects</a>;
+every post is listed by date in <a href="{{ '/archives/' | relative_url }}">Archives</a>.</p>
+
+{% for s in site.data.series %}
+  {% assign items = '' | split: '' %}
+  {% for p in site.posts %}
+    {% for m in s.match %}
+      {% if p.path contains m %}{% assign items = items | push: p %}{% break %}{% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% if items.size > 0 %}
+    {% assign items = items | sort: 'date' %}
+    <h2 id="{{ s.title | slugify }}">{{ s.title }} <span class="text-muted fs-6">· {{ items.size }} posts</span></h2>
+    {% if s.source != "" %}
+      <p class="series-source text-muted">{{ s.source | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+    <ol class="series-list">
+      {% for p in items %}
+        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ol>
+  {% endif %}
+{% endfor %}

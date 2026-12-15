@@ -1,0 +1,51 @@
+# Study-note series. A post belongs to a series when its file name contains `match`.
+# `source` is shown on the Notes page and in a box at the top of every post of the series.
+# Leave `source` empty to show no attribution box.
+
+- title: Visual Odometry and Visual Algorithms
+  match: ["-VO-VIO-"]
+  source: "Lecture notes on *Vision Algorithms for Mobile Robotics* (Prof. Davide Scaramuzza, University of Zurich). Figures and part of the text come from the course material."
+
+- title: Computer Vision Fundamentals (Multiple View Geometry)
+  match: ["-Computer-Vision-Fundamental"]
+  source: "Lecture notes on *Multiple View Geometry* (Prof. Daniel Cremers, TU Munich). Figures and part of the text come from the course material."
+
+- title: Machine Learning for 3D Geometry
+  match: ["-ML-for-3D-Geometry-"]
+  source: "Lecture notes on *Machine Learning for 3D Geometry* (Prof. Angela Dai, TU Munich). Figures and part of the text come from the course material."
+
+- title: 3D Deep Learning with PyTorch3D
+  match: ["-3D-DL-"]
+  source: "Reading notes on *3D Deep Learning with Python* (Packt). Text, figures and code are adapted from the book."   # TO CONFIRM
+
+- title: Reinforcement Learning for Beginners
+  match: ["-RL-Beginner-"]
+  source: "Reading notes on Maxim Lapan, *Deep Reinforcement Learning Hands-On* (Packt). Text, figures and code are adapted from the book."
+
+- title: Natural Language Processing
+  match: ["-NLP-Tutorial"]
+  source: ""   # TO CONFIRM: book or course these notes follow
+
+- title: Explainable AI
+  match: ["-XAI-"]
+  source: "Reading notes on Aditya Bhattacharya, *Applied Machine Learning Explainability Techniques* (Packt). Text and figures are adapted from the book."   # TO CONFIRM
+
+- title: Computational Thinking
+  match: ["-CS-"]
+  source: "Reading notes on *Applied Computational Thinking with Python* (Packt). Text and examples are adapted from the book."   # TO CONFIRM
+
+- title: Machine Learning, a Simple View
+  match: ["-Machine-Learning-Simple-View-"]
+  source: "Adapted from Adam Geitgey's article series *Machine Learning is Fun!*."
+
+- title: Paper Notes
+  match: ["-Paper-Note"]
+  source: ""
+
+- title: Project Management Handbook
+  match: ["-Project-Management"]
+  source: ""   # TO CONFIRM
+
+- title: DevOps
+  match: ["-DevOps-", "-DepOps-"]
+  source: ""   # TO CONFIRM
