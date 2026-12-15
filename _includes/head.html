@@ -19,7 +19,13 @@
     {% assign img = page.image.path | default: page.image %}
 
     {% unless img contains '://' %}
-      {% assign img_path = page.img_path | append: '/' | append: img | replace: '//', '/' %}
+      {% assign img_first = img | slice: 0 %}
+      {% if img_first == '/' %}
+        <!-- site-absolute path: do not prepend img_path -->
+        {% assign img_path = img %}
+      {% else %}
+        {% assign img_path = page.img_path | append: '/' | append: img | replace: '//', '/' %}
+      {% endif %}
       {% capture target %}"{{ img | absolute_url }}"{% endcapture %}
 
       {% if site.img_cdn contains '//' %}
