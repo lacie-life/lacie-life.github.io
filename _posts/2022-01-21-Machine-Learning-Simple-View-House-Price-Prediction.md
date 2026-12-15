@@ -43,11 +43,11 @@ So you write down every time someone sells a house in your city for 3 months. Fo
 
 |Bedrooms	|Sq. feet	|Neighborhood |Sale price |
 |-----------|-----------|-------------|---------|
-|3  |2000	|Times City	|$250,000|
-|2	|800	|Royal City	|$300,000|
-|2	|850	|Times City	|$150,000|
-|1	|550	|Times City	|$78,000|
-|4	|2000	|Linh Dam	|$150,000|
+|3  |2000	|Times City	|<span>$</span>250,000|
+|2	|800	|Royal City	|<span>$</span>300,000|
+|2	|850	|Times City	|<span>$</span>150,000|
+|1	|550	|Times City	|<span>$</span>78,000|
+|4	|2000	|Linh Dam	|<span>$</span>150,000|
 
 Using that training data, we want to create a program that can estimate how much any other house in your area is worth:
 
@@ -183,15 +183,15 @@ Run every house you know about through your function and see how far off the fun
 
 |Bedrooms	|Sq. feet	|Neighborhood |Sale price | My Guess|
 |-----------|-----------|-------------|---------|-----------|
-|3  |2000	|Times City	|$250,000| $178,000|
-|2	|800	|Royal City	|$300,000| $371,000|
-|2	|850	|Times City	|$150,000| $148,000|
-|1	|550	|Times City	|$78,000| $101,000|
-|4	|2000	|Linh Dam	|$150,000| $121,000|
+|3  |2000	|Times City	|<span>$</span>250,000| <span>$</span>178,000|
+|2	|800	|Royal City	|<span>$</span>300,000| <span>$</span>371,000|
+|2	|850	|Times City	|<span>$</span>150,000| <span>$</span>148,000|
+|1	|550	|Times City	|<span>$</span>78,000| <span>$</span>101,000|
+|4	|2000	|Linh Dam	|<span>$</span>150,000| <span>$</span>121,000|
 
-For example, if the first house really sold for $250,000, but your function guessed it sold for $178,000, you are off by $72,000 for that single house.
+For example, if the first house really sold for <span>$</span>250,000, but your function guessed it sold for <span>$</span>178,000, you are off by <span>$</span>72,000 for that single house.
 
-Now add up the squared amount you are off for each house you have in your data set. Let’s say that you had 500 home sales in your data set and the square of how much your function was off for each house was a grand total of $86,123,373. That’s how “wrong” your function currently is.
+Now add up the squared amount you are off for each house you have in your data set. Let’s say that you had 500 home sales in your data set and the square of how much your function was off for each house was a grand total of <span>$</span>86,123,373. That’s how “wrong” your function currently is.
 
 Now, take that sum total and divide it by 500 to get an average of how far off you are for each house. Call this average error amount the cost of your function.
 

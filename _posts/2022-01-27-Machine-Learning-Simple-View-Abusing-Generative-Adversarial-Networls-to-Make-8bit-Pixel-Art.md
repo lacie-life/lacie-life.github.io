@@ -57,7 +57,7 @@ If you look forward 20–30 years and squint, you can already imagine a world wh
 
 ![Fig.6](https://images.viblo.asia/b34f60b5-a672-4420-81dc-f31a650ccd7d.png)
 
-The video game industry is the first area of entertainment to start seriously experimenting with using AI to generate raw content. Aside from the obvious Venn diagram overlap between computer gaming and machine learning engineers, there’s a huge cost incentive to invest in video game development automation given the $300+ million budgets of modern AAA video games.
+The video game industry is the first area of entertainment to start seriously experimenting with using AI to generate raw content. Aside from the obvious Venn diagram overlap between computer gaming and machine learning engineers, there’s a huge cost incentive to invest in video game development automation given the <span>$</span>300+ million budgets of modern AAA video games.
 
 We are still in the earliest days of machine-learning-based generative models and their practical uses are currently pretty narrow, but they are a lot of fun to play around with. Let’s see what we can do with one.
 

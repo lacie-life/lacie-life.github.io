@@ -83,7 +83,18 @@
         displayMath: [
           ['$$', '$$'],
           ['\\[', '\\]']
-        ]
+        ],
+        /* \begin{equation} ... \end{equation} is numbered, \label / \eqref work */
+        tags: 'ams',
+        processEscapes: true
+      },
+      chtml: {
+        /* scale math slightly down so it matches the body font */
+        scale: 0.95
+      },
+      options: {
+        /* never typeset inside code */
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
       }
     };
   </script>
