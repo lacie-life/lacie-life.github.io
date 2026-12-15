@@ -16,7 +16,7 @@
 
 - title: 3D Deep Learning with PyTorch3D
   match: ["-3D-DL-"]
-  source: "Reading notes on *3D Deep Learning with Python* (Packt). Text, figures and code are adapted from the book."   # TO CONFIRM
+  source: "Reading notes on Xudong Ma, Vishakh Hegde, Lilit Yolyan, *3D Deep Learning with Python* (Packt, 2022). Text, figures and code are adapted from the book."
 
 - title: Reinforcement Learning for Beginners
   match: ["-RL-Beginner-"]
@@ -24,15 +24,15 @@
 
 - title: Natural Language Processing
   match: ["-NLP-Tutorial"]
-  source: ""   # TO CONFIRM: book or course these notes follow
+  source: ""   # no source identified yet
 
 - title: Explainable AI
   match: ["-XAI-"]
-  source: "Reading notes on Aditya Bhattacharya, *Applied Machine Learning Explainability Techniques* (Packt). Text and figures are adapted from the book."   # TO CONFIRM
+  source: "Reading notes on Aditya Bhattacharya, *Applied Machine Learning Explainability Techniques* (Packt, 2022). Text and figures are adapted from the book."
 
 - title: Computational Thinking
   match: ["-CS-"]
-  source: "Reading notes on *Applied Computational Thinking with Python* (Packt). Text and examples are adapted from the book."   # TO CONFIRM
+  source: "Reading notes on Sofía De Jesús, Dayrene Martinez, *Applied Computational Thinking with Python* (Packt, 2020). Text and examples are adapted from the book."
 
 - title: Machine Learning, a Simple View
   match: ["-Machine-Learning-Simple-View-"]
@@ -44,8 +44,8 @@
 
 - title: Project Management Handbook
   match: ["-Project-Management"]
-  source: ""   # TO CONFIRM
+  source: "Reading notes on a project-management book published by Packt. Text is adapted from the book."
 
 - title: DevOps
   match: ["-DevOps-", "-DepOps-"]
-  source: ""   # TO CONFIRM
+  source: ""   # no source identified yet
