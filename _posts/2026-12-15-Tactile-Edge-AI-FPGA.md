@@ -50,7 +50,7 @@ flowchart LR
 | 8 | Parallel vs. time-multiplexed | both bit-exact; TDM uses 16.7× fewer LUTs |
 | 9 | Whole chain in RTL | labels and features == golden, 0.944 on 360 windows |
 
-Everything below is reproducible: each section matches one tagged commit of the companion repository [tactile-fpga-guide](https://github.com/lacie-life/tactile-fpga-guide), and every number in the tables was printed by the scripts in that repository when I ran them for this post.
+Everything below is reproducible: each section matches one tagged commit of the companion repository [tactile-fpga-example](https://github.com/lacie-life/tactile-fpga-example), and every number in the tables was printed by the scripts in that repository when I ran them for this post.
 
 > **All data in this post is SIMULATED** (`src/tactile_data.py`: 8 materials, press then slide, randomised speed, force, direction, gain and noise). The numbers are useful to understand mechanisms and to compare design options. They are not measurements on a real sensor.
 {: .prompt-warning }
@@ -69,8 +69,8 @@ Everything runs on Ubuntu inside WSL2. No board is needed.
 | Python (numpy, matplotlib, scikit-learn) | Data generation, analyses, bit-exact golden models, ridge readouts |
 
 ```bash
-git clone https://github.com/lacie-life/tactile-fpga-guide.git
-cd tactile-fpga-guide
+git clone https://github.com/lacie-life/tactile-fpga-example.git
+cd tactile-fpga-example
 ./setup.sh      # once: apt (iverilog, verilator, yosys, gtkwave) + .venv (numpy, matplotlib, scikit-learn, cocotb)
 make all        # every step; or make step1 ... make step9
 ```
@@ -109,7 +109,7 @@ git checkout step-01
 make step1      # -> figs/s1_signals.png
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-01>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-01>
 
 **Read alongside:**
 - J. A. Fishel, G. E. Loeb, "Bayesian Exploration for Intelligent Identification of Textures", *Frontiers in Neurorobotics* 6:4, 2012. [doi:10.3389/fnbot.2012.00004](https://doi.org/10.3389/fnbot.2012.00004). Fine textures only become distinguishable when the finger slides and the surface makes it vibrate; the paper describes textures by traction, roughness and fineness. This is the basis for the "press, then slide" model and for $f = v/\lambda$.
@@ -139,7 +139,7 @@ git checkout step-02
 make step2
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-02>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-02>
 
 **Read alongside:**
 - B. Jacob et al., "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference", CVPR 2018, pp. 2704–2713. [doi:10.1109/CVPR.2018.00286](https://doi.org/10.1109/CVPR.2018.00286). Integer-only inference: how to choose scales and why accumulators must be wider than the operands.
@@ -208,7 +208,7 @@ make wave       # then: gtkwave build/neuron.vcd
 > Notes from running this on Ubuntu 22.04: Icarus 11 does not print the final `$finish` line that Icarus 12 prints, so the script searches for the `PASS`/`FAIL` line instead of taking a fixed line. If ROS is installed, its `PYTHONPATH` makes pytest (used inside cocotb) load ROS plugins and crash, so `tb/cocotb/Makefile` sets `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1`.
 {: .prompt-info }
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-03>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-03>
 
 **Read alongside:**
 - H. Jaeger, M. Lukoševičius, D. Popovici, U. Siewert, "Optimization and applications of echo state networks with leaky-integrator neurons", *Neural Networks* 20(3):335–352, 2007. [doi:10.1016/j.neunet.2007.04.016](https://doi.org/10.1016/j.neunet.2007.04.016). Leaky-integrator neurons, where the leak rate sets the time scale of the reservoir; the section on basic mathematical properties is the theory behind this step.
@@ -252,7 +252,7 @@ git checkout step-04
 make step4      # 15 configurations x 3 seeds, ~1 min
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-04>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-04>
 
 **Read alongside:**
 - H. Jaeger, "The 'echo state' approach to analysing and training recurrent neural networks", GMD Report 148, 2001 (open access). Defines the ESN and the echo state property: with $\rho < 1$ the state gradually forgets old inputs; only the readout is trained.
@@ -303,7 +303,7 @@ git checkout step-05
 make step5
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-05>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-05>
 
 **Read alongside:**
 - B. Jacob et al., CVPR 2018. [doi:10.1109/CVPR.2018.00286](https://doi.org/10.1109/CVPR.2018.00286). The section on affine quantisation and zero-points.
@@ -354,7 +354,7 @@ git checkout step-06
 make step6      # -> figs/s6_lif_transfer.png + tick-by-tick RTL check
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-06>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-06>
 
 **Read alongside:**
 - W. Maass, T. Natschläger, H. Markram, "Real-Time Computing Without Stable States: A New Framework for Neural Computation Based on Perturbations", *Neural Computation* 14(11):2531–2560, 2002. [doi:10.1162/089976602760407955](https://doi.org/10.1162/089976602760407955). The Liquid State Machine, a reservoir made of spiking neurons: the bridge between step 4 and this step.
@@ -398,7 +398,7 @@ git checkout step-07
 make step7
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-07>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-07>
 
 **Read alongside:**
 - R. P. N. Rao, D. H. Ballard, "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects", *Nature Neuroscience* 2(1):79–87, 1999. The original idea: higher levels predict, lower levels send back the error.
@@ -452,7 +452,7 @@ git checkout step-08
 make step8      # simulate both architectures + Yosys (1-2 min)
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-08>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-08>
 
 **Read alongside:**
 - K. Honda, H. Tamukoh, "A Hardware-Oriented Echo State Network and its FPGA Implementation", *J. Robotics, Networking and Artificial Life* 7(1):58–62, 2020. [doi:10.2991/jrnal.k.200512.012](https://doi.org/10.2991/jrnal.k.200512.012). An ESN on FPGA with fixed-point arithmetic and quantised weights.
@@ -504,7 +504,7 @@ make step9 S9="--n 360"     # Icarus, all 360 windows (~24 min on my machine)
 make step9-synth            # + Yosys on the whole core
 ```
 
-Code for this step: <https://github.com/lacie-life/tactile-fpga-guide/tree/step-09>
+Code for this step: <https://github.com/lacie-life/tactile-fpga-example/tree/step-09>
 
 **Read alongside:**
 - P. Antonik et al., "FPGA implementation of reservoir computing with online learning", Benelearn 2015. The natural next step: train the readout on the FPGA itself, so it can adapt when conditions change.
