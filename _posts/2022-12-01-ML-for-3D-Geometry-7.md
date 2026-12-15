@@ -21,7 +21,7 @@ Applications: virtual furniture rearrangement; robots grabbing objects; both nee
 2. Object detection (Bounding boxes)
 3. Instance segmentation (Geometry -> Instance mapping)
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/instance-segmentation.png?raw=true)
+![Fig.1](/assets/img/post_assest/instance-segmentation.png)
 
 
 ## 3D Object Detection (Bounding Boxes)
@@ -33,7 +33,7 @@ Let's see what works well in 2D first.
 
 Prespecified anchor boxes, find out for each: how likely is it that this covers an object => proposed bounding boxes
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mask-r-cnn.png?raw=true)
+![Fig.2](/assets/img/post_assest/mask-r-cnn.jpg)
 
 Propose bounding boxes -> Refine bounding boxes -> generate object masks.
 
@@ -46,7 +46,7 @@ Propose bounding boxes -> Refine bounding boxes -> generate object masks.
 ## First Approaches: exploit spatial separation
 Example [Liu et al. ’19] : U-Net style first, semantic segmentation, finally clustering. Clustering assumes good spatial separation.
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/chair-semantic-segmentation.png?raw=true)
+![Fig.3](/assets/img/post_assest/chair-semantic-segmentation.png)
 
 Not working well if objects are close together (multiple chairs = one chair). Inverse problem as well: 2 parts of the same chair but with one part inbetween missing from the scan => 2 different clusters.
 
@@ -63,7 +63,7 @@ Hallucinate missing geometry patterns ("to get better priors"), in order to impr
 
 Architecture: Encoder-Decoder structure (for details see slides).
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/reveal-net.png?raw=true)
+![Fig.4](/assets/img/post_assest/reveal-net.png)
 
 ## Summary: Top-down, anchor-based (Mask-R-CNN-style) approaches
 #### Challenges
@@ -94,7 +94,7 @@ Related to Hough transform (which is usually used to find lines). Instead of lin
 5. Shared PointNet processes vote cluster (predict objectness, bounding box params, class category)
 6. "3D non-max suppression": filter out near-duplicate bounding boxes
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/VoteNet.png?raw=true)
+![Fig.5](/assets/img/post_assest/VoteNet.png)
 
 This is a leading conceptual approach for detecting objects.
 
@@ -107,7 +107,7 @@ Similar to VoteNet, but now also get *instance segmentation* out. Works on Point
 3. Object generation
 4. again, non-max suppression postprocesssing
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-mpa.png?raw=true)
+![Fig.6](/assets/img/post_assest/3d-mpa.png)
 
 #### Probabilistic Embeddings for Point Cloud Instance Segmentation [Zhang and Wonka ’21]
 (for point cloud instance segmentation)
@@ -132,5 +132,5 @@ Start with synthetic priors of what e.g. chairs/tables/beds look like and how th
 3. Prior decoder (recall: shape should be linear combination of part priors)
 4. Refine priors => complete part decomposition
 
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/parts-of-tables.png?raw=true)
+![Fig.7](/assets/img/post_assest/parts-of-tables.png)
 

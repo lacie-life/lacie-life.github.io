@@ -21,7 +21,7 @@ render_with_liquid: false
 
 ### Problem formulation
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/twoView.png?raw=true)
+![Fig.1](/assets/img/post_assest/twoView.png)
 
 two problems: estimate 3d coordinates of known points; estimate camera motion. Chicken-egg problem!
 Approach:
@@ -180,7 +180,7 @@ $$\sum_{j=1}^n ||\tilde{x}^j_1 - \pi_1(X^j)||^2 + ||\tilde{x}^j_2 - \pi_2(X^j)||
 
 But this is essentially just a different parametrization of the above, and can also be expressed by a cost function.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/BundlerAdjustment.png?raw=true)
+![Fig.2](/assets/img/post_assest/BundlerAdjustment.png)
 
 ### Degenerate Configurations
 i.e. ones where the 8-point alg. provides no unique solution: Here all 8 points lie on a so-called "critical" 2D surface. Can be described by quadratic equations => *quadratic surfaces*. Mostly pathological, except for one case: all points lie on a 2D plane.

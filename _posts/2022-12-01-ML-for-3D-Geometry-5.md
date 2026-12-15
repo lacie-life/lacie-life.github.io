@@ -39,7 +39,7 @@ e.g. storing only the surface voxels with hashtable
 #### Submanifold sparse convolutions
 Avoid spreading sparse information to dense via convolution
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/submanifold-sparse.png?raw=true)
+![Fig.1](/assets/img/post_assest/submanifold-sparse.png)
 
 Submanifold sparse convolutions operate basically only close to the surface (details?)
 * memory-efficient; uses hashing
@@ -67,7 +67,7 @@ Put in multiple images from the same object, put them through CNN. Idea: maybe o
 
 Actually outperforms approaches with 3D inputs because of more training data. (Note: possibly only back then, not now)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mvcnn.png?raw=true)
+![Fig.2](/assets/img/post_assest/mvcnn.png)
 
 Another idea: use on point clouds by rendering point clouds as spheres
 
@@ -103,17 +103,17 @@ Similar definitions of discrete Laplacian on undirected graphs/triangular meshes
 #### Geodesic CNN
 Convolutions in local geodesic coordinate system
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/geodesic.png?raw=true)
+![Fig.3](/assets/img/post_assest/geodesic.png)
 
 (Polar coordinates $\rho, \theta$)
 
 Apply filters to geodesic patches (to be rotation-invariant: apply several rotated variants of the filter. Otherwise the choice of $\theta=0$ is arbitrary)
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/geodesic-CNN.png?raw=true)
+![Fig.4](/assets/img/post_assest/geodesic-CNN.png)
 
 Then one can define Convolutional networks with these geodesic convolutions [Masci et al. '15]
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/geodesic-CNN-full-network.png?raw=true)
+![Fig.5](/assets/img/post_assest/geodesic-CNN-full-network.png)
 
 Computing this in practice: not trivial, but possible: uses a marching-like procedure that needs a triangular mesh. One needs to choose the radius of geodesic patches (compare with the kernel size).
 
@@ -132,7 +132,7 @@ CNN for triangle meshes: conv. and pooling defined on edge
 - convolution applied to edge feature + 4 neighbors
 - pooling: edge collapse
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/MeshCNN.png?raw=true)
+![Fig.6](/assets/img/post_assest/MeshCNN.png)
 ![[MeshCNN.png]]
 
 Can perform reasonably well for part segmentation.
@@ -147,7 +147,7 @@ Constructs a mesh from a 3D scan.
 -> dual graph (where each vertex corresponds to a mesh face, and an edge means that two faces are adjacent) -> output mesh.
 (see slides)
 
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/scan2mesh.png?raw=true)
+![Fig.7](/assets/img/post_assest/scan2mesh.png)
 
 
 Difficulty: how to define loss? combine: be close to a ground-truth mesh (not very flexible), be close to the correct surface (can have weird artifacts in mesh: e.g. self intersections)

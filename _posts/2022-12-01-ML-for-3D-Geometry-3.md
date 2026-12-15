@@ -33,7 +33,7 @@ Architecture:
 5. Max pooling (they argue: important that it's a symmetric operation, since the input set is unordered)
 6. More MLPs -> final output
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/point-net.png?raw=true)
+![Fig.1](/assets/img/post_assest/point-net.png)
 
 Question: How does this relate to the architecture in Ex. 2? Is it really the same?
 
@@ -67,7 +67,7 @@ More advanced options:
 #### PointNet for part segmentation [Qi et al. ’17]
 Different part segmentation head (concat each of the point features from before the pooling with the global feature obtained from the pooling. Put resulting nx1088 data through shared MLPs to get output scores nxm - n points, m classes)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/pointnet-part-segmentation.png?raw=true)
+![Fig.2](/assets/img/post_assest/pointnet-part-segmentation.png)
 
 #### StructureNet [Mo et al. ’19]
 Take into account part hierarchy.
@@ -76,7 +76,7 @@ Encode relationships between neighboring segments via a graph that encodes objec
 
 (details -> slides)
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/structure-net.png?raw=true)
+![Fig.3](/assets/img/post_assest/structure-net.png)
 
 #### Excursion: Graph NNs
 
@@ -86,7 +86,7 @@ Goal: find *most consistent* segmentation accross whole collection of shapes, wi
 #### Feature-based approach [Sidi et al. '11]
 Segment per object; find similar parts accross objects (clustering) -> end result is a part segmentation of whole collection.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/descriptor-space-co-segmentation.png?raw=true)
+![Fig.4](/assets/img/post_assest/descriptor-space-co-segmentation.png)
 
 Drawback: uses handcrafted features.
 
@@ -108,7 +108,7 @@ System queries human "oracle", minimally. For example:
 
 Goal: human should do as little work as possible.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/human-in-the-loop.png?raw=true)
+![Fig.4](/assets/img/post_assest/human-in-the-loop.png)
 
 #### Active Part Segmentation Learning
 - first: human annotates some shapes

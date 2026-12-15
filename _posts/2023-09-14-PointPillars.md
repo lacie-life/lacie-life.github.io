@@ -52,7 +52,7 @@ pseudo-image into high-level representation;
 
 (3) A detection head that detects and regresses 3D boxes.
 
-![Network overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-6-1.png?raw=true)
+![Network overview](/assets/img/post_assest/paper-note-6-1.png)
 
 ## 2.1. Pointcloud to Pseudo-Image
 
@@ -137,11 +137,11 @@ together to create 6C features for the detection head.
 We use the same loss function as SECOND.  Ground truth boxes and anchors are defined by
 $(x, y, z, w, l, h, θ)$. The localization regression residuals between ground truth and anchors are defined by:
 
-![Network overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-6-2.png?raw=true)
+![Network overview](/assets/img/post_assest/paper-note-6-2.png)
 
 where $x^{gt}$ and $x^a$ are respectively the ground truth and anchor boxes and $d^a = \sqrt{ (w^a)^2 + (l^a)^2}$. The total localization loss is
 
-![Network overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-6-3.png?raw=true)
+![Network overview](/assets/img/post_assest/paper-note-6-3.png)
 
 
 Since the angle localization loss cannot distinguish
@@ -151,7 +151,7 @@ to learn the heading.
 
 For the object classification loss, we use thye focal loss:
 
-![Network overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-6-5.png?raw=true)
+![Network overview](/assets/img/post_assest/paper-note-6-5.png)
 
 
 where $p^a$
@@ -159,7 +159,7 @@ is the class probability of an anchor. We use the
 original paper settings of $α = 0.25$ and $γ = 2$. The total
 loss is therefore:
 
-![Network overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-6-6.png?raw=true)
+![Network overview](/assets/img/post_assest/paper-note-6-6.png)
 
 
 where Npos is the number of positive anchors and $β_{loc} = 2$, $β_{cls} = 1$, and $β_{dir} = 0.2$.

@@ -24,7 +24,7 @@ based on the frequency of words in the text,
 without considering the order or context of the
 words.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-1.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-1.png)
 
 Example:
 
@@ -106,11 +106,11 @@ print("BoW Matrix: \n", X_array)
 ```
 Output:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-2.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-2.png)
 
 ## TF-IDF for Feature Extraction
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-3.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-3.png)
 
 TF-IDF is a commonly used technique in Natural
 Language Processing (NLP) to evaluate the
@@ -125,14 +125,14 @@ as the ratio of the number of times a word appears
 in a document to the total number of words in the
 document.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-4.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-4.png)
 
 - <b> Inverse document frequency (IDF): </b> Inverse document frequency measures the
 importance of the word in the corpus. It measures
 how common a particular word is across all the
 documents in the corpus.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-5.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-5.png)
 
 - <b> TF-IDF Score: </b> The TF-IDF score for a term in a document is
 calculated by multiplying its TF and IDF values. This
@@ -141,7 +141,7 @@ context of the document and across the entire
 corpus. Terms with higher TF-IDF scores are
 considered more significant.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-6.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-6.png)
 
 Example:
 
@@ -196,4 +196,4 @@ print("TF-IDF Matrix:\n",tf_idf_matrix.toarray())
 
 Output:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-2-7.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-2-7.png)

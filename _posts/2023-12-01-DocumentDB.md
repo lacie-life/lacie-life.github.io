@@ -36,7 +36,7 @@ The following are some high-level features of Amazon DocumentDB:
 
 A cluster consists of 0 to 16 instances and a cluster storage volume that manages the data for those instances. All writes are done through the primary instance. All instances (primary and replicas) support reads. The cluster's data is stored in the cluster volume with copies in three different Availability Zones.
 
-   ![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/how-it-works-01c.png?raw=true)
+   ![image](/assets/img/post_assest/how-it-works-01c.png)
 
 ## Instances
 
@@ -59,7 +59,7 @@ AWS Cloud computing resources are housed in highly available data center facilit
 
 Each AWS Region is designed to be completely isolated from the other AWS Regions. Within each are multiple Availability Zones. By launching your nodes in different Availability Zones, you can achieve the greatest possible fault tolerance. The following diagram shows a high-level view of how AWS Regions and Availability Zones work.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/docdb-regions-and-azs.png?raw=true)
+![image](/assets/img/post_assest/docdb-regions-and-azs.png)
 
 ### Availability Zones
 
@@ -122,7 +122,7 @@ Instances serve one of two roles:
 
 The following diagram illustrates the relationship between the cluster volume, the primary instance, and replicas in an Amazon DocumentDB cluster:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/docdb-endpoint-types.png?raw=true)
+![image](/assets/img/post_assest/docdb-endpoint-types.png)
 
 
 Cluster instances do not need to be of the same instance class, and they can be provisioned and terminated as desired. This architecture lets you scale your cluster’s compute capacity independently of its storage.

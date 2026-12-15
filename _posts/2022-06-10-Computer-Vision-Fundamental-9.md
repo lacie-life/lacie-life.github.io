@@ -48,11 +48,11 @@ Choosing $\lambda$ comes down to: how much do you trust your prior assumptions a
 
 Since the error functional is convex, we can get a unique solution. The descent methods from the next section will converge towards a smoothed image which is the minimizer.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lena-smoothed.png?raw=true)
+![Fig.1](/assets/img/post_assest/lena-smoothed.png)
 
 To allow edges to be not smoothed too much: don't square the gradient penalty. Intuitively, little variations are still smoothed out, but "semantically important information" (e.g. outline of hat) survive.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lena-smoothed-L1.png?raw=true)
+![Fig.2](/assets/img/post_assest/lena-smoothed-L1.png)
 
 A powerful algorithm: Perona-Malik Algorithm (Perona & Malik, 1990) for discontinuity-preserving smoothing (smoothes image, but preserves details). This was PDE-based, but formulated as variational method in Rudin, Osher & Fatemi 1992.
 

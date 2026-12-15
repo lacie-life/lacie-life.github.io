@@ -109,7 +109,7 @@ So, you can see the similarity between actions and observations,
 and that is how they have been represented in Gym’s classes. Let’s
 look at a class diagram:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-3-1.png?raw=true)
+![image](/assets/img/post_assest/rl/part-3-1.png)
 
 The basic abstract <b> Space </b> class includes one property and three
 methods that are relevant to us:
@@ -297,7 +297,7 @@ Here, we have imported the    gymnasium    package and created an environment ca
 
 The trickiness is that this stick tends to fall right or left and you need to balance it by moving the platform to the right or left at every step.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-3-2.png?raw=true)
+![image](/assets/img/post_assest/rl/part-3-2.png)
 
 The observation of this environment is four floating-point numbers containing information about the x coordinate of the stick’s center of mass, its speed, its angle to the platform, and its angular speed.   Of course, by applying some math and physics knowledge, it won’t be complicated to convert these numbers into actions when we need to balance the stick, but our problem is different – how do we learn how to balance this system    without     knowing    the exact meaning of the observed numbers and only by getting the reward?   The reward in this environment is 1, and it is given on every time step.   The episode continues until the stick falls, so to get a more accumulated reward, we need to balance the platform in a way to avoid the stick falling.
 

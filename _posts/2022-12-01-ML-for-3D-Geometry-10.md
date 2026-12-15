@@ -34,7 +34,7 @@ Problem usually: if you train on tables and chairs then want to reconstruct a be
 
 Input image -> depth estimation -> 2d spherical map (geometry outprojected into a sphere) -> inpaint spherical map image to fill in missing geometry -> backproject to 3d shape -> refine to get a final 3d shape
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/reconstruction-on-unseen-classes.png?raw=true)
+![Fig.1](/assets/img/post_assest/reconstruction-on-unseen-classes.png)
 
 #### Learning Category-Specific Mesh Reconstruction [Kanazawa et al. ‘18]
 
@@ -42,7 +42,7 @@ Input: lots of annotated images of one specific class (e.g. birds), but no 3d in
 
 (didn't get the details of the architecture)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/bird-mesh-reconstructed.png?raw=true)
+![Fig.2](/assets/img/post_assest/bird-mesh-reconstructed.png)
 
 
 #### Few-shot single image reconstruction [Wallace and Hariharan ‘19]
@@ -54,7 +54,7 @@ Architecture: encode image with 2d convolutions, prior shape with 3d convolution
 
 The limitation is of course that some categories have much diversity, and then the approach doesn't work as well.
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sofa-category-prior.png?raw=true)
+![Fig.3](/assets/img/post_assest/sofa-category-prior.png)
 
 
 ## Generalizing accross datasets
@@ -74,7 +74,7 @@ Use auxiliary task as weak supervisory signal: Aux. task is pose estimation from
 
 This matches what you want from a keypoint: Keypoints should be points that are identifiable from several views of the shape.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sofa-category-prior.png?raw=true)
+![Fig.4](/assets/img/post_assest/sofa-category-prior.png)
 
 
 #### Learning the Depths of Moving People [Li et al. ‘19]
@@ -84,7 +84,7 @@ Using the "mannquin challenge" dataset (2000 videos): people try to stand still 
 
 Goal at test time: also apply it to moving people, not just static people. To improve for this, also take into account a mask that shows where the humans are and a depth from flow estimation (obtained from having a video, not only a static image).
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mannequin-challenge.png?raw=true)
+![Fig.5](/assets/img/post_assest/mannequin-challenge.png)
 
 
 #### SG-NN: Self-supervised scan completion [Dai et al. ‘20]

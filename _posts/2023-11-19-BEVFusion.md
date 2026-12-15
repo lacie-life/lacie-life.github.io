@@ -22,7 +22,7 @@ process the RGB-D data with 2D CNNs. However, this LiDAR-to-camera projection in
 severe geometric distortion (see Figure 1a), which makes it less effective for geometric-oriented tasks,
 such as 3D object recognition.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-1.png)
 
 Recent sensor fusion methods follow the other direction. They augment the LiDAR point cloud with
 semantic labels, CNN features or virtual points from 2D images, and then apply an existing LiDAR-based detector to predict 3D bounding boxes. Although they have demonstrated
@@ -128,7 +128,7 @@ Define object query in 3D space and fuse with image features of 2D proposal
 
 ### 4. Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-2.png)
 
 1. Feature extraction using modality-specific encoder for given multi-modal inputs
 2. Convert multi-modal features to unified BEV representation
@@ -138,7 +138,7 @@ Define object query in 3D space and fuse with image features of 2D proposal
 
 #### 4.1. Unified Representation
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-3.png)
 
 <b> View Discrepancy </b>
 
@@ -165,9 +165,9 @@ Define object query in 3D space and fuse with image features of 2D proposal
 
 #### 4.2. Efficient Camera-to-BEV Transformation
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-4.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-5.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-5.png)
 
 - Camera-to-BEV conversion is very important because the depth corresponding to each pixel of the camera feature is inherently ambiguous.
 
@@ -271,7 +271,7 @@ We apply FPN to fuse multi-scale camera features to produce a feature map of 1/8
 
 #### 5.2. 3D object Detection
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-6.png)
 
 <b> Results </b>
 
@@ -288,7 +288,7 @@ We apply FPN to fuse multi-scale camera features to produce a feature map of 1/8
 
 #### 5.3. BEV Map Segmentation
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-7.png)
 
 <b> Results </b>
 
@@ -302,9 +302,9 @@ We apply FPN to fuse multi-scale camera features to produce a feature map of 1/8
 
 <b> Weather and Lighting </b>
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-8.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-9.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-9.png)
 
 - Table 3 analyzes the performance of BEVFusion under various weather conditions.
 - LiDAR-only models have difficulty detecting objects because heavy noise occurs in LiDAR sensors during rainy weather.
@@ -314,18 +314,18 @@ This shows how important geometric information extracted from LiDAR is when the 
 
 <b> Sizes and Distances </b>
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-10.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-10.png)
 
 
 <b> Sparser LiDARs </b>
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-11.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-11.png)
 
 <b> Ablation Studies </b>
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-12.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-12.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-9-13.png?raw=true)
+![image](/assets/img/post_assest/paper-note-9-13.png)
 
 ### 7. Conclusion
 

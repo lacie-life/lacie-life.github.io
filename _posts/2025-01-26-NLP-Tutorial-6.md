@@ -48,27 +48,27 @@ including search engines, chatbots, recommendation
 systems, and fraud detection, among others, making
 it a vital tool in the field of NLP.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-1.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-1.png)
 
 Example:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-2.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-2.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-3.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-3.png)
 
 ### Information Extraction Works
 
 There are many techniques involved in the process
 of information extraction.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-4.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-4.png)
 
 - Basic information extraction using named entity
 recognition (NER) with the spaCy library.
 
 General Pipeline of the Information Extraction Process
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-5.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-5.png)
 
 ## Information Retrieval
 
@@ -105,7 +105,7 @@ there are many other cases:
 relevant to the user’s information need and helps
 the user complete a task
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-6.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-6.png)
 
 ### Types of Information Retrieval Models
 
@@ -130,7 +130,7 @@ some unique approaches from other domains. Alternative IR models
 include fuzzy models, cluster models, and latent semantic indexing
 (LSI) models.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-7.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-7.png)
 
 ### Information Retrieval applications
 
@@ -202,12 +202,12 @@ summarization methods have the potential to be
 very helpful because more useful information can
 be read in a short time.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-8.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-8.png)
 
 There are broadly two different approaches that
 are used for text summarization:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-9.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-9.png)
 
 ### Extractive Summarization
 
@@ -216,7 +216,7 @@ from the original text and extract only those from
 the text. Those extracted sentences would be our
 summary.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-10.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-10.png)
 
 ### Abstractive Summarization
 
@@ -227,7 +227,7 @@ that were present. The sentences generated through
 abstractive summarization might not be present in
 the original text:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-11.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-11.png)
 
 
 ### Example TextRank Algorithm for Extractive Text Summarization
@@ -275,7 +275,7 @@ for sent in doc._.textrank.summary(limit_phrases=2, limit_sentences=2):
 
 Output:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-12.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-12.png)
 
 ### Abstractive Summarization Example
 
@@ -376,7 +376,7 @@ generation
 of
 output.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-6-14.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-6-14.png)
 
 Inputs and Outputs:
 

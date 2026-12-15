@@ -30,7 +30,7 @@ A formal method that predicts the degree of relevance of a document to a query.
 
 #### Basic Retrieval Process
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-1.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-1.png)
 
 ### Vector Space Model
 
@@ -51,13 +51,13 @@ independent </u> basis vectors.
 The <b> basis vectors </b> correspond to the dimensions or
 directions of the vector space.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-2.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-2.png)
 
 The Vector Space Model represents documents and terms as vectors in a multi-
 dimensional space. Each dimension corresponds to a unique term in the entire
 corpus of documents.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-3.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-3.png)
 
 #### How it works:
 
@@ -75,7 +75,7 @@ based against the vocabulary.
 
 Example: 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-4.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-4.png)
 
 Queries can be represented as vectors in the same way as
 documents:
@@ -84,7 +84,7 @@ Dog = [0, 0, 0, 1, 0]
 
 ### Document-Term Matrix
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-5.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-5.png)
 
 ### Similarity measures
 
@@ -104,7 +104,7 @@ returned.
 For two vectors d and d’ the cosine similarity between
 d and d’ is given by:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-6.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-6.png)
 
 Here d X d’ is the vector product of d and d’,
 calculated by multiplying corresponding frequencies
@@ -125,7 +125,7 @@ similarity to the query term.
 
 ### Cosine Similarity
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-7.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-7.png)
 
 ## VSM Variations
 
@@ -176,7 +176,7 @@ more important than common words
 
 The idf of word i is given by
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-8.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-8.png)
 
 Where N is the number of documents and n_i is
 the number that contain word i
@@ -192,7 +192,7 @@ vectors.
 
 Different variants of tf-idf are also used.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-4-9.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-4-9.png)
 
 
 

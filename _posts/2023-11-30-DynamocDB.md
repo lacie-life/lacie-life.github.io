@@ -26,7 +26,7 @@ In DynamoDB, tables, items, and attributes are the core components that you work
 - Items – Each table contains zero or more items. An item is a group of attributes that is uniquely identifiable among all of the other items. 
 - Attributes – Each item is composed of one or more attributes. An attribute is a fundamental data element, something that does not need to be broken down any further
 
-![Example Tables, Items, and Attributes](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/People.png?raw=true)
+![Example Tables, Items, and Attributes](/assets/img/post_assest/People.png)
 
 
 ## b. Primary Key
@@ -64,7 +64,7 @@ DynamoDB supports two kinds of indexes:
 
 Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes per table.
 
-![Secondary Indexes](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/GenreAlbumTitle.png?raw=true)
+![Secondary Indexes](/assets/img/post_assest/GenreAlbumTitle.png)
 
 ## d. DynamoDB Streams
 
@@ -80,7 +80,7 @@ Each stream record also contains the name of the table, the event timestamp, and
 
 You can use DynamoDB Streams together with AWS Lambda to create a trigger—code that executes automatically whenever an event of interest appears in a stream. For example, consider a Customers table that contains customer information for a company. Suppose that you want to send a "welcome" email to each new customer. You could enable a stream on that table, and then associate the stream with a Lambda function. The Lambda function would execute whenever a new stream record appears, but only process new items added to the Customers table. For any item that has an EmailAddress attribute, the Lambda function would invoke Amazon Simple Email Service (Amazon SES) to send an email to that address.
 
-![Stream](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/Streams.png?raw=true)
+![Stream](/assets/img/post_assest/Streams.png)
 
 ### Note
 In this example, the last customer, Craig Roe, will not receive an email because he doesn't have an EmailAddress.
@@ -233,7 +233,7 @@ To read an item from the table, you must specify the partition key value for the
 
 The following diagram shows a table named Pets, which spans multiple partitions. The table's primary key is AnimalType (only this key attribute is shown). DynamoDB uses its hash function to determine where to store a new item, in this case based on the hash value of the string Dog. Note that the items are not stored in sorted order. Each item's location is determined by the hash value of its partition key.
 
-![Partition Key](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/PartitionKey.png?raw=true)
+![Partition Key](/assets/img/post_assest/PartitionKey.png)
 
 #### Note
 DynamoDB is optimized for uniform distribution of items across a table's partitions, no matter how many partitions there may be. We recommend that you choose a partition key that can have a large number of distinct values relative to the number of items in the table.
@@ -250,7 +250,7 @@ You can read multiple items from the table in a single operation (Query) if the 
 
 Suppose that the Pets table has a composite primary key consisting of AnimalType (partition key) and Name (sort key). The following diagram shows DynamoDB writing an item with a partition key value of Dog and a sort key value of Fido.
 
-![Partition Key and Sort Key](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/PartitionKeySortKey.png?raw=true)
+![Partition Key and Sort Key](/assets/img/post_assest/PartitionKeySortKey.png)
 
 To read that same item from the Pets table, DynamoDB calculates the hash value of Dog, yielding the partition in which these items are stored. DynamoDB then scans the sort key attribute values until it finds Fido.
 

@@ -45,7 +45,7 @@ Process multiview: first process in 2d, then backproject to 3d using known camer
 #### ScanComplete [Dai et al. '18']
 Convolutional architecture (no details given), key point: predicting complete geometry helps with semantic segmentation.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/scan-complete.png?raw=true)
+![Fig.1](/assets/img/post_assest/scan-complete.png)
 
 #### Sliding window approaches in general
 Adaptive to varying scene sizes. Drawback: for w x h x d scene, needs to be run O(w x h) times.
@@ -74,7 +74,7 @@ What about inputs that don't natively lie in a 3d grid?
 #### KPConv
 Based on point inputs; Goal: create *adaptive* convolution kernel ("deformable"?) by learning where points should be shifted (no details)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/kpconv.png?raw=true)
+![Fig.2](/assets/img/post_assest/kpconv.png)
 
 ## Online Semantic Segmentation
 #### OccuSeg [Han et al. 20]
@@ -84,7 +84,7 @@ Can perform semantic segmentation in real time + online when walking around with
 - 3D UNet followed by more stuff; also, clustering to super-voxels; then graph NN
 - Most important part apparently is the clustering into super voxels
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/OccuSeg.png?raw=true)
+![Fig.3](/assets/img/post_assest/OccuSeg.png)
 
 ## Multi-View/3D Geometry Fusion Revisited
 Goal: Fuse multi-view images with 3D geometry; get more information into the 3D geometry. 
@@ -104,6 +104,6 @@ Fusing process: first, apply pretrained 2d semantic segmentation. Then back-proj
 #### BPNet
 *Bidirectional* interactions between 3d and 2d representations ("2d can inform 3d, but 3d can also inform 2d"). One 2D UNet which works with images and one 3D UNet which works on the reconstructed 3D scene, they interchange information and in the end predict 2D/3D labels.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/BPNet.png?raw=true)
+![Fig.4](/assets/img/post_assest/BPNet.png)
 
 Both the 2D results and the 3D results (slightly) improve because of this bidirectional information sharing.

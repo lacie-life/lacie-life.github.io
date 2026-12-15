@@ -144,7 +144,7 @@ Some intution: Fitting a parabola at the point and go to its minimum => does wor
 
 We could actually decide at each point whether to use a Newton-method step or a gradient-descent step (also see [[#Levenberg-Marquardt Algorithm]]).
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/newton-method-parabolas.png?raw=true)
+![Fig.1](/assets/img/post_assest/newton-method-parabolas.png)
 
 Fit with a quadratic term:
 

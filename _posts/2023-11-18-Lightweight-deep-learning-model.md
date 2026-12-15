@@ -32,7 +32,7 @@ Lightweighting methods can be roughly divided into two types: methods of reducin
 
 Pruning, which can be interpreted as pruning, is a method of reducing model parameters by removing connections between weights of low importance among the weights of the model.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-1.png?raw=true)
+![image](/assets/img/post_assest/lightweight-1.png)
 
 If each weight value has a different impact on the results, even if a weight with relatively less influence is deleted, the impact on the results will be small.
 
@@ -46,7 +46,7 @@ In general, bias accounts for a relatively small proportion of parameters, so pr
 
 #### Definition of Sparsity
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-2.png?raw=true)
+![image](/assets/img/post_assest/lightweight-2.png)
 
 Of the three 16x16 matrices above, the leftmost one is considered a sparse matrix because all elements except one are 0. The middle matrix also appears to be a sparse matrix because 0 accounts for the majority.
 
@@ -58,7 +58,7 @@ Sparsity is a concept used to confirm <b> most things with specific numbers </b>
 
 The simplest way to measure sparsity is $l$. This is using norm.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-3.png?raw=true)
+![image](/assets/img/post_assest/lightweight-3.png)
 
 
 In the above formula, each element is 1 or 0, $l$ norm is the number of values ​​in which the element's value is not 0.
@@ -111,7 +111,7 @@ In summary, >b to understand the sensitivity of each weight to the results, you 
 
 As an example, looking at AlexNet's pruning sensitivity, it is shown in the table below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-4.png?raw=true)
+![image](/assets/img/post_assest/lightweight-4.png)
 
 #### Pruning method
 
@@ -120,7 +120,7 @@ Maginiture Pruning is the most basic method and is a method of thresholding weig
 
 If the weight value is below the standard value, set it to 0, and if it is greater than the standard value, leave it as is.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-5.png?raw=true)
+![image](/assets/img/post_assest/lightweight-5.png)
 
 <b> 2. Sensitivity Pruner </b>
 It is not easy to find the threshold value for each layer.
@@ -129,11 +129,11 @@ The sensitivity pruning method utilizes the fact that the convolution layer and 
 
 For example, if you look at the weight distribution of the first convolution layer and fully-connected layer of the pre-trained AlexNet, you can see that it is similar to a Gaussian distribution.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-6.png?raw=true)
+![image](/assets/img/post_assest/lightweight-6.png)
 
 Therefore, the pruning criteria for thresholding in the Sensitivity Pruner are set as follows.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-5.png?raw=true)
+![image](/assets/img/post_assest/lightweight-5.png)
 
 
 $λ=s∗σ$ where $σ$ is std of layer $l$ as measured on the dense model
@@ -181,7 +181,7 @@ In the example below, the data and column indices are stored as COO.
 
 Rows go through a process of checking how much data is in each row and then adding that much. For example, the first row contains two pieces of data . So the column pointer gets +2 .
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-7.png?raw=true)
+![image](/assets/img/post_assest/lightweight-7.png)
 
 The length of the rows of Matrix is When there are n , the number of memory spaces required by CSR is 2a _+( n+1 ) It’s a dog. CSRs are known to use less data than COOs, although this is not always the case.
 
@@ -197,7 +197,7 @@ Model Quantization is a method of increasing computational efficiency by reducin
 
 In deep learning, FP32 (32-bit floating point) is mostly used when processing numbers. However, if numbers are expressed using lower bits without losing accuracy, computational efficiency will increase.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-10.png?raw=true)
+![image](/assets/img/post_assest/lightweight-10.png)
 
 Quantization is a method of reducing the size of the model by expressing the weight value by lowering the bitband to FP16 (16-bit floating point) or INT8 (8-bit integer) rather than FP32.
 
@@ -210,7 +210,7 @@ Additionally, because fewer bits are used during calculation, operation time can
 Looking at [Professor Dally's educational materials](https://media.nips.cc/Conferences/2015/tutorialslides/Dally-NIPS-Tutorial-2015.pdf),
 using INT8 can significantly save energy and storage space in the add and multiply operations as shown below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-8.png?raw=true)
+![image](/assets/img/post_assest/lightweight-8.png)
 
 Recently, most deep learning frameworks such as Tensorflow and MXNet support quantization such as FP16 and INT8, so you can use it easily and quickly.
 
@@ -250,7 +250,7 @@ For example, in the case of a convolution layer, value accumulation after multip
 The content below has been summarized by referring only to the Dynamic/Static quantization section of Lei Mao's blog . In order to avoid excessive length, this article lacks a formal summary of quantization operations, but more detailed information is provided on [Lei Mao's blog](https://leimao.github.io/article/Neural-Networks-Quantization/), so please refer to it if you wish to study more deeply.
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-9.png?raw=true)
+![image](/assets/img/post_assest/lightweight-9.png)
 
 <b> 1. Post-Training Quantization </b>
 
@@ -307,7 +307,7 @@ ShuffleNet shuffles the results of Depthwise Separable Convolutions to create a 
 Recently, networks found using the NAS (Neural Architecture Search) method are widely used. NAS is a method of directly finding the network structure in a designated search space (network depth, number of channels, shortcut usage location, etc.).
 MNasNet utilizes a network structure that is lightweight but shows good performance by including the search space and operating time of mobile devices.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-11.png?raw=true)
+![image](/assets/img/post_assest/lightweight-11.png)
 
 This method of designing a lightweight network is a field that is continuously being researched and developed because it can solve the fundamental computational problem of the network. For more detailed information, we plan to organize it in detail based on each network's paper in the following article.
 
@@ -319,7 +319,7 @@ In general, a large network is called a teacher model, and a small network is ca
 
 When learning, the teacher model is utilized for learning by simultaneously reflecting the loss of the teacher model and the loss of the student model.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/lightweight-12.png?raw=true)
+![image](/assets/img/post_assest/lightweight-12.png)
 
 
 

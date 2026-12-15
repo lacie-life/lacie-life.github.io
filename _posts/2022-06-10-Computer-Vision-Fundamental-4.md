@@ -111,7 +111,7 @@ Problem: unreliable to invert $M$ if it has a small determinant. Alternative: FÃ
 	- weight neighborhood by a Gaussian: $$M(x) = G_\sigma \nabla I \nabla I^\top = \int G_\sigma(x - x') \begin{pmatrix} I_x^2 & I_x I_y \\ I_x I_y & I_y^2 \end{pmatrix}(x') \,dx'$$
 	- select points for which $\det(M) - \kappa \,\text{trace}(M)^2 > \theta$
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/harris-foerstner-detector.png?raw=true)
+![Fig.3](/assets/img/post_assest/harris-foerstner-detector.png)
 
 ### Wide Baseline Matching
 Problem: many points will have no correspondence in the second image. Wide baseline might be needed to counter *drift*, i.e. the accumulation of small errors (compute corredpondences again with larger distance in time).

@@ -37,7 +37,7 @@ Skip feature point extraction: reconstruct dense/semi-dense scene directly from 
 - provide semi-dense reconstruction: better than sparse point cloud by eight-point algorithm/bundle adjustment!
 - even faster: no feature point extraction
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/feature-based-vs-direct.png?raw=true)
+![Fig.1](/assets/img/post_assest/feature-based-vs-direct.png)
 
 Idea: "find geometry of the scene in a way such that the colors in the images are consistent".
 
@@ -58,7 +58,7 @@ Actual minimization achieved with similar strategies like in optical flow estima
 
 **Comment:** the total variation regularization adds in a "soap film" effect, where unknown/unseen parts are filled in/"made up" for the reconstruction.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/plant-reconstruction.png?raw=true)
+![Fig.2](/assets/img/post_assest/plant-reconstruction.png)
 
 ### Steinbrücker, Sturm & Cremers (2011): Camera motion of RGB-D Camera
 Use a similar cost function as [[12d - Examples of Direct SLAM papers from 2011 - 2014#Stühmer Gumhold Cremers DAGM 2010 Real-Time Dense Geometry from Handheld Camera|before]] (without the regularization and with L2 instead of L1), but assume the depth is known and optimize over the rigid body motion $\xi \in se(3)$.
@@ -75,7 +75,7 @@ The linearization is identical to Gauss-Newton (approximation of a Hessian by a 
 
 **Comment:** The Taylor approximation only works well for small camera movements (which you typically have in practice). For too large movements, the baseline generalized iterated closest points (GICP) works better.
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rgb-d-tracking.png?raw=true)
+![Fig.3](/assets/img/post_assest/rgb-d-tracking.png)
 
 
 ##### Kerl, Sturm, Cremers (IROS 2013): Extension
@@ -94,7 +94,7 @@ What to do about errors that accumulate when walking around?
 1. either bundle adjustment which produces globally consistent solution (expensive though, not online)
 2. Loop closure: estimate a lot of camera motions $\hat{\xi}_{ij}$ for image pairs $(i, j)$. Then estimate a globally consistent trajectory $\{\xi_i\}_{i}$ that minimizes: $$\min_\xi \sum_{i,j} (\hat{\xi}_{ij} - \xi_i \circ \xi_j^{-1})^\top \Sigma_{ij}^{-1} (\hat{\xi}_{ij} - \xi_i \circ \xi_j^{-1})$$ Here $\Sigma_{ij}$ denotes the uncertainty of measurement $(i, j)$. This minimization can be solved by [[12c - Optimization Algorithms, Direct Visual SLAM#Levenberg-Marquardt Algorithm|Levenberg-Marquardt]]
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/loop-closure.png?raw=true)
+![Fig.4](/assets/img/post_assest/loop-closure.png)
 
 In the loop closure approach, we don't store all camera positions for efficiency, but a lot of *keyframes*.
 
@@ -118,7 +118,7 @@ Similar to [[#Steinbrücker Sturm Cremers 2011 Camera motion of RGB-D Camera|Ste
 
 Then: find good initialization (initial estimate for camera motion), alternate
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/DTAM-car.png?raw=true)
+![Fig.5](/assets/img/post_assest/DTAM-car.png)
 
 
 ### Engel, Sturm, Cremers (ICCV 2013): LSD-SLAM (Large-Scale Direct Monocular SLAM)
@@ -130,4 +130,4 @@ Minimize non-linear least squares problem
 $$\min_{\xi \in \textit{sim}(3)} \sum_i w_i r_i^2(\xi)$$
 Here $r_i$ is a color residuum, $w_i$ a weighting, similar to [[#Kerl Sturm Cremers IROS 2013 Extension|Kerl et al.]]; this is minimized by a weighted Gauss-Newton algorithm on $\textit{Sim}(3)$
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/LSD-SLAM.png?raw=true)
+![Fig.5](/assets/img/post_assest/LSD-SLAM.png)

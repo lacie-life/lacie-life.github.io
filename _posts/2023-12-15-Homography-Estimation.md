@@ -19,17 +19,17 @@ render_with_liquid: false
 Let's consider a point in the 3D world-view space as a 3-tuple
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-1.png?raw=true)
+![image](/assets/img/post_assest/homo-1.png)
 
 The 3D world-view is captured onto a 2D image through a camera, placed in the world-view coordinates.
 
 We can then map this 3D point to a point in an <i> arbitrary space </i>, as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-2.png?raw=true)
+![image](/assets/img/post_assest/homo-2.png)
 
 where $C_{int}$ is the intrinsic and $C_{ext}$ is the extrinsic camera matrix respectively. The point $(x_a, y_a, z_a)$ in the arbitrary space, can be mapped to the 2D image space by involving a scale factor as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-3.png?raw=true)
+![image](/assets/img/post_assest/homo-3.png)
 
 Thus, once we have a point in the arbitrary space, we can simply scale its coordinates to get the 2D coordinates in the (captured) image space.
 
@@ -38,11 +38,11 @@ Thus, once we have a point in the arbitrary space, we can simply scale its coord
 Let us now see the form of $C_{int}$. Consider a camera with a focal length $f$ (in mm), with actual sensor size $(x_S, y_S)$ (in mm), and the width and the height of the captured image (effective sensor size) as $(w,h)$ (in pixels).
 The optical centre $(o_x, o_y)$ of the camera is then $(w/2, h/2)$. We are now in a state to specify $C_{int}$ as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-4.png?raw=true)
+![image](/assets/img/post_assest/homo-4.png)
 
 One may thus observe that all entries in $C_{int}$ are in the units of pixels. The following may be seen as the effective focal lengths in pixels in $x$ and $y$ directions respectively
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-5.png?raw=true)
+![image](/assets/img/post_assest/homo-5.png)
 
 In practice, they are taken the same, since when it is calculated from the camera specifications, they have a very slight difference (≈ 0.2 to 0.5 %)
 
@@ -50,23 +50,23 @@ In practice, they are taken the same, since when it is calculated from the camer
 
 $C_{ext}$ consists of a rotation matrix $R$ and a translation matrix $T$ as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-6.png?raw=true)
+![image](/assets/img/post_assest/homo-6.png)
 
 The tuple $(T_x, T_y, T_z)$ indicates the translation of the camera in the world-space coordinates. Typically, we can consider that the camera has no $x$ and $y$ translation $(T_x = T_y = 0)$ and the height of the camera position from the ground (in mm) equates to $T_z$.
 
 If $θ$, $φ$, $ψ$ be the orientation of the camera with respect to $x$, $y$ and $z$ axes respectively (as angles in radians), we may get $r_{ij} ; $i$, $j ∈ {1,2,3}$ as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-7.png?raw=true)
+![image](/assets/img/post_assest/homo-7.png)
 
 #### d. The Homography
 
 The homography matrix H to be estimated is a 3 × 3 matrix, and encompasses the parts of both <i> intrinsic </i> and <i> extrinsic </i> camera matrices as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-8.png?raw=true)
+![image](/assets/img/post_assest/homo-8.png)
 
 The above can be directly established from the fact, that when we are looking for a planar surface in the world-view to compute the homography, $Z_w = 0$, and thus,
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-9.png?raw=true)
+![image](/assets/img/post_assest/homo-9.png)
 
 Hence, the homography $H$ will map a world-view point in the arbitrary space. This space suffices well, in case we just need to compute the distances between any two given points. However, in reality, the coordinates in the pixel space will be calculated by considering the scale factor as specified in Eq. (2).
 
@@ -79,7 +79,7 @@ Homography lets us relate two cameras viewing the same planar surface; Both the 
 Consider two such images viewing the same plane in the world-view.
 Let $(x_1, y_1)$ be a point in the first image, and $(\hat x_1,\hat y_1)$ be the corresponding point in the second image. Then, these points are related by the <i> estimated </i> homography H, as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-10.png?raw=true)
+![image](/assets/img/post_assest/homo-10.png)
 
 Thus, any point in the first image may be mapped to a corresponding point in the second image through homography, and the operation may be seen as that of an image warp.
 
@@ -87,11 +87,11 @@ Thus, any point in the first image may be mapped to a corresponding point in the
 
 Let us parametrize the 3 × 3 homography matrix $H$ as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-11.png?raw=true)
+![image](/assets/img/post_assest/homo-11.png)
 
 Thus, the estimation of $H$ requires the estimation of 9 parameters. In other words, H has 9 degrees of freedom. If we choose two tuples of corresponding points, <b> [co-planar] </b> in their respective planes, as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-12.png?raw=true)
+![image](/assets/img/post_assest/homo-12.png)
 
 ```
 [co-planar] The homography relation is provable only under the co-planarity of the points, since everywhere, we are assuming that the z-coordinate of any point in any image is 1. In practice, for instance, one may thus choose four points on a floor, or a road, which indicate a nearly planar surface in the scene.
@@ -99,11 +99,11 @@ Thus, the estimation of $H$ requires the estimation of 9 parameters. In other wo
 
 Then, from Eq. (8, 9, 10), we may solve the following to estimate $H$:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-13.png?raw=true)
+![image](/assets/img/post_assest/homo-13.png)
 
 Where $(\hat x_i, \hat y_i ) ∈ \hat T_1$ and $(x_i, y_i) ∈ T_1 for i, j ∈ {1,2,3,4}$. This will then translate to the following system of equations to be solved:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/homo-14.png?raw=true)
+![image](/assets/img/post_assest/homo-14.png)
 
 We now have 8 equations, which can be used to estimate the 8 degrees of freedom of $H$ (except $h_{33}$). For this, we would require that the 8 × 8 matrix above has a full rank (no redundant information), in the sense that none of the rows are linearly dependent. This implies that no three points in either of $T_1$ or $\hat T_1$ should be collinear.
 

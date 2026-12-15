@@ -36,35 +36,35 @@ affects the model’s output.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-1.png)
 
 #### Mel spectrogram
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-2.png)
 
 #### Residual neural network
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-3.png)
 
 
 #### Bi-directional Gated Recurrent Units
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-4.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-5.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-5.png)
 
 
 #### Speech recognition model
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-6.png)
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-7.png)
 
 ### Conclusion
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-6-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-6-8.png)
 
 
 

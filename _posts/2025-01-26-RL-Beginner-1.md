@@ -23,7 +23,7 @@ and <b> Reward </b>. These two signals are the consequences of the action taken 
 particular, the reward is a value indicating how good or bad the action was, and the state is
 the current representation of the agent and the environment.
  
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-1-1.png?raw=true)
+![image](/assets/img/post_assest/rl/part-1-1.png)
 
 In this diagram the agent is represented by PacMan that based on the current state of the
 environment, choose which action to take. Its behavior will influence the environment, like
@@ -151,7 +151,7 @@ network (CNN) </b> or a <b> recurrent neural network (RNN) </b>, RL can learn di
 abstraction directly from raw pixels or sequential data (such as natural language). This
 configuration is shown in the following diagram:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-1-2.png?raw=true)
+![image](/assets/img/post_assest/rl/part-1-2.png)
 
 Furthermore, deep RL problems can now be solved completely in an end-to-end fashion.
 Before the deep learning era, an RL algorithm involved two distinct pipelines: one to deal
@@ -211,7 +211,7 @@ a random initial policy, while the diagram on the right shows the final optimal 
 situation with two equally optimal actions, the agent can arbitrarily chooses which action to
 take:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-1-3.png?raw=true)
+![image](/assets/img/post_assest/rl/part-1-3.png)
 
 An important distinction is between stochastic policies and deterministic policies. In the
 deterministic case, the policy provides a single deterministic action to take. On the other
@@ -252,7 +252,7 @@ Moreover, the value function can be a function of the state or of the state-acti
 former case is called a <b> state-value function </b>, while the latter is called an <b> action-value
 function </b>:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-1-5.png?raw=true)
+![image](/assets/img/post_assest/rl/part-1-5.png)
 
 Here, the diagram shows the final state values (on the left side) and the corresponding
 optimal policy (on the right side).
@@ -272,7 +272,7 @@ to combine the advantages of both methods, can also use a value function to lear
 appropriate policy. These methods are called actor-critic methods. The following diagram
 shows the three main families of RL algorithms:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-1-6.png?raw=true)
+![image](/assets/img/post_assest/rl/part-1-6.png)
 
 ### Reward
 

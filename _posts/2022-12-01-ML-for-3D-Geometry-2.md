@@ -26,7 +26,7 @@ Challenges: find both *point correspondences* and *transformation*.
 
 Goal: find best alignment, given correspondences $(x_i)_i, (y_i)_i$ (even for different shapes).
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/chair-alignment.png?raw=true)
+![Fig.1](/assets/img/post_assest/chair-alignment.png)
 
 Namely, find $(R, t)$ that minimizes $\sum_i ||R x_i + t - y_i||_2^2$. Solved as *orthogonal Procrustes problem* (1966).
 
@@ -51,7 +51,7 @@ Iterative algorithm:
 
 Converges if the initialization is good enough. Optional steps: weight correspondences (by quality?), reject outlier correspondences before aligning.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/iterative-closest-points.png?raw=true)
+![Fig.2](/assets/img/post_assest/iterative-closest-points.png)
 
 Runtime: $O(N_A \cdot N_B)$ to find closest points naively, $O(N_A)$ to compute optimal alignment and update. So $O(K N_A N_B)$ overall runtime (where $K$ is the number of iterations, $N_A$ and $N_B$ the number of points in shape $A$ and shape $B$).
 
@@ -59,7 +59,7 @@ Better runtime with data structures like kd-trees.
 
 Improved correspondence selection: minimize not pairwise distance, but distance to tangent plane of the surface. This can make the point correspondences more evenly distributed. No closed-form solution anymore, but faster in practice. (No details on how to compute this).
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/icp-tangent-plane.png?raw=true)
+![Fig.3](/assets/img/post_assest/icp-tangent-plane.png)
 
 #### Global Registration: Finding ICP Initialization
 General strategy: 
@@ -83,7 +83,7 @@ RANSAC: pick random pairs of points, estimate alignment (details a bit unclear).
 ##### Matching by invariant features
 Identify feature points like corners that describe local geometry ("invariant" because they should be invariant under the transformation). Align these feature points.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/feature-points.png?raw=true)
+![Fig.4](/assets/img/post_assest/feature-points.png)
 
 ## Shape Descriptors
 Needed for the feature point matching approach: feature descriptors that can capture the information to answer "are these points similar?".
@@ -91,7 +91,7 @@ Needed for the feature point matching approach: feature descriptors that can cap
 ### Spin Images [Johnson and Hebert ’99]
 To describe a point, create a *spin image* associated with its neighborhood. Neighborhood point contributions are parametrized by a) their distance to the tangent and b) their distance to the normal.
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/spin-image.png?raw=true)
+![Fig.5](/assets/img/post_assest/spin-image.png)
 
 ### Point Feature Histograms [Rusu et al. ’09]
 Find neighbors $(q_i)_i$ of point $p$, compute histograms based on distances, normal, curvature etc.
@@ -107,7 +107,7 @@ Can be made a local shape descriptor restricting the shell radii.
 ### Non-Rigid shape matching
 Goal: find correspondences that preserve the *geodesic distance* on the shapes. In other words: even if the actual shape changes, pathes along the surface of corresponding points should stay the same.
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nonrigid-elephant.png?raw=true)
+![Fig.6](/assets/img/post_assest/nonrigid-elephant.png)
 
 One way to compute something like this: *near isometries preserve local structure*, so use descriptors of local regions and establish mappings between these. A problem: how to choose the scale of a local region?
 
@@ -121,7 +121,7 @@ The *Gromov-Hausdorff distance* is the infimum of Hausdorff distances over all m
 #### Heat kernel signature [Sun et al. ’09]
 Heat kernel $k_t(x, y)$: amount of heat transfered from $x$ to $y$ in time $t$. Advantage: invariant under isometric deformations, works at multiple scales. Difficult to use in real-world scenarios with partial/noisy data, though.
 
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/heat-kernel.png?raw=true)
+![Fig.7](/assets/img/post_assest/heat-kernel.png)
 
 ### Shape Search
 Find shapes similar to given shape in shape search engine. Approaches: bag of geometric words, i.e. decompose shape into some parts.

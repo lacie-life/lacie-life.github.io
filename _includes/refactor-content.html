@@ -59,6 +59,9 @@
     {% assign _path_prefix = site.baseurl %}
   {% endif %}
 
+  <!-- prefix for site-absolute src (/assets/...): CDN or baseurl, but never img_path -->
+  {% assign _abs_prefix = _path_prefix %}
+
   <!-- Add image path -->
   {% if page.img_path %}
     {% assign _path = page.img_path | append: '/' | replace: '//', '/' %}
@@ -117,8 +120,13 @@
 
     {% assign _final_src = nil %}
 
+    {% assign _src_first = _src | slice: 0 %}
     {% unless _src contains '//' %}
-      {% assign _final_src = _path_prefix | append: _src %}
+      {% if _src_first == '/' %}
+        {% assign _final_src = _abs_prefix | append: _src %}
+      {% else %}
+        {% assign _final_src = _path_prefix | append: _src %}
+      {% endif %}
       {% capture _src_from %}"{{ _src }}"{% endcapture %}
       {% capture _src_to %}"{{ _final_src }}"{% endcapture %}
       {% assign _left = _left | replace: _src_from, _src_to %}

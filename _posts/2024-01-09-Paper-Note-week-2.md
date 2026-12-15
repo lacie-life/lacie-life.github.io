@@ -58,27 +58,27 @@ recently-proposed deformable attention strategy, which is
 similar to bilinear sampling but with learned sampling kernel
 for each voxel (i.e., learned weights and learned offsets).
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-1.png)
 
 - Add more information
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-2.png)
 
 ### Results
 
 - Lifting strategy
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-3.png)
 
 - Input resolution
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-4.png)
 
 - Fusion
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-5.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-5.png)
 
 ### Conclusion
 
@@ -105,13 +105,13 @@ for each voxel (i.e., learned weights and learned offsets).
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-6.png)
 
 - A front-end ResNet feature extractor which extracts multi-scale feature maps from the input image.
 
 - A orthographic feature transform which transforms the image-based feature maps at each scale into an orthographic birds-eye-view representation.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-7.png)
 
 - A topdown network, consisting of a series of ResNet residual units, which processes the birds-eye-view feature maps in a manner which is invariant to the perspective effects observed in the image.
 
@@ -121,7 +121,7 @@ for each voxel (i.e., learned weights and learned offsets).
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-8.png)
 
 ### Conclusions
 
@@ -148,7 +148,7 @@ for each voxel (i.e., learned weights and learned offsets).
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-9.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-9.png)
 
 The pyramid occupancy network consists of four main stages. A
 backbone feature extractor generates multiscale semantic
@@ -157,13 +157,13 @@ to an FPN -inspired feature pyramid which upsamples
 low-resolution feature-maps to provide context to features
 at higher resolutions. A stack of dense transformer layers together map the image-based features into the birdseye view, which are processed by the topdown network to predict the final semantic occupancy grid probabilities. 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-10.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-10.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-11.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-11.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-12.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-12.png)
 
 ### Conclusions
 
@@ -218,7 +218,7 @@ plane for interpretable end-to-end motion planning.
 
 - Lift: Latent Depth Distribution
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-13.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-13.png)
 
 The first stage of our model operates on each image in the camera rig in isolation.
 The purpose of this stage is to “lift” each image from a local 2-dimensional
@@ -234,23 +234,23 @@ We follow the pointpillars architecture to convert the large point cloud
 output by the “lift” step. “Pillars” are voxels with infinite height. We asign every point to its nearest pillar and perform sum pooling to create a C × H ×W
 tensor that can be processed by a standard CNN for bird’s-eye-view inference.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-14.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-14.png)
 
 - Shoot: Motion Planning
 
 Key aspect of our Lift-Splat model is that it enables end-to-end cost map learning for motion planning from camera-only input. At test time, planning using
 the inferred cost map can be achieved by “shooting” different trajectories, scoring their cost, then acting according to lowest cost trajectory.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-15.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-15.png)
 
 In practice, we determine the set of template trajectories by running K-Means
 on a large number of expert trajectories. 
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-16.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-16.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-17.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-17.png)
 
 ### Conclusion
 
@@ -298,13 +298,13 @@ are imaged by the camera.
 occupied by a vehicle, an instance-specific labeling of
 which vehicle the point belongs to.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-18.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-18.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-19.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-19.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-20.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-20.png)
 
 ### Conclusion
 
@@ -360,7 +360,7 @@ leads to imprecisely estimating the layout geometry.
 
 - HFT
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-21.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-21.png)
 
 We follow the principle of reaping the benefits of both CBFT and CFFT
 while avoiding their drawbacks. In proposed HFT network, three kinds of modules are conducted in succession: a shared image-view encoder, HFT module and
@@ -372,15 +372,15 @@ dynamic and static elements in BEV.
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-22.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-22.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-23.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-23.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-24.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-24.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-25.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-25.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-2-26.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-2-26.png)
 
 ### Conclusion
 

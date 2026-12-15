@@ -58,7 +58,7 @@ aggregates the instance-level invariant features into compact
 representations for proposal refinement. In addition, we designed a Distance-Aware data Augmentation (DA-Aug) to
 enhance geometric knowledge of sparse objects. DA-Aug creates sparse training samples from nearby dense objects.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-1.png)
 
 They present TED,
 which is both transformation-equivariant and efficient. This
@@ -90,7 +90,7 @@ pooling, which aligns and aggregates the scene-level voxel
 features into a compact BEV map by bilinear interpolation
 and max-pooling.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-2.png)
 
 #### Transformation-Invariant Voxel Pooling
 
@@ -123,14 +123,14 @@ To address this, we propose a distance-aware sampling
 strategy, which considers the scanning mechanics of LiDAR
 and scene occlusion.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-2.png)
 
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-3.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-4.png)
 
 ### Conclusion
 
@@ -165,7 +165,7 @@ performed to achieve further improvements through sensor fusion.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-6.png)
 
 The overall architecture of the proposed method is illustrated in Fig. 2. It
 consists of five modules including the (1) LiDAR pipeline, (2) camera pipeline,
@@ -218,7 +218,7 @@ times as many voxels as the LiDAR voxel structure.
 technique is devised to (1) transform the camera-view feature into the BEV feature and (2) find the best correspondence between them to maximize the effect
 of information fusion.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-7.png)
 
 
 #### Gated Camera-LiDAR Feature Fusion
@@ -227,7 +227,7 @@ of information fusion.
 both camera and LiDAR sensors, we apply an adaptive gated fusion network
 that selectively combines the feature maps depending on the relevance to the object detection task. 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-8.png)
 
 ####  3D-RoI Fusion-based Refinement
 
@@ -248,7 +248,7 @@ RoI-based pooling. These low-level LiDAR features are individually encoded by
 PointNet encoders for each scale and concatenated into a 1 × 1 feature vector. Simultaneously, the multi-view camera features are also transformed into a 1 ×1
 feature vector. Since the camera-view features are represented in a different domain from the 3D RoI boxes, we devise the RoI grid-based pooling.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-9.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-9.png)
 
 #### Training Loss Function
 
@@ -258,12 +258,12 @@ trained using the RPN loss plus refinement loss.
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-10.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-10.png)
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-11.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-11.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-12.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-12.png)
 
 ### Conclusion
 
@@ -311,7 +311,7 @@ depth completion does not require a deep network.
 First, the two parts of the framework will be explained
 in more detail.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-13.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-13.png)
 
 #### Extracting local and global information
 
@@ -354,13 +354,13 @@ or scarce, such as at the boundaries of objects.
 ### Experiments
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-14.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-14.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-17.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-17.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-15.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-15.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-16.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-16.png)
 
 ### Conclusion
 
@@ -412,7 +412,7 @@ CaDDN learns to generate BEV representations from
 images by projecting image features into 3D space. 3D
 object detection is then performed with the rich BEV representation using an efficient BEV detection network.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-18.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-18.png)
 
 #### 3D Representation Learning
 
@@ -420,11 +420,11 @@ object detection is then performed with the rich BEV representation using an eff
 feature network is to project image information into 3D
 space, by associating image features to estimated depths.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-19.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-19.png)
 
 - <b> Frustum to Voxel Transformation: </b>  
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-20.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-20.png)
 
 - <b> Voxel Collapse to BEV </b>
 
@@ -440,7 +440,7 @@ discretization (SID)with increasing bin sizes in log
 space, or linear-increasing discretization (LID) with
 linearly increasing bin sizes.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-21.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-21.png)
 
 #### Depth Distribution Label Generation
 
@@ -455,13 +455,13 @@ Depth + PointPillar Loss
 ### Experiments
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-22.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-22.png)
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-23.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-23.png)
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-24.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-24.png)
 
 ### Conclusion
 
@@ -507,11 +507,11 @@ when training with partial views
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-25.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-25.png)
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-26.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-26.png)
 
 ### Conclusion
 
@@ -555,7 +555,7 @@ single TM, which only learns one possible transform. But,
 it is necessary to analyze multiple viewpoints of objects for a
 robust computer vision model 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-27.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-27.png)
 
 ### Contribution
 
@@ -575,7 +575,7 @@ parameters to obtain the TMs.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-28.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-28.png)
 
 #### Homography Transformation Matrix
 
@@ -595,7 +595,7 @@ or viewpoints of the same image.
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-29.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-29.png)
 
 ### Conclusion
 
@@ -612,7 +612,7 @@ postures (Figure 1.a), and accurate calibration parameters
 are hard to obtain or dynamically correct due to natural
 factors, like wind and snow.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-30.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-30.png)
 
 ### Contribution
 
@@ -626,17 +626,17 @@ similarity-based without additional depth supervision.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-31.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-31.png)
 
 #### Feature View Decoupling
 
 #### Similarity-based Cross-view Fusion
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-32.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-32.png)
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-4-33.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-4-33.png)
 
 ### Conclusion
 

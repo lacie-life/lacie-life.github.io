@@ -16,7 +16,7 @@ render_with_liquid: false
 
 The following diagram shows two major RL entities — <b> agent </b> and  <b>  environment  </b>  — and their communication channels —  <b>  actions  </b>  ,   <b> reward  </b>  , and   <b> observations  </b>  :
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-1.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-1.png)
 
 ### Reward
 
@@ -92,7 +92,7 @@ rainy+summer , rainy+winter ] and so on.
 
 As your system model complies with the Markov property, you can capture transition probabilities with a  <b>  transition matrix  </b>  , which is a square matrix of the size   N   ×   N   , where   N   is the number of states in our model.   Every cell in a row,   i   , and a column,   j   , in the matrix contains the probability of the system to transition from state   i   to state   j   .
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-2.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-2.png)
 
 In this case, if we have a sunny day, then there is an 80% chance that the next day will be sunny and a 20% chance that the next day will be rainy.   If we observe a rainy day, then there is a 10% probability that the weather will become better and a 90% probability of the next day being rainy.
 
@@ -104,7 +104,7 @@ So, that’s it.   The formal definition of an MP is as follows:
 
 A useful visual representation of an MP is a graph with nodes corresponding to system states and edges, labeled with probabilities representing a possible transition from state to state.   If the probability of a transition is 0, we don’t draw an edge (there is no way to go from one state to another).   This kind of representation is also widely used in finite state machine representation, which is studied in automata theory.   For our sunny/rainy weather model, the graph is as shown here:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-3.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-3.png)
 
 Again, we’re   talking about observation only.   There is no way for us to influence the weather, so we just observe it and record our observations.
 
@@ -120,17 +120,17 @@ To give you a more complicated example, let’s consider another model called   
 
 The state transition graph is shown in the following figure:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-4.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-4.png)
 
 We assume that   our office worker’s weekday usually starts from the    Home    state and that he starts his day with    Coffee    without exception (no    Home    →    Computer    edge and no    Home    →    Chat    edge).   The preceding diagram also shows that workdays always end (that is, going to the    Home    state) from the    Computer    state.
 
 The transition matrix for the diagram above is as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-5.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-5.png)
 
 The transition probabilities could be placed directly on the state transition graph below:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-6.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-6.png)
 
 In practice, we rarely have the luxury of knowing the exact transition matrix.   A much more real-world situation is when we only have observations of our system’s states, which are also called  <b>  episodes  </b>  :
 
@@ -161,7 +161,7 @@ As you will remember, we observe a chain of state transitions in an MP.   This i
 For every episode, we define  <b>  return  </b>  at the time   t   as   $G_t$    :
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-7.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-7.png)
 
 The   $γ$   in the preceding formula is very important in RL.   For now, think about it as a measure of how far into the future we look to estimate the future return.   The closer its value is to 1, the more steps ahead of us we will take into account.
 
@@ -171,7 +171,7 @@ These extreme values are useful only in corner cases, and most of the time,   $�
 
 This return quantity is not very useful in practice, as it was defined for every   specific chain we observed from our MRP, so it can vary   widely, even for the same state.   However, if we go to the extreme and calculate the mathematical expectation of return for any state (by averaging a large number of chains), we will get a much more practical quantity, which is called the  <b>  value of the     state  </b>  :
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-8.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-8.png)
 
 This interpretation is simple—for every state,   s   , the value,  $ V   (   s   )$, is the average (or expected) return we get by following the   Markov reward process.
 
@@ -199,7 +199,7 @@ To represent this theoretical knowledge practically, let’s extend our office w
 
 - Chat    →    Chat    : -1 (long conversations become boring)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-9.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-9.png)
 
 Let’s return to our $γ$ parameter and think about the values of states
 with different values of $γ$ . We will start with a simple case: $γ = 0$.
@@ -235,11 +235,11 @@ You may already   have ideas about how to extend our MDP to include actions.   F
 
 If you remember, in the case of MPs and MRPs, the transition matrix had a square form, with the source state in rows and target state in columns.   So, every row,   i   , contained a list of probabilities to jump to every state.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-10.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-10.png)
 
 In case of an   MDP, the agent no longer passively observes state transitions, but can actively choose an action to take at every state transition.   So, for every source state, we don’t have a list of numbers, but we have a matrix, where the <b>   depth  </b>  dimension contains actions that the agent can take, and the other dimension is what the target state system will jump to after actions are performed by the agent.   The following diagram shows our new transition table, which became a cuboid with the source state as the  <i>  height  </i>  dimension (indexed by   i   ), the target state as the  <i>  width  </i>  (   j   ), and the action the agent can take as the  <b>  depth  </b>  (   k   ) of the transition table:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-11.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-11.png)
 
 So, in general, by choosing an action, the agent can affect the probabilities of the target states, which is a useful ability.  
 To give you an idea of why we need so many complications, let’s imagine a small robot that lives in a 3   ×   3 grid and can execute the actions    turn left    ,    turn right    , and    go forward    .   The state of the world is the robot’s position plus orientation (up, down, left, and right), which gives us 3   ×   3   ×   4 = 36 states (the robot can be at any location in any orientation).  
@@ -248,7 +248,7 @@ Also, imagine that the robot has imperfect motors (which is frequently the case 
 
 In    Figure          below     , a small part of a transition diagram is shown, displaying the possible transitions from the state    (1, 1), up    , when the robot is in the center of the grid and facing up.   If the robot tries to move forward, there is a 90% chance that it will end up in the state    (0, 1), up    , but there is a 10% probability that the wheels will slip and the target position will remain    (1, 1),     up    .
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-12.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-12.png)
 
 To properly capture all these details about the environment and possible reactions to the agent’s actions, the general MDP has a 3D transition matrix with the dimensions source state, action, and target state.  
 Finally, to turn our MRP into an MDP, we need to add actions to our reward matrix in the same way that we did with the transition matrix.   Our reward matrix will depend not only on the state but also on the action.   In other words, the reward the agent obtains will now   depend not only on the state it ends up in but also on the action that leads to this state.   Now, with a formally defined MDP, we’re finally ready to cover the most important thing for MDPs and RL:  <b>  policy  </b>  .
@@ -269,7 +269,7 @@ You may remember that the main objective of the agent in RL is to gather as much
 
 Formally, policy is defined as the probability distribution over actions for every possible state:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-2-14.png?raw=true)
+![image](/assets/img/post_assest/rl/part-2-14.png)
 
 This is defined as probability and not as a concrete action to introduce randomness into an agent’s behavior.   Deterministic policy is a special case of probabilistics with the needed action having 1 as its probability.  
 

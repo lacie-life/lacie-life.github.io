@@ -25,13 +25,13 @@ Goal: be able to generate shapes automatically. Usecases: for example, allow ama
 ##### 3D-EPN for Shape Completion [Dai et al. ’17]
 Classification of partial shape; class label + input scan -> encoder - predictor network (32^2 voxel grid) -> database prior, multiresolution 3D shape synthesis -> output distance field
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-epn.png?raw=true)
+![Fig.1](/assets/img/post_assest/3d-epn.png)
 
 
 ##### 3D-R2N2: 3D Reconstruction from Multi-View Images [Choy et al. ‘16]
 Recurrent approach: Encode each image with 2D CNN, then run feature vectors through convolutional LSTM and decode into a 3D occupancy grid with a CNN.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-R2N2.png?raw=true)
+![Fig.2](/assets/img/post_assest/3d-R2N2.png)
 
 
 ##### DeepSDF: Implicit 3D Reconstruction [Park et al. ‘19]
@@ -55,7 +55,7 @@ Input image -> 2D CNN -> MLP generates points.
 - Chamfer loss: for each point in target point set, distance to closest point in prediction point set; and vice versa; summed together
 	- both directions, since else the loss could be "cheated" by predicting a sub- or superset
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/psgn.png?raw=true)
+![Fig.3](/assets/img/post_assest/psgn.png)
 
 
 ### Parametric  3D model generation [Smirnov et al. ‘21]
@@ -74,7 +74,7 @@ Per category, templates of part decomposition are generated (details?). For each
 
 Trained with Chamfer distance loss + additional losses (*normal alignment*, *collission penalization*, *patch flatness regularizer*)
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/parametric-3d-models.png?raw=true)
+![Fig.4](/assets/img/post_assest/parametric-3d-models.png)
 
 ### Reconstructing Explicit 3D Meshes
 (indirectly possible via previous methods, e.g. predict sdf -> apply marching cubes)
@@ -88,7 +88,7 @@ Architecture: Two pipelines, one convolving the input image, another deforming t
 - Image undergoes several convolutions
 - Graph NN predicts vertex displacements based on features from CNN pipeline
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/pixel2mesh.png?raw=true)
+![Fig.5](/assets/img/post_assest/pixel2mesh.png)
 
 Disadvantage: no different topology possible
 
@@ -119,7 +119,7 @@ Joint Embedding Space: space of both real images and shapes, s.t. semantically s
 - shapes: construct embedding space based on multi-view features
 - images: train CNN to learn to map images into the embedding space
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/joint-embedding.png?raw=true)
+![Fig.6](/assets/img/post_assest/joint-embedding.png)
 
 ##### Joint embedding of 3D scans and CAD objects [Dahnert et al. ‘19]
 Construct embedding space end-to-end; use triplet loss for metric learning. This means that an instance is compared with a known positive correspondence (should be close) and a known negative correspondence (should be far away).
@@ -128,5 +128,5 @@ Construct embedding space end-to-end; use triplet loss for metric learning. This
 ##### Mask2CAD [Kuo et al. ‘20]
 Start with image input. Segment into instances -> calculate embedding -> retrieve shape with close embeding. Also, classify the object pose. Combine retrieved shapes with refined poses into reconstruction.
 
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mask2cad.png?raw=true)
+![Fig.7](/assets/img/post_assest/mask2cad.png)
 

@@ -108,7 +108,7 @@ o3d.visualization.draw_geometries([pcd.to_legacy()],
                                   up=[-0.0694, -0.9768, 0.2024])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-1.jpeg?raw=true)
+![image](/assets/img/post_assest/open3d-1.jpeg)
 
 
 ```bash
@@ -179,7 +179,7 @@ o3d.visualization.draw_geometries([downpcd.to_legacy()],
                                   up=[-0.0694, -0.9768, 0.2024])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-2.png?raw=true)
+![image](/assets/img/post_assest/open3d-2.png)
 
 This method simplifies the point cloud by averaging the points within each voxel. The voxel_down_sample function reduces the number of points, which speeds up subsequent processing steps without significantly compromising the overall structure of the point cloud.
 
@@ -197,7 +197,7 @@ o3d.visualization.draw_geometries([downpcd_farthest.to_legacy()],
                                   up=[-0.0694, -0.9768, 0.2024])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-3.png?raw=true)
+![image](/assets/img/post_assest/open3d-3.png)
 
 This technique is useful when retaining the most spatially distinct points in the point cloud. By selecting points that are maximally distant from each other, this method preserves the overall shape and structure of the data.
 
@@ -223,7 +223,7 @@ o3d.visualization.draw_geometries([downpcd.to_legacy()],
                                   up=[-0.0694, -0.9768, 0.2024],
                                   point_show_normal=True)
 ```
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-4.png?raw=true)
+![image](/assets/img/post_assest/open3d-4.png)
 
 The estimate_normals function computes the surface normals for each point by analyzing the local neighborhood of points. Normals are vectors perpendicular to the surface and are critical for rendering, as they influence how light interacts with the surface.
 
@@ -273,7 +273,7 @@ o3d.visualization.draw_geometries([pcd.to_legacy()],
                                   up=[0.1204, -0.9852, 0.1215])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-5.png?raw=true)
+![image](/assets/img/post_assest/open3d-5.png)
 
 DBSCAN is a powerful clustering algorithm that groups points based on their density. It is particularly effective for detecting clusters of varying shapes and sizes and can also identify noise points that don’t belong to any cluster. In the visualization, different colors represent different clusters, helping you visually differentiate between them.
 
@@ -335,7 +335,7 @@ o3d.visualization.draw_geometries([inlier_cloud.to_legacy(), outlier_cloud.to_le
                                   up=[0.1204, -0.9852, 0.1215])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-6.png?raw=true)
+![image](/assets/img/post_assest/open3d-6.png)
 
 
 This technique uses RANSAC (Random Sample Consensus) to detect and isolate planar surfaces. The algorithm fits a plane to the points and iteratively improves the fit by discarding points that don’t conform to the plane model. This is particularly useful in applications like indoor mapping, where detecting walls, floors, and ceilings is essential.
@@ -392,7 +392,7 @@ o3d.visualization.draw_geometries([inlier_cloud_legacy, outlier_cloud_legacy],
 This method filters out points considered statistical outliers based on their distance to neighboring points. The remove_statistical_outliers function calculates the mean distance of each point to its neighbors and removes those that deviate significantly from the mean, thus reducing noise in the point cloud.
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-7.png?raw=true)
+![image](/assets/img/post_assest/open3d-7.png)
 
 ###### Radius Outlier Removal
 
@@ -428,7 +428,7 @@ o3d.visualization.draw_geometries([inlier_cloud_legacy, outlier_cloud_legacy],
 
 This method removes points if they don’t have a specified number of neighbors within a certain radius. It is another way to reduce noise by eliminating sparsely populated regions of the point cloud that are likely to be noise or outliers.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-8.png?raw=true)
+![image](/assets/img/post_assest/open3d-8.png)
 
 ##### 2.8. Convex Hull
 
@@ -443,7 +443,7 @@ o3d.visualization.draw_plotly([chair, hull_ls])
 
 This convex hull is extremely useful in obstacle avoidance systems.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-14.png?raw=true)
+![image](/assets/img/post_assest/open3d-14.png)
 
 ### 3. Point Cloud Registration Using Open3D
 
@@ -473,7 +473,7 @@ Point to Point ICP and Point to Plane ICP are similar in concept. The main chang
 
 We do so through computing surface normals on my target point cloud and then project the error vector and take the dot product with the euclidean distance between the points on the source and target point clouds.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-9.png?raw=true)
+![image](/assets/img/post_assest/open3d-9.png)
 
 As shown in the figure above, the only modification to the cost function is the addition of the dot product of the normal of target point in the PCD denoted as $n_y$, where $y_n$ is the target point in in the target PCD, and x is the source point in the source PCD.
 
@@ -491,7 +491,7 @@ source = o3d.io.read_point_cloud(demo_icp_pcds.paths[0])
 target = o3d.io.read_point_cloud(demo_icp_pcds.paths[1])
 ```
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-10.png?raw=true)
+![image](/assets/img/post_assest/open3d-10.png)
 
 It’s obvious that both the source and target are point clouds of the same environment but at different angles.
 
@@ -549,7 +549,7 @@ print(evaluation)
 The code above calls the evaluate_registration method from the registration pipeline and takes in the source point cloud, target point cloud, threshold, and initial transformation
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-11.png?raw=true)
+![image](/assets/img/post_assest/open3d-11.png)
 
 <b> Applying Iterative Closest Point-to-Point </b>
 
@@ -581,7 +581,7 @@ The default is PointToPoint without scaling. In this example we specified that w
 
 The above returns “open3d.registration.RegistrationResult” which displays the fitness and RMSE score resulting from the ICP. We also displayed the result in the draw_registration_result as below:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-12.png?raw=true)
+![image](/assets/img/post_assest/open3d-12.png)
 
 <b> Applying Iterative Closest Point-to-Plane </b>
 
@@ -596,7 +596,7 @@ print("Transformation is:")
 print(reg_p2p.transformation)
 draw_registration_result(source, target, reg_p2p.transformation)
 ```
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/open3d-13.png?raw=true)
+![image](/assets/img/post_assest/open3d-13.png)
 
 
 ### Conclusion

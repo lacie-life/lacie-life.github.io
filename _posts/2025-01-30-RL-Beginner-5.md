@@ -20,7 +20,7 @@ We deﬁned this value as an expected total
 reward (optionally discounted) that is obtainable from the state. In a
 formal way, the value of the state is given by
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-1.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-1.png)
 
 where $r_t$ is the local reward obtained at step $t$ of the episode.
 
@@ -32,7 +32,7 @@ To
 illustrate this, let’s consider a very simple environment with three
 states
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-2.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-2.png)
 
 1.The agent’s initial state.  
 
@@ -66,7 +66,7 @@ Unfortunately, such simple environments with an obvious optimal policy are not t
 
 From the preceding example, you may have a false impression that we should always take the action with the highest reward.   In general, it’s not that simple.   To demonstrate this, let’s extend our preceding environment   with yet another state that   is reachable   from state 3.   State 3 is no longer a terminal state but a transition to state 4, with a bad reward of -20.   Once we have chosen the “down” action in state 1, this bad reward is unavoidable, as from state 3, we have only one exit to state 4.   So, it’s a trap for the agent, which has decided that “being greedy” is a good strategy.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-3.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-3.png)
 
 With that addition, our values for state 1 will be calculated this way:
 
@@ -96,7 +96,7 @@ that we know the values, $V_i$ , of all states connected to state $s_0$ .
 What will be the best course of action that the agent can take in such
 a state?
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-4.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-4.png)
 
 If we choose the concrete action,   $a_i$    , and calculate the value given to this action, then the value will be   $V_0 (   a   =   a_i    ) =   r_i    +   V_i$    .   So, to choose the best possible action, the agent needs to calculate the resulting values for every action and choose the maximum possible outcome.   In other words,   $V_0    = max_{a   ∈   1   …   N}    (   r_a    +   V_a    )$.   If we are using the discount factor,   $γ$   , we need to multiply the value of the next state by gamma:   $V_0    = max_{a   ∈   1   …   N}    (   r_a    +   γV_a    )$.
 
@@ -108,23 +108,23 @@ It’s not very complicated to extend this idea for a stochastic case, when our 
 
 To illustrate this, let’s consider one single action available from state   $s_0$    , with three possible outcomes:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-5.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-5.png)
 
 
 Here, we have   one   action, which can lead to three different states with different probabilities.   With probability   $p_1$    , the action can end up in state   $s_1$    , with   $p_2$    in state   $s_2$    , and with   $p_3$    in state   $s_3    (   p_1    +   p_2    +   p_3    = 1)$.   Every target state has its own reward $(   r_1    ,   r_2    , or   r_3    )$.   To calculate the expected value after issuing action 1, we need to sum all values, multiplied by their probabilities:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-6.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-6.png)
 
 or, more formally
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-7.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-7.png)
 
 
 Here,   $𝔼_{s   ∼   S}$    means taking the expected value over all states in our state space,   S   .
 
 By combining the Bellman equation, for a deterministic case, with a value for stochastic actions, we get the Bellman optimality equation for a general case:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-8.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-8.png)
 
 Note that   $p_{a,i   →   j}$    means the probability of action   a   , issued in state   i   , ending up in state   j   .   The interpretation is still the same: the optimal value of the state corresponds to the action, which gives us the maximum possible expected immediate reward, plus the discounted long-term reward for the next state.   You may also notice that this definition is recursive: the value of the state is defined via the values of the immediately reachable states.   This recursion may look like cheating: we define some value, pretending that we already know it.   However, this is a very powerful and common technique in computer science and even in math in general (proof by induction is based on the same trick).   This Bellman equation is a foundation not only in RL but also in much more general dynamic programming, which is a widely used method for solving practical optimization problems.  
 
@@ -134,17 +134,17 @@ These values not only give us the best reward that we can obtain, but they basic
 
 To make our   life slightly easier, we can define different quantities, in addition to the value of the state,   $V   (   s   )$, as the value of the action,   $Q   (   s,a   )$.   Basically, this equals the total reward we can get by executing action   a   in state   s   and can be defined via   $V   (   s   )$.   Being a much less fundamental entity than   $V   (   s   )$, this quantity gave a name to the whole family of methods called Q-learning, because it is more convenient.   In these methods, our primary objective is to get values of   Q   for every pair of state and action:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-9.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-9.png)
 
 Q   , for this state,   s   , and action,   a   , equals the expected immediate reward and the discounted long-term reward of the destination state.   We also can define   $V   (   s   )$ via   $Q   (   s,a   )$:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-10.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-10.png)
 
 This just means that the value of some state equals to the value of the maximum action we can execute from this state.
 
 Finally, we can express   $Q   (   s,a   )$ recursively:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-11.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-11.png)
 
 In the last formula, the index on the immediate reward, $(   s,a   )$, depends on the environment details:
 
@@ -152,27 +152,27 @@ In the last formula, the index on the immediate reward, $(   s,a   )$, depends o
 
 - But if the reward is provided for reaching some state,   s'   , via action   a'   , the reward will have the index (   s'   ,a'   ) and will need to be moved into the max operator:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-12.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-12.png)
 
 That difference   is not very significant from a mathematical point of view, but it could be important during the implementation of the methods.   The first situation is more common, so we will stick to the preceding formula.
 
 To give you a concrete example, let’s consider an environment that is similar to FrozenLake, but has a much simpler structure: we have one initial state $(   s_0    )$ surrounded by four target states,   $s_1$    ,   $s_2$    ,   $s_3$    ,   $s_4$    , with different rewards:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-13.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-13.png)
 
 Every action is probabilistic in the same way as in FrozenLake: with a 33% chance that our action will be executed without modifications, but with a 33% chance that we will slip to the left, relatively, of our target cell and a 33% chance that we will slip to the right.   For simplicity, we use discount factor   $γ   = 1$.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-14.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-14.png)
 
 Let’s calculate the values of the actions to begin with.   Terminal states   $s_1    …   s_4$    have no outbound connections, so   Q   for those states is   zero for all actions.   Due to this, the values of the terminal states are equal to their immediate reward (once we get there, our episode ends without any subsequent states):   $V_1    = 1$,   $V_2    = 2$,   $V_3    = 3$,   $V_4    = 4$.
 
 The values of the actions for state 0 are a bit more complicated.   Let’s start with the “up” action.   Its value, according to the definition, is equal to the expected sum of the immediate reward plus the long-term value for subsequent steps.   We have no subsequent steps for any possible transition for the “up” action:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-15.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-15.png)
 
 Repeating this for the rest of the   $s_0$    actions results in the following:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-16.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-16.png)
 
 The final value for state   s    0    is the maximum of those actions’ values, which is 2.97.  
 Q-values are much more convenient in practice, as for the agent, it’s much simpler to make decisions about actions based on   Q   than on   V   .   In the case of   Q   , to choose the action based on the state, the agent just needs to calculate   Q   for all available actions using the current state and choose the action with the largest value of   Q   .   To do the same using values of the states, the agent needs to know not only the values, but also the probabilities for transitions.   In practice, we   rarely know them in advance, so the agent needs to estimate transition probabilities for every action and state pair.   Later in this chapter, you will see this in practice by solving the FrozenLake environment both ways.   However, to be able to do this, we have one important thing still missing: a general way to calculate   $V_i$    and   $Q_i$    .
@@ -181,16 +181,16 @@ Q-values are much more convenient in practice, as for the agent, it’s much sim
 
 In the simplistic   example you just saw, to calculate the values of the states and actions, we exploited the structure of the environment: we had no loops in transitions, so we could start from terminal states, calculate their values, and then proceed to the central state.   However, just one loop in the environment builds an obstacle in our approach.   Let’s consider such an environment with two states:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-17.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-17.png)
 
 
 We start from state   $s_1$    , and the only action we can take leads us to state   $s_2$    .   We get the reward,   $r   = 1$, and the only transition from   $s_2$    is an action, which brings us back to   $s_1$    .   So, the life of our agent is an infinite sequence of states $[   s_1    ,s_2    ,s_1    ,s_2    ,   …   ]$.   To deal with this infinity loop, we can use a discount factor:   $γ   = 0   .   9$.   Now, the question is, what are the values for both the states?   The answer is not very complicated, in fact.   Every transition from   $s_1$    to   $s_2$    gives us a reward of 1 and every back transition gives us 2.   So, our sequence of rewards will be $[1   ,   2   ,   1   ,   2   ,   1   ,   2   ,   1   ,   2   ,   …   ]$.   As there is only one action available in every state, our agent has no choice, so we can omit the    max    operation in formulas (there is only one alternative).
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-18.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-18.png)
 
 Strictly speaking, we can’t calculate the exact values for our states, but with   $γ   = 0   .   9$, the contribution of every transition quickly decreases over time.   For example, after 10 steps,   $γ_{10}    = 0   .   9    10    ≈   0   .   349$, but after 100 steps, it becomes just $0   .   0000266$.   Due to this, we can stop after 50 iterations and still get quite a precise estimation:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-19.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-19.png)
 
 The preceding example can be used to get the gist of a more general
 procedure called the value iteration algorithm . This allows us to
@@ -203,7 +203,7 @@ the states) includes the following steps:
 
 2.For every state,   s   , in the MDP, perform the Bellman update:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-20.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-20.png)
 
 3.Repeat step 2 for some   large number of steps or until changes become too small
 
@@ -364,7 +364,7 @@ We do the following:
 
 2.Then we   iterate every target state that our action has landed on and calculate its contribution to the total action value using the Bellman equation.   This contribution is equal to immediate reward plus discounted value for the target state.   We multiply this sum to the probability of this transition and add the result to the final action value.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-21.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-21.png)
 
 In the preceding diagram, we do a calculation of the value for state s
 and action a . Imagine that, during our experience, we have executed
@@ -377,7 +377,7 @@ equal to the probability of every state, multiplied by the value of the
 state. From the Bellman equation, this equals the sum of the
 immediate reward and the discounted long-term state value.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-22.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-22.png)
 
 Our solution is stochastic, and my experiments usually required 10
 to 100 iterations to reach a solution, but in all cases, it took less than
@@ -636,13 +636,13 @@ proper way to make this decision.
 
 3. Update the $Q ( s,a )$ value using the Bellman approximation:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-23.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-23.png)
 
 As in value iteration, the end condition could be some threshold of the update, or we could perform test episodes to estimate the expected reward from the policy.   Another thing to note here is how to update the Q-values.   As we take samples from the environment, it’s generally a bad idea to just assign new values on top of existing values, as training can become unstable.
 
 What is usually done in practice is updating the   Q   (   s,a   ) with approximations using a “blending” technique, which is just averaging between old and new values of Q using learning rate   α   with a value from 0 to 1:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-24.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-24.png)
 
 This allows values of Q to converge smoothly, even if our environment is noisy.   The final version of the algorithm is as follows:
 
@@ -652,7 +652,7 @@ This allows values of Q to converge smoothly, even if our environment is noisy. 
 
 3.Make a Bellman update:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-25.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-25.png)
 
 4.Check convergence conditions.   If not met, repeat from step 2.
 
@@ -790,7 +790,7 @@ in mind, let’s make modiﬁcations to the Q-learning algorithm:
 
 3. Calculate the loss:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-26.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-26.png)
 
 4. Update $Q ( s,a )$ using the stochastic gradient descent (SGD)
 algorithm, by minimizing the loss with respect to the model
@@ -955,11 +955,11 @@ following steps:
 
 6.For every transition in the buffer, calculate the target:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-27.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-27.png)
 
 7.Calculate the loss:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-5-28.png?raw=true)
+![image](/assets/img/post_assest/rl/part-5-28.png)
 
 8.Update   Q   (   s,a   ) using the SGD algorithm   by minimizing the loss in respect to the model parameters.  
 

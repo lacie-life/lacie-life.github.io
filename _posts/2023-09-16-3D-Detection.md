@@ -48,7 +48,7 @@ addition, detection from images is generally vulnerable to extreme weather and t
 sunny days, which leads to the challenge of attaining sufficient
 robustness for autonomous driving.
 
-![An illustration of 3D object detection in autonomous driving scenarios](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-1.png?raw=true)
+![An illustration of 3D object detection in autonomous driving scenarios](/assets/img/post_assest/paper-note-7-1.png)
 
 <b> Note: Comparisons with 2D object detection: </b> 2D object
 detection, which aims to generate 2D bounding boxes on images,
@@ -97,7 +97,7 @@ those methods are required to be computationally efficient, otherwise they will 
 
 ## 1.2. Datasets
 
-![Datasets for 3D object detection in driving scenarios](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-2.png?raw=true)
+![Datasets for 3D object detection in driving scenarios](/assets/img/post_assest/paper-note-7-2.png)
 
 <b> Note: Future prospects of driving datasets: </b> The research
 community has witnessed an explosion of datasets for 3D object
@@ -118,7 +118,7 @@ metrics can be divided into two categories.
 tries to extend the Average Precision (AP) metric in 2D
 object detection to the 3D space:
 
-![Metric](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-3.png?raw=true)
+![Metric](/assets/img/post_assest/paper-note-7-3.png)
 
 where p(r) is the precision-recall curve. The major difference with the 2D AP metric lies in the matching criterion between ground truths and predictions when calculating
 precision and recall. 
@@ -167,12 +167,12 @@ pre-trained planner also has innate errors that could make the
 evaluation process inaccurate. SDE requires reconstructing
 object boundaries which is generally complicated and challenging.
 
-![Overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-4.png?raw=true)
+![Overview](/assets/img/post_assest/paper-note-7-4.png)
 
 
 # 2. LiDAR-based 3D Object Detection
 
-![Chronological overview of the LiDAR-based 3D object detection methods](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-5.png?raw=true)
+![Chronological overview of the LiDAR-based 3D object detection methods](/assets/img/post_assest/paper-note-7-5.png)
 
 ## 2.1. Data representations for 3D object detection
 
@@ -191,9 +191,9 @@ points are gradually sampled and features are learned by point
 cloud operators. 3D bounding boxes are then predicted based
 on the downsampled points and features.  
 
-![An illustration of point-based 3D object detection methods](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-7.png?raw=true)
+![An illustration of point-based 3D object detection methods](/assets/img/post_assest/paper-note-7-7.png)
 
-![A taxonomy of point-based detection methods based on point cloud sampling and feature learning](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-8.png?raw=true)
+![A taxonomy of point-based detection methods based on point cloud sampling and feature learning](/assets/img/post_assest/paper-note-7-8.png)
 
 There are two basic components of a point-based 3D object detector: point cloud sampling
 and feature learning. 
@@ -246,9 +246,9 @@ of grid-based 3D object detection is shown in Figure 5 and a taxonomy of grid-ba
 components in grid-based detectors: grid-based representations
 and grid-based neural networks.
 
-![An illustration of grid-based 3D object detection methods](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-9.png?raw=true)
+![An illustration of grid-based 3D object detection methods](/assets/img/post_assest/paper-note-7-9.png)
 
-![A taxonomy of grid-based detection methods based on models and data representations](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-10.png?raw=true)
+![A taxonomy of grid-based detection methods based on models and data representations](/assets/img/post_assest/paper-note-7-10.png)
 
 <b> Grid-based representations: </b>
 
@@ -347,9 +347,9 @@ leverages both points and voxels for 3D object detection. Those
 methods can be divided into two categories: the single-stage and
 two-stage detection frameworks. 
 
-![An illustration of point-voxel based 3D object detection methods](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-11.png?raw=true)
+![An illustration of point-voxel based 3D object detection methods](/assets/img/post_assest/paper-note-7-11.png)
 
-![A taxonomy of point-voxel based detection methods](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-12.png?raw=true)
+![A taxonomy of point-voxel based detection methods](/assets/img/post_assest/paper-note-7-12.png)
 
 <b> Single-stage point-voxel detection frameworks </b> Single-stage
 point-voxel based 3D object detectors try to bridge the features
@@ -388,9 +388,9 @@ Range image is a dense and compact 2D representation in which
 each pixel contains 3D distance information instead of RGB values. Range-based methods address the detection problem from
 two aspects: designing new models and operators that are tailored for range images, and selecting suitable views for detection. An illustration of the range-based 3D object detection methods is shown in Figure 7 and a taxonomy is in Table 5.
 
-![An illustration of range-based 3D object detection](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-13.png?raw=true)
+![An illustration of range-based 3D object detection](/assets/img/post_assest/paper-note-7-13.png)
 
-![A taxonomy of range-based detection methods based on views, models, and operators](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-14.png?raw=true)
+![A taxonomy of range-based detection methods based on views, models, and operators](/assets/img/post_assest/paper-note-7-14.png)
 
 <b> Range-based detection models </b> Since range images are 2D representations like RGB images, range-based 3D object detectors
 can naturally borrow the models in 2D object detection to handle
@@ -437,7 +437,7 @@ placed in the 3D space. 3D objects can be predicted based on the
 positive anchors that have a high intersection over union (IoU) with ground truth. We will introduce the anchor-based 3D object detection methods from the aspect of anchor configurations
 and loss functions. 
 
-![An illustration of anchor-based 3D object detection](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-15.png?raw=true)
+![An illustration of anchor-based 3D object detection](/assets/img/post_assest/paper-note-7-15.png)
 
 <b> Prerequisites: </b> The ground truth 3D objects can be represented
 as $[x^g, y^g, z^g, l^g, w^g, h^g, θ^g]$ with the class $cls^g$
@@ -451,7 +451,7 @@ feature map. 3D anchors normally have a fixed size for each category, since obje
 the regression loss $L_{reg}$ is utilized to learn the size and location of an object based on a positive anchor. Additionally, $L_θ$ is
 applied to learn the object’s heading angle. The loss function is
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-16.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-16.png)
 
 VoxelNet is a seminal work that leverages the anchors
 that have a high IoU with the ground truth 3D objects as positive anchors, and the other anchors are treated as negatives. To
@@ -459,50 +459,50 @@ accurately classify those positive and negative anchors, for each
 category, the binary cross entropy loss can be applied to each
 anchor on the BEV feature map, which can be formulated as
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-17.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-17.png)
 
 where $p$ is the predicted probability for each anchor and the target $q$ is 1 if the anchor is positive and 0 otherwise. In addition to
 the binary cross entropy loss, the focal loss has also
 been employed to enhance the localization ability:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-18.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-18.png)
 
 where $α = 0.25$ and $γ = 2$ are adopted in most works.
 
 The regression targets can be further applied to those positive
 anchors to learn the sizes and locations of 3D objects:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-19.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-19.png)
 
 where $d^a =\sqrt{(l^a)^2 + (w^a)^2}$ is the diagonal length of an anchor from the bird’s-eye view. Then the SmoothL1 loss is
 adopted to regress the targets, which is represented as
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-20.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-20.png)
 
 To learn the heading angle $θ$, the radian orientation offset can
 be directly regressed with the SmoothL1 loss:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-21.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-21.png)
 
 However, directly regressing the radian offset is normally hard
 due to the large regression range. Alternatively, the bin-based
 heading estimation is a better solution to learn the heading
 angle, in which the angle space is first divided into bins, and binbased classification $L_{dir}$ and residual regression are employed:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-22.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-22.png)
 
 where $∆θ'$
 is the residual offset within a bin. The sine function
 can also be utilized to encode the radian offset:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-23.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-23.png)
 
 In addition to the loss functions that learn the objects’ sizes,
 locations, and orientations separately, the intersection over union
 (IoU) loss that considers all object parameters as a whole
 can also be applied in 3D object detection:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-24.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-24.png)
 
 where $b^g$
 and $b$ are the ground truth and predicted 3D bounding boxes, and $IoU(·)$ calculates the 3D IoU in a differential
@@ -510,7 +510,7 @@ manner. Apart from the IoU loss, the corner loss is also
 introduced to minimize the distances between the eight corners
 of the ground truth and predicted boxes, that is
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-25.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-25.png)
 
 where $c^g_i$
 and $c^i$ are the $i$th corner of the ground truth and predicted cuboid respectively.
@@ -533,7 +533,7 @@ hamper the training process
 
 Anchor-free approaches eliminate the complicated anchor designs and can be flexibly applied to diverse views, e.g. the bird’seye view, point view, and range view.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-26.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-26.png)
 
 <b> Grid-based assignment: </b> In contrast to the anchor-based methods that rely on the IoUs with anchors to determine the positive
 and negative samples, the anchor-free methods leverage various
@@ -543,7 +543,7 @@ grid cells inside the ground truth 3D objects as positives, and
 the others as negatives. CenterPoint
 utilizes a Gaussian kernel at each object center to assign positive labels. The regression target is:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-27.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-27.png)
 
 where $dx$ and $dy$ are the offsets between positive grid cells and
 object centers. The SmoothL1 loss is leveraged to regress $∆$.
@@ -564,7 +564,7 @@ the regression targets are based on the global 3D coordinate system, the range-b
 method that introduces a set-to-set assignment strategy to automatically assign the predictions to the respective ground truths
 via the Hungarian algorithm:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-28.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-28.png)
 
 where $M$ is a one-to-one mapping from each positive sample to
 a 3D object. The set-to-set assignments have also been explored
@@ -613,7 +613,7 @@ Cia-ssd proposes an auxiliary branch to predict an IoU score SIoU
 for each detected 3D object. During inference, the original confidence scores $S_{conf} = S_{cls}$ from the conventional classification
 branch are further rectified by the IoU scores $S_{IoU}$:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-29.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-29.png)
 
 where the hyper-parameter $β$ controls the degrees of suppressing
 the low-IoU predictions and enhancing the high-IoU predictions.
@@ -643,7 +643,7 @@ into the existing 3D object detection pipeline.
 
 # 3. Camera-based 3D Object Detection
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-32.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-32.png)
 
 ## 3.1. Monocular 3D object detection
 
@@ -661,9 +661,9 @@ Inspired by the 2D detection approaches, a straightforward solution to monocular
 the 3D box parameters from images via a convolutional neural network. The direct-regression methods naturally borrow designs from the 2D detection network architectures, and can be
 trained in an end-to-end manner. These approaches can be divided into the single-stage/two-stage, or anchor-based/anchorfree methods
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-30.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-30.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-31.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-31.png)
 
 
 <b> Single-stage anchor-based methods </b> 
@@ -678,18 +678,18 @@ are pre-defined. An image is passed through a convolutional network to predict t
 the 3D box offsets $δ_{3D} = [δ_x, δ_y, δ_d, δ_w, δ_h, δ_l, δ_θ]_{3D}$ based on
 each anchor. Then, the 2D bounding boxes $b_{2D} = [x, y, w, h]_{2D}$ can be decoded as
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-33.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-33.png)
 
 and the 3D bounding boxes $b_{3D} = [x, y, z, l, w, h, θ]_{3D}$ can be
 decoded from the anchors and $δ_{3D}$:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-34.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-34.png)
 
 where $[u^c, v^c]$ is the projected object center on the image plane.
 Finally, the projected center $[u^c, v^c]$ and its depth $d^c$
 are transformed into the 3D object center $[x, y, z]_{3D}$:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-35.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-35.png)
 
 where $K$ and $T$ are the camera intrinsics and extrinsics
 
@@ -710,12 +710,12 @@ head to predict the object size $[w, h, l]$, and an orientation head
 to predict the observation angle $α$. The 3D object center $[x, y, z]$
 can be converted from the projected center $[u^c, v^c]$ and depth $d^c$:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-36.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-36.png)
 
 where $σ$ is the sigmoid function. The yaw angle $θ$ of an object
 can be converted from the observation angle $α$ using
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-37.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-37.png)
 
 CenterNet first introduces the single-stage anchor-free
 framework for monocular 3D object detection. Many following papers work on improving this framework, including novel
@@ -757,9 +757,9 @@ of methods to deal with depth images and monocular images.
 The depth-image based methods fuse images and depth maps
 with a specialized neural network to generate depth-aware features that could enhance the detection performance. The pseudoLiDAR based methods convert a depth image into a pseudoLiDAR point cloud, and LiDAR-based detectors can then be applied to the point cloud to predict 3D objects. 
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-38.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-38.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-31.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-31.png)
 
 
 <b> Depth-image based methods: </b> Most depth-image based methods leverage two backbone networks for RGB and depth images
@@ -780,7 +780,7 @@ Specifically, for each pixel $[u, v]$ and its depth value d in a depth
 image, the corresponding 3D point coordinate $[x, y, z]$ in the
 camera coordinate system is computed as
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-39.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-39.png)
 
 where $[c_u, c_v]$ is the camera principal point, and $f_u$ and $f_v$ are
 the focal lengths along the horizontal and vertical axis respectively. Thus $P$ can be obtained by back-projecting each pixel in
@@ -844,7 +844,7 @@ coordinate onto the image plane, the projection of a 3D point
 $[x, y, z]$ in the object frame into the image pixel coordinate $[u, v]$
 can be represented as
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-40.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-40.png)
 
 where $d$ is the depth of transformed 3D coordinate in the camera
 frame. Eqn. above provides a geometric relationship between 3D
@@ -903,9 +903,9 @@ constraints that can be utilized to infer more accurate depth information. Hence
 calibration and synchronization, which are normally difficult to
 achieve in real applications.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-41.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-41.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-43.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-43.png)
 
 <b> Stereo matching and depth estimation: </b> A stereo camera can
 produce a pair of images, i.e. the left image $I_L$ and the right image $I_R$, in one shot. With the stereo matching techniques, a disparity map can be estimated from the paired stereo images leveraging multi-view geometry. Ideally, for each pixel
@@ -914,7 +914,7 @@ $I_R(u, v + p)$ with the disparity value $p$ so that the two pixels
 picture the same 3D location. Finally, the disparity map can be
 transformed into a depth image with the following formula:
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-42.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-42.png)
 
 where $d$ is the depth value, $f$ is the focal length, and b is the
 baseline length of the stereo camera. The pixel-wise disparity
@@ -970,7 +970,7 @@ features. The major challenge is how to properly generate 3D
 object queries and design more effective attention mechanisms
 in Transformers.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-44.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-44.png)
 
 <b> BEV-based multi-view 3D object detection: </b> LSS is a pioneering work that proposes a lift-splat-shoot paradigm to solve
 the problem of BEV perception from multi-view cameras. There
@@ -1022,7 +1022,7 @@ In this section, we introduce the multi-modal 3D object detection
 approaches that fuse multiple sensory inputs. According to the
 sensor types, the approaches can be divided into three categories: LiDAR-camera, radar, and map fusion-based methods.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-45.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-45.png)
 
 ## 4.1.  Multi-modal detection with LiDAR-camera fusion
 
@@ -1046,7 +1046,7 @@ and finally the enhanced point cloud is fed to a LiDAR-based
 3D object detector. Based on the fusion types, the early-fusion
 methods can be divided into two categories: region-level knowledge fusion and point-level knowledge fusion.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-46.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-46.png)
 
 
 <b> Region-level knowledge fusion </b> Region-level fusion methods
@@ -1089,7 +1089,7 @@ detector, e.g. in backbone networks, at the proposal generation
 stage, or at the RoI refinement stage. These methods can also
 be classified according to the fusion stages. 
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-47.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-47.png)
 
 <b> Fusion in backbone networks: </b> Many endeavors have been made
 to progressively fuse image and LiDAR features in the backbone
@@ -1130,7 +1130,7 @@ detection results. CLOCs introduces a sparse tensor that
 contains paired 2D-3D boxes and learns the final object confidence scores from this sparse tensor. CLOCs improved by
 introducing a light-weight 3D detector-cued image detector.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-48.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-48.png)
 
 
 <b> Note: Potentials and challenges of the late-fusion methods: </b> The late-fusion based approaches focus on the instancelevel aggregation and perform multi-modal fusion only on the outputs of different modalities, which avoids complicated interactions on the intermediate features or on the input point cloud.
@@ -1178,7 +1178,7 @@ types have also been explored, e.g. visibility map, vectorized map.
 
 # 5. Transformer-based 3D Object Detection
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-51.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-51.png)
 
 ## 5.1. Transformer architectures for 3D object detection
 
@@ -1254,7 +1254,7 @@ In this section, we introduce the temporal 3D object detection
 methods. Based on the data types, these methods can be divided
 into three categories: detection from LiDAR sequences, detection from streaming inputs, and detection from videos. 
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-49.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-49.png)
 
 
 ## 6.1. 3D object detection from LiDAR sequences
@@ -1263,7 +1263,7 @@ into three categories: detection from LiDAR sequences, detection from streaming 
 3D object detection. These methods are trying to tackle the temporal detection problem by fusing multi-frame features via various temporal modeling tools, and they can also obtain more complete 3D shapes by merging multi-frame object points into a single frame. Temporal 3D object detection has exhibited great success in offline 3D auto-labeling pipelines. However, in onboard applications, these methods still suffer from memory and latency issues, as processing multiple frames inevitably brings additional time and memory costs, which can become severe when
 models are running on embedded devices.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-50.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-50.png)
 
 <b> 3D object detection from sequential sweeps: </b> Most detection
 approaches using multi-frame point clouds resort to proposallevel temporal information aggregation. Namely, 3D object proposals are first generated independently from each frame of point
@@ -1285,7 +1285,7 @@ detect 3D objects from the streaming data. These methods generally detect 3D obj
 to vehicle perception compared to detection from full LiDAR
 sweeps.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-52.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-52.png)
 
 <b> Streaming 3D object detection: </b> Similar to temporal detection
 from multi-frame point clouds, streaming detection methods can treat each LiDAR packet as an independent sample to detect 3D objects and apply temporal modules on the sequential
@@ -1334,9 +1334,9 @@ and self-training on target domains. Nevertheless, most methods
 only focus on solving one specific domain transfer problem. Designing a domain adaptation approach that can be generally applied in any domain transfer tasks in 3d object detection will be a
 promising research direction.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-53.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-53.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-54.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-54.png)
 
 <b> Cross-sensor domain adaptation: </b> Different datasets have different sensory settings, e.g. a 32-beam LiDAR sensor used in
 nuScenes versus a 64-beam LiDAR sensor in KITTI,
@@ -1388,7 +1388,7 @@ object detection models. Weakly-supervised 3D object detection
 requires fewer human efforts for data annotation, but there still
 exists a non-negligible performance gap between the weaklysupervised and the fully-supervised methods.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-55.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-55.png)
 
 <b> Weakly-supervised 3D object detection: </b> Weakly-supervised approaches leverage weak supervision instead of fully annotated
 3D bounding boxes to train 3D object detectors. The weak supervisions include 2D image bounding boxes, a pretrained image detector, BEV object centers and vehicle instances. Those methods generally design novel learning mechanisms to skip the 3D box supervision and learn to detect 3D objects by mining useful information from weak signals.
@@ -1402,7 +1402,7 @@ research community and the industry. Semi-supervised learning, which exploits a 
 amount of unlabeled data to jointly train a stronger model, is a
 promising direction. Combining 3D object detection with semisupervised learning can boost detection performance. 
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-56.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-56.png)
 
 <b> Semi-supervised 3D object detection: </b> There are mainly two
 categories of approaches in semi-supervised 3D object detection:
@@ -1426,7 +1426,7 @@ not been well exploited. How to effectively handle the raw point
 clouds and images to pre-train an effective 3D object detector
 remains an open challenge.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-57.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-57.png)
 
 <b> Self-supervised 3D object detection: </b> Self-supervised methods
 generally apply the contrastive learning techniques to
@@ -1685,11 +1685,11 @@ manner, and learning 3D detectors from the feedback of planners, will be the fut
 
 # Conclusion
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-58.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-58.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-59.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-59.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note-7-60.png?raw=true)
+![img](/assets/img/post_assest/paper-note-7-60.png)
 
 
 

@@ -28,7 +28,7 @@ NLP combined with Machine Learning streamlines market research, examining vast a
 
 ### Phases of NLP
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-1-1.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-1-1.png)
 
 #### Lexical Analysis
 
@@ -113,7 +113,7 @@ computer to pre-process data.
 
 Now, we discuss some basics pre-processing steps.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-1-2.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-1-2.png)
 
 The various text preprocessing steps are:
 

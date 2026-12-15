@@ -38,7 +38,7 @@ significant improvement of over 13%.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1.png)
 
 - 2 encoder network: RGB and Optical flow 
 
@@ -46,7 +46,7 @@ significant improvement of over 13%.
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-1.png)
 
 ### Conclusion
 
@@ -90,16 +90,16 @@ convolution kernels enhance feature extraction. This addresses
 the issue of feature expansion commonly encountered with
 regular sparse convolutions. 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-3.png)
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-2.png)
 
 
 - RGB Encoder using SwinTransformer and FPN
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-4.png)
 
 - Lidar encoder branch
 
@@ -109,7 +109,7 @@ For the backbone, the model architecture introduced by
 
 - BEV feature fusion module
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-5.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-5.png)
 
 When attempting to fuse the RGB BEV feature with
 Lidar features, discrepancies in feature channel numbers and
@@ -136,11 +136,11 @@ architecture proposed in TransFusion. The loss function
 follows the settings in TransFusion and is defined as Equation
 (2):
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-6.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-7.png)
 
 - Model A serves as the baseline,
 
@@ -195,7 +195,7 @@ makes it simple and efficient.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-8.png)
 
 - Range Image Backbone
 
@@ -204,10 +204,10 @@ range, coordinate, and intensity as the input channel (5 x h x w)
 KITTI: 5 x 48 x 512 (only label in front view)
 Waymo: 5 x 64 x 2650
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-9.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-9.png)
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-10.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-10.png)
 
 - RV-PV-BEV Module
 
@@ -230,7 +230,7 @@ the range image to the BEV image. We do not use the pointbased convolution to ex
 
 - 3D RoI Pooling
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-11.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-11.png)
 
 Based on the bird’s eye image, they generate 3D proposals
 using the region proposal network (RPN). However, neither
@@ -252,13 +252,13 @@ corresponding confidences.
 
 - Loss Function
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-12.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-12.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-13.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-13.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-14.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-14.png)
 
 
 ### Conclusion
@@ -291,7 +291,7 @@ accuracy and better quality evaluation.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-15.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-15.png)
 
 - Baseline Model of RangeIoUDet
 
@@ -299,7 +299,7 @@ Similar with RangeRCNN
 
 - Pointwise Feature Optimized by LovaszSoftmax Loss
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-16.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-16.png)
 
 
 The 2D FCN outputs the pixel-wise feature of the range
@@ -351,15 +351,15 @@ truth, which motivates us to explore the value of the boxbased IoU in 3D detecti
 3D IoU quality loss to improve the above two aspects.
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-17.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-17.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-18.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-18.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-19.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-19.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-20.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-20.png)
 
 ### Conclusion
 
@@ -442,7 +442,7 @@ contains at least three geometric values: range $r$, azimuth $θ$,
 and inclination $φ$. These three values then define a spherical
 coordinate system.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-21.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-21.png)
 
 $$ x  = r cos(φ) cos(θ) $$
 $$ y  = r sin(φ) cos(θ) $$
@@ -482,7 +482,7 @@ the convolution more suitable to the range image.
 For better understanding, we first disassemble standard
 convolution into four components: sampling, weight acquisition, multiplication and aggregation.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-23.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-23.png)
 
 - Quite similar with pointnet
 
@@ -502,11 +502,11 @@ to RV while preserving the structure of RV.
 #### [IoU Prediction head](https://arxiv.org/pdf/2008.13367.pdf)
 #### Regression head
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-24.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-24.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-25.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-25.png)
 
 - 12fps in 2080Ti
 
@@ -531,7 +531,7 @@ by directly feeding them into 2D convolution backbones. This workflow neglects t
 images contain rich depth information, and even two range pixels are adjacent in range coordinate,
 their actual distance in 3D space could be more than 30 meters.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-26.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-26.png)
 
 As visualized in figure above, foreground
 pixels on the margins of vehicles and pedestrians are often far from their neighboring background
@@ -541,7 +541,7 @@ of foreground objects.
 
 - <b> Vision Corruption: </b> 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-27.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-27.png)
 
  When objects of interest are located on the margins of range images, as shown
 in Fig. 1(c,f), their corresponding foreground range pixels are separately distributed around the left
@@ -568,7 +568,7 @@ be illustrated in the experiment section.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-28.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-28.png)
 
 ####  Range Aware Kernel
 
@@ -577,7 +577,7 @@ algorithm specifically designed for RV-based networks. <b> RAK disentangles the 
 into multiple subspaces </b>, and overcomes the Spatial Misalignment issue by <b> enabling independent
 feature extraction from each subspace </b>.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-29.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-29.png)
 
 ####  Vision Restoration Module
 
@@ -587,22 +587,22 @@ at right margin of range image. Due to the periodicity of LiDAR’s scanning cyc
 0 and 2π correspond to beginning and end of each scanning cycle, both pointing in the opposite direction of the ego vehicle. As illustrated in Fig. 4, objects located behind ego vehicle are often
 separated by ray with $θ = 0$, resulting in Vision Corruption phenomena elaborated in figure below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-30.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-30.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-31.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-31.png)
 
 => By predefining a restoration angle $δ$, VRM builds an extended spherical space with azimuth $θ ∈
 [−δ, 2π + δ]$. In this way, visual features originally corrupted by LiDAR’s sampling process are
 restored on both sides of range image I, significantly easing the feature extraction from the margins of
 I.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-32.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-32.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-33.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-33.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-34.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-34.png)
 
 ### Conclusion
 
@@ -640,7 +640,7 @@ accuracy and higher quality.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-35.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-35.png)
 
 - Cylindrical-view Projection
 
@@ -651,11 +651,11 @@ Range view image generation
 Propose an attentive geometric-aware kernel, named <b> geometric-attention kernel </b>, which aggregates neighboring features by considering the spatial attention weights among neighbors, and further strengthens the output features by concatenating geometric features. Furthermore, we incorporate a binary mask to skip the computation of empty pixels on range image,
 which significantly speeds up the kernel operation.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-36.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-36.png)
 
 - Attentive Cross-view Fusion
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-37.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-37.png)
 
 - Foreground Mask Supervision
 
@@ -681,7 +681,7 @@ adopt a soft assignment instead of 0-1 hard assignment in
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-38.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-38.png)
 
 ### Conclusion
 
@@ -689,7 +689,7 @@ adopt a soft assignment instead of 0-1 hard assignment in
 
 - New head 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-39.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-39.png)
 
 - Attention for geometric information extraction
 
@@ -740,7 +740,7 @@ in practice.
 => Can we train a single point-based model, which is efficient and
 capable of detecting multi-class objects in a single pass?
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-40.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-40.png)
 
 #### Instance-aware Downsampling Strategy
 
@@ -782,9 +782,9 @@ scale, and orientation. Finally, all proposals are filtered by
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-41.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-41.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-42.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-42.png)
 
 ### Conclusion
 
@@ -832,7 +832,7 @@ which features less 3D geometric information loss during the dimension collapse.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-43.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-43.png)
 
 -  Point-Range Fusion Module
 
@@ -842,7 +842,7 @@ Point view is of 3D coordinates that multi-layer perceptron
 extract and aggregate the features of these two views, we
 propose a Point-Range fusion module within which multistage bilateral fusion is carried out.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-44.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-44.png)
 
 
 - Slice Pillar Transformation
@@ -852,7 +852,7 @@ object detection as it features no occlusion or scale variation.
 There are two common ways to project the point cloud to
 BEV: voxelization and pillarization.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-45.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-45.png)
 
 - Sparse Pillar Head
 
@@ -880,9 +880,9 @@ computation cost is further reduced.
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-46.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-46.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-47.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-47.png)
 
 ### Conclusion
 
@@ -915,21 +915,21 @@ pedestrians and cyclists.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-48.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-48.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-49.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-49.png)
 
 ### Results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-50.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-50.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-51.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-51.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-52.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-52.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-53.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-53.png)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-1-54.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-1-54.png)
 
 ### Conclusion
 

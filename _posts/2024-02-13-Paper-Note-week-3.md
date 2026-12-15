@@ -43,7 +43,7 @@ traffic camera.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-1.png)
 
 #### 1. Calibration of homography
 
@@ -79,7 +79,7 @@ camera is known.
 
 In paper, they use satellite images for find corresponding points and use Direct Linear Transformation (DLT) to calculate $H^{world}_{ori}$.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-2.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-2.png)
 
 [Paper in [19]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6909022)
 
@@ -105,7 +105,7 @@ with $|r_0 − r_{gt}|< π/4$ can be considered as positive, and for
 a positive anchor the rotation angle is predicted following
 Eq. below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-3.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-3.png)
 
 where $x$ is the output of a convolution layer, and $σ(·)$ is the
 sigmoid function. It follows that $|r_{pred} − r_0|< π/4$.
@@ -115,7 +115,7 @@ that the angular residual $r_{res} = r_{pred} − r_{gt} ∈ (−π/2, π/2)$
 falls in a converging basin of the $sin^2(·)$ function.
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-4.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-4.png)
 
 #### 3. Special designs for detection in warped BEV images
 
@@ -124,7 +124,7 @@ proposed task, but the distortion introduced in the inverse
 perspective mapping poses some challenges to the network,
 which harm the performance. 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-5.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-5.png)
 
 - <b> In bird’s eye view images, a large portion of the pixels of vehicles are outside of the r-boxes. </b>
 
@@ -147,7 +147,7 @@ After warping to BEV, the tail extends from
 the r-box center through the stretched body of the vehicle,
 as shown below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-6.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-6.png)
 
 <b> Note that while the definition of tails
 is in the original view images, the learning and inference
@@ -182,7 +182,7 @@ homography matrices. The homography between the feature
 maps of original view and BEV can be calculated using
 Eq. 4.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-7.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-7.png)
 
 where $H^{bev_f}_{bev}$ and $H^{ori}_{ori_f}$
 denotes the homography between
@@ -190,7 +190,7 @@ the input image coordinates and the feature map coordinates,
 which are mainly determined by the pooling layers and
 convolution layers with strides.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-8.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-8.png)
 
 With the dual-view architecture, pixels of a vehicle are spatially closer in the original view images than in the BEV
 images, making it easier to propagate information among the
@@ -203,18 +203,18 @@ distances in BEV.
 
 Use CARLA-synthetic and Blender-synthetic
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-9.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-9.png)
 
 ### Experiments
 
 - Quantitative result
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-11.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-11.png)
 
 
 - Qualitative results
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-10.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-10.png)
 
 ### Conclusion
 
@@ -270,7 +270,7 @@ projecting the front image onto the BEV image if the road plane is parallel to t
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-12.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-12.png)
 
 The proposed architecture takes front
 view image as input and cancels the camera pitch and roll
@@ -294,7 +294,7 @@ the IMU. The extrinsic parameter consists of the translation
 and rotation of the camera, and the rotation matrix consists of
 the pitch and roll angle.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-13.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-13.png)
 
 - <b> BEV projection: </b>
 
@@ -316,7 +316,7 @@ information.
 
 - <b> Vehicle detection network: </b>
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-14.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-14.png)
 
 - <b> Distance estimation: </b>
 
@@ -326,18 +326,18 @@ height of the detection result is zero. Therefore, the points on
 the road of the BEV image and vehicle coordinate system are
 defined by a one-to-one correspondence as
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-15.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-15.png)
 
 The matrix (4) is the product of the homography, motion
 cancellation matrix, intrinsic camera matrix, and
 transformation matrix of the camera. The point (x,y) on the BEV image coordinate system is converted into the point
 (X,Y) on the vehicle coordinate system using (4)
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-16.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-16.png)
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-17.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-17.png)
 
 ### Conclusion
 
@@ -369,7 +369,7 @@ of occlusions and/or extreme illumination.
 
 ### Method
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-18.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-18.png)
 
 #### 1. Boosted IPM using an incremental spatial transformer GAN
 
@@ -389,7 +389,7 @@ the ResNet block that follows it, as conceptually visualized
 in Fig. 3. To maintain the ability to train our model endto-end, we apply these incremental transforms using Spatial
 Transformers.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-19.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-19.png)
 
 Intuitively, a Spatial Transformer is a mechanism, which
 can be integrated in a deep-learning pipeline, that warps an
@@ -423,7 +423,7 @@ With a generator $G$, $k^{th}$ scale discriminator $D_k$, and $L_{GAN}(G, D_k)$ 
 traditional GAN loss defined over $k = 3$ scales,
 the final objective thus becomes:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-20.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-20.png)
 
 
 with $l_D$ denoting the number of discriminator layers used in
@@ -436,14 +436,14 @@ layer used in the loss.
 
 #### 2. Creating training data for boosted IPM
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-21.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-21.png)
 
 ### Experiments
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-22.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-22.png)
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-3-23.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-3-23.png)
 
 Under certain conditions, the boosted IPM does not accurately depict all details of the bird’s-eye view of the scene.
 As we cannot enforce a pixel-wise loss during training, the shape of certain road markings is not

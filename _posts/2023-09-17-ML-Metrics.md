@@ -28,7 +28,7 @@ In regression problems, we do not have such inconsistencies in output. The outpu
 
 Classification Accuracy is what we usually mean, when we use the term accuracy. It is the ratio of number of correct predictions to the total number of input samples.
 
-![Classification Accuracy](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-1.png?raw=true)
+![Classification Accuracy](/assets/img/post_assest/metric-1.png)
 
 It works well only if there are equal number of samples belonging to each class.
 
@@ -44,7 +44,7 @@ The real problem arises, when the cost of misclassification of the minor class s
 
 Logarithmic Loss or Log Loss, works by penalising the false classifications. It works well for multi-class classification. When working with Log Loss, the classifier must assign probability to each class for all the samples. Suppose, there are N samples belonging to M classes, then the Log Loss is calculated as below :
 
-![Logarithmic Loss](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-2.png?raw=true)
+![Logarithmic Loss](/assets/img/post_assest/metric-2.png)
 
 Where:
 
@@ -62,7 +62,7 @@ Confusion Matrix as the name suggests gives us a matrix as output and describes 
 
 Lets assume we have a binary classification problem. We have some samples belonging to two classes : YES or NO. Also, we have our own classifier which predicts a class for a given input sample. On testing our model on 165 samples ,we get the following result.
 
-![Confusion matrix](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-3.png?raw=true)
+![Confusion matrix](/assets/img/post_assest/metric-3.png)
 
 There are 4 important terms :
 
@@ -76,7 +76,7 @@ There are 4 important terms :
 
 Accuracy for the matrix can be calculated by taking average of the values lying across the “main diagonal” i.e
 
-![Confusion matrix](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-4.png?raw=true)
+![Confusion matrix](/assets/img/post_assest/metric-4.png)
 
 Confusion Matrix forms the basis for the other types of metrics.
 
@@ -88,19 +88,19 @@ Area Under Curve(AUC) is one of the most widely used metrics for evaluation. It 
 
 - <b> True Positive Rate (Sensitivity): </b> True Positive Rate is defined as TP/ (FN+TP). True Positive Rate corresponds to the proportion of positive data points that are correctly considered as positive, with respect to all positive data points.
 
-![AUC-1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-5.png?raw=true)
+![AUC-1](/assets/img/post_assest/metric-5.png)
 
 - <b> True Negative Rate (Specificity): </b> True Negative Rate is defined as TN / (FP+TN). False Positive Rate corresponds to the proportion of negative data points that are correctly considered as negative, with respect to all negative data points.
 
-![AUC-2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-6.png?raw=true)
+![AUC-2](/assets/img/post_assest/metric-6.png)
 
 - <b> False Positive Rate: </b> False Positive Rate is defined as FP / (FP+TN). False Positive Rate corresponds to the proportion of negative data points that are mistakenly considered as positive, with respect to all negative data points.
 
-![AUC-3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-7.png?raw=true)
+![AUC-3](/assets/img/post_assest/metric-7.png)
 
 <i> False Positive Rate </i> and <i> True Positive Rate </i> both have values in the range <b> [0, 1] </b>. FPR and TPR both are computed at varying threshold values such as (0.00, 0.02, 0.04, …., 1.00) and a graph is drawn. AUC is the area under the curve of plot <i> False Positive Rate </i> vs <i> True Positive Rate </i> at different points in <b> [0, 1] </b>.
 
-![AUC-4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-8.png?raw=true)
+![AUC-4](/assets/img/post_assest/metric-8.png)
 
 As evident, AUC has a range of [0, 1]. The greater the value, the better is the performance of our model.
 
@@ -110,19 +110,19 @@ This is again one of the popular evaluation metrics used in the industry. The bi
 
 Let’s first try to understand what the ROC (Receiver operating characteristic) curve is. If we look at the confusion matrix below, we observe that for a probabilistic model, we get different values for each metric.
 
-![ROC-1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-14.png?raw=true)
+![ROC-1](/assets/img/post_assest/metric-14.png)
 
 Hence, for each sensitivity, we get a different specificity. The two vary as follows:
 
-![ROC-2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-15.png?raw=true)
+![ROC-2](/assets/img/post_assest/metric-15.png)
 
 The ROC curve is the plot between sensitivity and (1- specificity). (1- specificity) is also known as the false positive rate, and sensitivity is also known as the True Positive rate. Following is the ROC curve for the case in hand.
 
-![ROC-3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-16.png?raw=true)
+![ROC-3](/assets/img/post_assest/metric-16.png)
 
 Let’s take an example of threshold = 0.5 (refer to confusion matrix). Here is the confusion matrix:
 
-![ROC-4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-17.png?raw=true)
+![ROC-4](/assets/img/post_assest/metric-17.png)
 
 As you can see, the sensitivity at this threshold is 99.6%, and the (1-specificity) is ~60%. This coordinate becomes on point in our ROC curve. To bring this curve down to a single number, we find the area under this curve (AUC).
 
@@ -159,30 +159,30 @@ F1 Score is the Harmonic Mean between precision and recall. The range for F1 Sco
 
 High precision but lower recall, gives you an extremely accurate, but it then misses a large number of instances that are difficult to classify. The greater the F1 Score, the better is the performance of our model. Mathematically, it can be expressed as :
 
-![F1-1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-9.png?raw=true)
+![F1-1](/assets/img/post_assest/metric-9.png)
 
 F1 Score tries to find the balance between precision and recall.
 
 - <b> Precision: </b> It is the number of correct positive results divided by the number of positive results predicted by the classifier.
 
-![F1-2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-10.png?raw=true)
+![F1-2](/assets/img/post_assest/metric-10.png)
 
 - <b> Recall: </b> It is the number of correct positive results divided by the number of all relevant samples (all samples that should have been identified as positive).
 
-![F1-3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-11.png?raw=true)
+![F1-3](/assets/img/post_assest/metric-11.png)
 
 # 6. Mean Absolute Error
 
 Mean Absolute Error is the average of the difference between the Original Values and the Predicted Values. It gives us the measure of how far the predictions were from the actual output. However, they don’t gives us any idea of the direction of the error i.e. whether we are under predicting the data or over predicting the data. Mathematically, it is represented as:
 
-![MAE](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-12.png?raw=true)
+![MAE](/assets/img/post_assest/metric-12.png)
 
 # 7. Mean Squared Error
 
 ## 7.1. Mean Squared Error
 Mean Squared Error(MSE) is quite similar to Mean Absolute Error, the only difference being that MSE takes the average of the square of the difference between the original values and the predicted values. The advantage of MSE being that it is easier to compute the gradient, whereas Mean Absolute Error requires complicated linear programming tools to compute the gradient. As, we take square of the error, the effect of larger errors become more pronounced then smaller error, hence the model can now focus more on the larger errors.
 
-![MSE](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-13.png?raw=true)
+![MSE](/assets/img/post_assest/metric-13.png)
 
 ## 7.2. Root Mean Squared Error
 
@@ -202,7 +202,7 @@ RMSE is the most popular evaluation metric used in regression problems. It follo
 
 RMSE metric is given by:
 
-![RMSE](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-18.png?raw=true)
+![RMSE](/assets/img/post_assest/metric-18.png)
 
 where N is the Total Number of Observations.
 
@@ -210,7 +210,7 @@ where N is the Total Number of Observations.
 
 In the case of Root mean squared logarithmic error, we take the log of the predictions and actual values. So basically, what changes are the variance that we are measuring? RMSLE is usually used when we don’t want to penalize huge differences in the predicted and the actual values when both predicted, and true values are huge numbers.
 
-![RMSE](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/metric-19.png?raw=true)
+![RMSE](/assets/img/post_assest/metric-19.png)
 
 1. If both predicted and actual values are small: RMSE and RMSLE are the same.
 

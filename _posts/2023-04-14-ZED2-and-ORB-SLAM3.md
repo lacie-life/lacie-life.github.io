@@ -101,7 +101,7 @@ catkin_make
 Enter GitHub to download relevant parameter files https://github.com/ethz-asl/kalibr/wiki/downloads#calibration-targets
 Select Aprilgrid 6x6 0.8x0.8 m (A0 page), download its pdf and yaml files
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/tag.png?raw=true)
+![Fig.1](/assets/img/post_assest/tag.png)
 
 
 The following is the yaml file Contents:

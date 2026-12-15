@@ -103,7 +103,7 @@ which action the agent should take. In research papers, policy is
 denoted as $ π ( a | s )$, where a are actions and s is the current state.
 This is illustrated in the following diagram:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-1.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-1.png)
 
 In practice, the policy is usually represented as a probability
 distribution over actions, which makes it very similar to a
@@ -132,7 +132,7 @@ reward shows how good this episode was for the agent. It is
 illustrated below, which contains four episodes (note that
 different episodes have different values for $o_i$, $a_i$, and $r_i$):
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-2.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-2.png)
 
 
 Every cell represents the agent’s step in the episode. Due to
@@ -287,21 +287,21 @@ if __name__ == "__main__":
 The basis of the cross-entropy method lies in the importance
 sampling theorem, which states this:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-3.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-3.png)
 
 In our RL case,   $H   (   x   )$ is a reward value obtained by some policy   $x$   , and   $p   (   x   )$ is a distribution of all possible policies.   We don’t want to maximize our reward by searching all possible policies; instead, we want to find a way to approximate   $p   (   x   )   H   (   x   )$ by   $q   (   x   )$, iteratively minimizing the distance between them.   The distance between two probability distributions is calculated by    Kullback-Leibler (KL)    divergence, which is as follows:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-4.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-4.png)
 
 The first term in KL is called entropy and it doesn’t depend on   $p_2    (   x   )$, so it could be omitted during the minimization.   The second term is called    cross-entropy    , which is a very common optimization objective in deep learning.  
 Combining both formulas, we can get an iterative algorithm, which starts with   $q_0    (   x   ) =   p   (   x   )$ and on every step improves.   This is an approximation of   $p   (   x   )   H   (   x   )$ with an update:
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-5.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-5.png)
 
 This is a generic cross-entropy method that can be significantly simplified in our RL case.   We replace our   $H   (   x   )$ with an indicator function, which is 1 when the reward for the episode is above the threshold and 0 when the reward is below.   Our policy update will look like this:
 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rl/part-4-6.png?raw=true)
+![image](/assets/img/post_assest/rl/part-4-6.png)
 
 Strictly   speaking, the preceding formula misses the normalization term, but it still works in practice without it.   So, the method is quite clear: we sample episodes using our current policy (starting with some random initial policy) and minimize the negative log likelihood of the most successful samples and our policy.
 

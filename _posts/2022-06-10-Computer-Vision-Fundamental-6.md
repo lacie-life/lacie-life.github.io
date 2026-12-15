@@ -27,7 +27,7 @@ $$\text{preimage}(x_1,\dots,x_m) = \bigcap_i \text{preimage}(x_i)$$
 
 The preimage of multiple lines should be a line for the reconstruction to be consistent.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/multiView.png?raw=true)
+![Fig.1](/assets/img/post_assest/multiView.png)
 
 Next denote time-dependent image coordinates by $x(t)$. Parametrize 3D lines in homog. coord. as $L = {X_0 + \mu V}$. $L$'s preimage is a plane $P$ with normal $\ell(t)$, $P = \text{span}(\hat{\ell})$.
 
@@ -89,7 +89,7 @@ $$\text{rank}(W_l) \leq 2$$
 ##### Points case
 For points, we had $W_p X = 0$, $W_p = [\widehat{x_1} \Pi_1; \dots; \widehat{x_m} \Pi_m]$ (3m x 4 matrix). There are 2m lin. indep. rows, which can be interpreted as the normals of 2m planes, and $W_p X = 0$ expresses that $X$ is in the intersection of these planes. The $2m$ planes have a unique intersection iff $\text{rank}(W_p) = 3$.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/fourPlanes-rank-constraint.png?raw=true)
+![Fig.2](/assets/img/post_assest/fourPlanes-rank-constraint.png)
 
 
 ##### Lines case
@@ -111,7 +111,7 @@ $$M_p = \begin{pmatrix}
   
   $M_p$ is a 3(m-1) x 2 matrix. Now: $\text{rank}(W_p) \leq 3 \Leftrightarrow \text{rank}(M_p) \leq 1$, i.e. the two columns are linearly dependent (easy to check and work with!). Proof: 
   
-  ![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/matrix_WpDp.png?raw=true)
+  ![Fig.3](/assets/img/post_assest/matrix_WpDp.png)
   
   $M_p$ is the **multiple-view matrix**. Summary: there exists a reconstruction iff the matrices $N_p, W_p, M_p$ satisfy:
   
@@ -151,7 +151,7 @@ This slide was skipped ("a little bit to technical")
 If $\widehat{x_j} T_j = \widehat{x_j} R_j x_1 = 0$ for some view $j$, then the epipolar constraints cannot be obtained from the trilinear constraints; also the equivalence "trilinear constraints <=> rank constraint" does not hold in degenerate cases.
 1. If between three images, each pair of epipolar constraints is fulfilled, they determine a unique preimage $p$ - except if all three lines $o_i x_i$ between optical center and image point lie in the same plane.
 
- ![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/degeneracies-epipolar.png?raw=true)
+ ![Fig.4](/assets/img/post_assest/degeneracies-epipolar.png)
 
 2. If between three images, all three trilinear constraints hold (3 out of 9 are different considering symmetry), the determine a unique preimage $p$ - except if the three lines $o_i x_i$ are collinear.
 
@@ -176,7 +176,7 @@ Assume: $m$ images $x_1^j, \dots, x_m^j$ each of points $p^j$, $j \in [n]$.
  
  Rank constraint => columns of $M_{p^j}$ dependent => (first column) + $\alpha^j$ (second column) = 0. As seen above, $\alpha^j = 1/\lambda_1^j$.
  
- ![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/Pasted-image-20210608164310.png?raw=true)
+ ![Fig.5](/assets/img/post_assest/Pasted-image-20210608164310.png)
  
  This equation is linear in the camera motion parameters $R_i, T_i$, and can be written as:
  
@@ -219,7 +219,7 @@ The rank constraint is that $W_l$ should have rank at most 2, since $W_l X_0 = W
 
 Trick: multiply $W_l$ by 4x5 matrix $D_l$ s.t. last four columns of first row become zero, but keep rank the same.
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/matrices-WlDl-lines.png?raw=true)
+![Fig.6](/assets/img/post_assest/matrices-WlDl-lines.png)
 
 Now since the first column must be lin. indep. because of the zeros in the first row, and the matrix has rank at most 1, the submatrix starting $(W_l D_l)[2:, 2:]$ must have rank 1. This submatrix is called the *multi-view matrix for lines*.
 

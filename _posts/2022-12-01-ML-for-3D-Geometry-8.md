@@ -37,7 +37,7 @@ This could be done by classical surface reconstruction algorithms, but our goal 
 #### Pure generative task: scene generation
 Sample code from latent space, then construct a plausible scene from it.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/scene_generation.png?raw=true)
+![Fig.1](/assets/img/post_assest/scene_generation.png)
 
 ## Excursion: Generative tasks in 2D
 Let's see how similar tasks are tackled in 2D.
@@ -71,7 +71,7 @@ Architecture: bunch of convolutions and *dilated convolutions*.
 
 Also operates in auto-regressive fashion: (8 forward passes instead of one per voxel)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/autoregressive-scancomplete.png?raw=true)
+![Fig.2](/assets/img/post_assest/autoregressive-scancomplete.png)
 
 Note: on real-world scan data, the reconstruction is less clean
 
@@ -86,7 +86,7 @@ Goal: learn to reconstruct patterns that are missing in a less complete scan, bu
 - train reconstructing more complete frame from less complete frame (ignore space that is unobserved in the target scan in the loss)
 	- note: if you don't ignore the missing space, the network *learns to generate holes*. Otherwise it manages to fill holes.
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sg-nn-unsupervised-completion.png?raw=true)
+![Fig.3](/assets/img/post_assest/sg-nn-unsupervised-completion.png)
 
 Multi-Scale approach as well: dense predictions at coarse level; more sparse predictions at upsampled level.
 
@@ -97,7 +97,7 @@ Problems with simple loss like L1: many walls in the input => everything becomes
 
 SPSG approach: project back to images (i.e. the actual input data); then use a 2d reconstruction loss, a 2d perceptual loss + a 2d adversarial loss.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/spsg-losses.png?raw=true)
+![Fig.4](/assets/img/post_assest/spsg-losses.png)
 
 ### Leveraging implicit reconstruction networks
 i.e. a technique that works well on 3D shapes -> now applied to scenes?
@@ -106,7 +106,7 @@ i.e. a technique that works well on 3D shapes -> now applied to scenes?
 #### Local implicit grids [Jiang et al. '20']
 - Decompose space into smaller patches (where the patches should be: convolutional enc/dec. approach: then fine detail on patches via implicit approach)
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/local-implicit-grids.png?raw=true)
+![Fig.5](/assets/img/post_assest/local-implicit-grids.png)
 
 Also an advantage: can reconstruct shapes it has never seen before (otherwise, if it has never seen a car, it will turn it into something that is not a car)
 
@@ -135,7 +135,7 @@ QUESTION: how well does this work with unseen objects?
 
 Database retrieval (k-NN) -> attention-based refinement -> reconstruction
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/retrievalfuse.png?raw=true)
+![Fig.6](/assets/img/post_assest/retrievalfuse.png)
 
 kNN via embedding space. Constructed with *deep metric learning*:
 - a point *f* should be close to similar points *f+*
@@ -181,14 +181,14 @@ Assume texture is already known (from images), but from motion blur etc., we get
 #### 3DLite [Huang et al. '17']
 Use simple geometric primitives (i.e. planes) and project high-res textures onto these.
 
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3DLite.png?raw=true)
+![Fig.7](/assets/img/post_assest/3DLite.png)
 
 Apparently, uses more classical algorithms mostly. Also, kind of a "handcrafted" pipeline
 
 #### Adversarial Texture Optimization [Huang et al. ’20]
 Leraning an adversarial objective function that knows how real textures look.
 
-![Fig.8](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/adversarial-texture-optimization.png?raw=true)
+![Fig.8](/assets/img/post_assest/adversarial-texture-optimization.png)
 
 In some way use differently aligned perspectives to feed into the discriminator (details a bit unclear)
 

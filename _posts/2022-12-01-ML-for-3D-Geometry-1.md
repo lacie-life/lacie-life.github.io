@@ -36,7 +36,7 @@ Collection of *vertices*, (*edges*), and *faces*. Represent a *piecewise linear*
 
 Advantages: arbitrary topologies, easy editing/manipulation, and easy rendering.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/circle-approximations.png?raw=true)
+![Fig.1](/assets/img/post_assest/circle-approximations.png)
 
 Definition: a polygon mesh is a finite set of closed (i.e. end = start point) and simple (not self-intersecting) polygons. Each polygon defines a face of the polygonal mesh.
 
@@ -64,7 +64,7 @@ Functions $p: \mathbb{R} \to \mathbb{R}^3$ (curves) or $p: \mathbb{R}^2 \to \mat
 - Bezier surfaces
 - Bicubic patches
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/bezier-surface.png?raw=true)
+![Fig.2](/assets/img/post_assest/bezier-surface.png)
 
 Advantages of Bezier patch meshes:
 - requires fewer points than triangle mesh
@@ -90,7 +90,7 @@ Very efficient:
 - intersection = $\max$ operation
 - subtraction = $\max(f, -g)$ operation
  
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sdf-operations.png?raw=true)
+![Fig.3](/assets/img/post_assest/sdf-operations.png)
 
 Advantages:
 - easy operations
@@ -104,7 +104,7 @@ Disadvantages:
 ##### Point cloud -> Implicit: Poisson Surface Reconstruction
 Fit a function $f$ s.t. $f < 0$ on the inside, $f > 0$ on the outside.
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/points-to-implicit.png?raw=true)
+![Fig.4](/assets/img/post_assest/points-to-implicit.png)
 
 
 Poisson surface reconstruction [Kazhdan et al. ’06]: uses *oriented points* (i.e. points + surface normals) as inputs, computes an indicator function $\chi_M$ (0 or 1).
@@ -121,7 +121,7 @@ Marching cubes algorithm [Lorensen and Cline 1987]: Discretize space into voxel 
 
 Lookup configuration in lookup table ($2^8$ possibilities depending on the 8 values at the edges).
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/marching-cubes-lookup.png?raw=true)
+![Fig.4](/assets/img/post_assest/marching-cubes-lookup.png)
 
 
 Improve by linearly interpolating the exact position on the cube edges (i.e. if the sdf is -1 on one corner and +10 on the other, the zero crossing should be closer to the first corner).
@@ -158,7 +158,7 @@ On discrete curves: problem that points have no well-defined tangent/normal. One
 
 $$n_v = \frac{|e_1| n_{e_1} + |e_2| n_{e_2}}{|||e_1|n_{e_1} + |e_2| n_{e_2}||}$$
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/discrete-curves-normals.png?raw=true)
+![Fig.5](/assets/img/post_assest/discrete-curves-normals.png)
 
 
 ##### On point clouds
@@ -169,8 +169,8 @@ Find neighborhood around point, then estimate a plane by PCA of this neighborhoo
 ##### Mesh Laplacian
 Local descriptor that describes connectivity of nodes/edges and surface geometry.
 
-![Fig.6](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mesh-laplacian.png?raw=true)
-![Fig.7](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/mesh-laplacian-2.png?raw=true)
+![Fig.6](/assets/img/post_assest/mesh-laplacian.png)
+![Fig.7](/assets/img/post_assest/mesh-laplacian-2.png)
 
 ### Useful Software
 - Meshlab (for viewing/processing meshes)

@@ -12,7 +12,7 @@ render_with_liquid: false
 
 ## Deformable Convolutional Networks
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-1.png?raw=true)
+![image](/assets/img/post_assest/dcn-1.png)
 
 ### 1. Introduction
 
@@ -26,7 +26,7 @@ As a result, a more feasible way of tackling this problem is through the introdu
 
 - <b> Deformable RoI Pooling </b>: The RoI is divided into a fixed number of bins with a learnable offset allowing for a more dynamic pooling operation. This lets the model focus on more relevant spatial locations within the RoI.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-2.png?raw=true)
+![image](/assets/img/post_assest/dcn-2.png)
 
 The ability of free form deformation as illustrated in the image above clearly demonstrates the power deformable convolutional networks can have in generalising different transformations.
 
@@ -46,11 +46,11 @@ The grid <b> $R$ </b> and its corresponding weights <b> $w$ </b> are shown below
 
 Remember that in image processing, the coordinate axis is often defined from the top left-hand corner of the image. Equally, please note that in the grid, position $(i, j)$ corresponds to weight $w_{ji}$ (matrix notation), not $w_{ij}$.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-3.png?raw=true)
+![image](/assets/img/post_assest/dcn-3.png)
 
 Then, for each location $p_0$ on the output feature map $y$, its value can be defined mathematically like below. In this equation, $p_n$ enumerates all locations in grid <b> $R$ </b>.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-4.png?raw=true)
+![image](/assets/img/post_assest/dcn-4.png)
 
 Now, that’s it for regular convolutions. Let’s now extend this model.
 
@@ -58,7 +58,7 @@ In <b> deformable convolutions </b>, we introduce a grid <b> $R$ </b>  that is a
 
 This can be easy to visualise with the below diagram, along with the corresponding equation for deformable convolutions.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-5.png?raw=true)
+![image](/assets/img/post_assest/dcn-5.png)
 
 As you can see in the diagram, a regular convolution will sample locations from the receptive field shown in blue. However, <b> in deformable convolutions </b>, sampling occurs on the irregular offset locations $ p_n + Δ p_n $ shown in green. In practice, the offset $ Δp_n $ is typically fractional.
 
@@ -72,7 +72,7 @@ In the case of deformable convolutions, this is represented by a bilinear interp
 
 The implementation of this can be seen in the below equations. Accompanying this, is a visual example where a pixel has been offset to the location in green. I will provide some further explanation next.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-6.png?raw=true)
+![image](/assets/img/post_assest/dcn-6.png)
 
 Brief Explanation about the Example:
 
@@ -84,17 +84,17 @@ Brief Explanation about the Example:
 
 I hope you have understood everything up until this point. Now, I will briefly discuss its  <b> implementation </b> within the convolutional layer with reference to the below image.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-7.png?raw=true)
+![image](/assets/img/post_assest/dcn-7.png)
 
 In deformable convolutions, a regular filter is applied over the input feature map, producing a standard output feature map. Simultaneously, an <b> offset field </b> is generated, representing <b> 2D offsets for N filters </b> (N channels for both the x and y direction). These offsets serve as predictions for the adjustments needed in the next forward pass during training and <b> do not represent the current filter offsets </b>. During training, the convolutional filter and offsets are learned simultaneously, with backpropagation applied on the bilinear operations for offset learning. The gradient for these bilinear operations can be seen below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-8.png?raw=true)
+![image](/assets/img/post_assest/dcn-8.png)
 
 Great! Now you have learnt deformable convolutions. Let’s now move onto the second deformable module, deformable RoI pooling.
 
 The authors empirically show that deformable convolution is able to “expand” the receptive field for bigger object. They measure “effective dilation” which is the mean distances between each offsets (i.e. the blue squares in the Fig. 2). They found that deformable filters that are centered on larger objects has larger “receptive field”. 
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-14.png?raw=true)
+![image](/assets/img/post_assest/dcn-14.png)
 
 ### 3. Deformable RoI Pooling
 
@@ -104,13 +104,13 @@ In regular RoI pooling, we first define an input feature map x and an RoI of siz
 
 The output for each bin can be seen below. Note that this is <b> average RoI pooling </b> and other pooling types may also be used.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-9.png?raw=true)
+![image](/assets/img/post_assest/dcn-9.png)
 
 In this equation, <b> $p$ </b> represents the positions in each bin and for this example, vector <b> $p$ </b>  holds <b> $ n_{ij} = 6 positions $ </b>. Note that in this example, the RoI perfectly splits into 3 × 3 regions, however, this is not the case for all RoI sizes, take 10 × 4 for example. This can be solved with methods such as RoI align, which are sadly outside the scope of this article.
 
 Now, similar to what we did with deformable convolutions, we can add offsets $Δp_{ij}$ to the spatial binning positions before they are pooled.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-10.png?raw=true)
+![image](/assets/img/post_assest/dcn-10.png)
 
 However, since RoIs can have different sizes, $Δp_{ij}$ may vary in scale.
 
@@ -120,17 +120,17 @@ In order to resolve this, an <b> FC-layer </b> is implemented.
 
 The network first performs regular RoI pooling, producing pooled feature maps. Then, these feature maps are flattened and fed into an FC-layer where <b> normalised offsets $Δ\hat p_{ij}$ </b> are then generated. These offsets are then transformed and scaled to $Δp_{ij}$. This transformation is achieved by applying a dot product over the RoI region size.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-11.png?raw=true)
+![image](/assets/img/post_assest/dcn-11.png)
 
 In this equation, $γ$ is a predefined scalar that modulates the magnitude of the offsets and is commonly set to $γ = 0.1$.
 
 This offset normalisation is crucial as it allows the offset learning and RoI size to be <b> invariant </b>. This is important in images where identical objects of different sizes are present.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-12.png?raw=true)
+![image](/assets/img/post_assest/dcn-12.png)
 
 Just like in deformable convolution, the offsets are learnt via backpropagation on the bilinear operations. This is shown below.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/dcn-13.png?raw=true)
+![image](/assets/img/post_assest/dcn-13.png)
 
 Great! This is everything you need to know about deformable RoI pooling, I hope you found it resourceful.
 

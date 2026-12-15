@@ -83,7 +83,7 @@ instructions and a pre-computed shortest path following the waypoints via lowlev
 
 #### Instruction-guided Navigation Models in VLN-CE
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/paper-note/week-7-1.png?raw=true)
+![image](/assets/img/post_assest/paper-note/week-7-1.png)
 
 
 ### Experiments

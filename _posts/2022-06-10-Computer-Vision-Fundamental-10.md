@@ -23,7 +23,7 @@ For example, *splines*: Parametric models (e.g. of curve or surfaces). Here, a l
 
 - for surfaces: open vs. closed surfaces (with/without boundaries) corresponds to cyclical/non-cyclical basis functions. Formula then $\sum_{ij} C_{ij} B_i(s) B_j(t)$
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/splines.png?raw=true)
+![Fig.1](/assets/img/post_assest/splines.png)
 
 ### Implicit shape representations
 In optimization: people have moved towards implicit representations.
@@ -88,7 +88,7 @@ First equation: rewrite above cost function (using a weighted total variation; a
 
 Second equation: The ray $R_{ij}$ should hit the object if and only if it intersects the silhouette in the image area.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/silhouette-rays.png?raw=true)
+![Fig.2](/assets/img/post_assest/silhouette-rays.png)
 
 ##### Convexity
 Problem: set of indicator functions $u: V \to \{0, 1\}$ is not convex.
@@ -101,7 +101,7 @@ Thresholding: You get an energy $E_{\text{thresh}}$ from the relaxed problem $E_
 
 The paper shows: thresholding can be performed in a way s.t. silhouette consistency is preserved.
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/viking-silhouette-reconstruction.png?raw=true)
+![Fig.3](/assets/img/post_assest/viking-silhouette-reconstruction.png)
 
 ### Multi-view Texture Reconstruction [Goldlücke & Cremers, ICCV 2009]
 Motivation: The things we saw above could also (and more precisely) be done with a laser scanner. What laser scanners *cannot* capture, but cameras can, are colors.
@@ -122,7 +122,7 @@ Regularization constant $\lambda$ is typically very small. $b$ represents a line
 
 Advantage: this cost function is convex!
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/bunny-texture-reconstruction.png?raw=true)
+![Fig.4](/assets/img/post_assest/bunny-texture-reconstruction.png)
 
 Important: the color includes the shading effects.
 
@@ -138,7 +138,7 @@ How can we hallucinate details that aren't there in the input image?
 
 Another advantage of cameras vs. laser scanners: reconstruct actions over time filmed with multiple cameras.
 
-![Fig.5](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/rope-jumping-MV-video.png?raw=true)
+![Fig.5](/assets/img/post_assest/rope-jumping-MV-video.png)
 
 Some interesting applications:
 - video conferencing with full 3D model of speaker

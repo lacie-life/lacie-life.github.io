@@ -29,7 +29,7 @@ render_with_liquid: false
 - Learning by doing, by active engagement and not passive listening
 - Smart != success; <b> passion + persistence = success </b>
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/learning-how-to-learn-1.png?raw=true)
+![Fig.1](/assets/img/post_assest/learning-how-to-learn-1.png)
 
 ## Chunking
 
@@ -38,7 +38,7 @@ render_with_liquid: false
 - the first time you actually understand = the first time you can actually do it yourself
 - learning = chunks ( <b> how </b> to do something) + context ( <b> when </b> to/not to use it)
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/learning-how-to-learn-2.png?raw=true)
+![Fig.2](/assets/img/post_assest/learning-how-to-learn-2.png)
 
 ## Illusions of competence
 
@@ -48,7 +48,7 @@ render_with_liquid: false
 - Tests yourself= recall
 - Interleaving is a great way to master a new subject (jump between different problems/situations, use different techniques/strategies)
 
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/learning-how-to-learn-3.png?raw=true)
+![Fig.3](/assets/img/post_assest/learning-how-to-learn-3.png)
 
 ## Focused learning
 
@@ -59,4 +59,4 @@ render_with_liquid: false
 - Planning your quitting time is as important as planning your working time
 - Try to work on the most important and most disliked task first
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/learning-how-to-learn-4.png?raw=true)
+![Fig.4](/assets/img/post_assest/learning-how-to-learn-4.png)

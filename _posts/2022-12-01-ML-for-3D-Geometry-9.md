@@ -39,7 +39,7 @@ Tracked human actors with motion capture. Learnt graph representation:
 
 based on input texts ("watch-TV+restfeet-stool"), generate interaction snapshot.
 
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/pigraphs.png?raw=true)
+![Fig.1](/assets/img/post_assest/pigraphs.png)
 
 Limitation: very limited because of the small training set.
 
@@ -47,7 +47,7 @@ Limitation: very limited because of the small training set.
 #### iMapper [Monspart et al. '18]
 Get RGB video as input; Generates synthesized scene with human motion on a skeleton.
 
-![Fig.2](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/iMapper-input-output.png?raw=true)
+![Fig.2](/assets/img/post_assest/iMapper-input-output.png)
 
 Training: with short interaction videos (*scenelests*) from PiGraph data.
 First fit the skeleton statically, then perform a *scenelet fitting* using the database, then refine.
@@ -76,7 +76,7 @@ More or less trying to achieve the same as the previous one (also uses SMPL-X).
 
 
 ## Predicting human motion
-![Fig.3](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/predict-human-motion.png?raw=true)
+![Fig.3](/assets/img/post_assest/predict-human-motion.png)
 
 #### Human motion prediction with scene context [Cao et al. '20]
 Input: image + 2D pose history, Sample possible 2D destinations and predict the 3D path to the destinations.
@@ -101,7 +101,7 @@ Multi-modal prediction distribution: e.g. left hand maybe be passing or close to
 
 Achieved using attention (over previous predictions). Then decodes into 3d heatmap (aka probability distribution).
 
-![Fig.4](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/forecasting-characteristic-poses.png?raw=true)
+![Fig.4](/assets/img/post_assest/forecasting-characteristic-poses.png)
 
 ## Simulation Environments
 Virtual 3D environments for training/testing AI agents

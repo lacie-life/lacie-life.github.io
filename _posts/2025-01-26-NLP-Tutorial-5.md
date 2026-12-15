@@ -35,7 +35,7 @@ through the network, and computations occur at
 each layer, generating predictions. It’s similar to
 information flowing from input to output.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-1.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-1.png)
 
 ### Backward Propagation
 
@@ -51,7 +51,7 @@ The chain rule plays a pivotal role here, allowing
 the network to attribute the loss to specific
 weights, enabling fine-tuning for better accuracy.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-2.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-2.png)
 
 ### Gradient Descent
 
@@ -75,7 +75,7 @@ network’s overall error to individual weights.
 This decomposition is vital for making nuanced adjustments during
 training.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-3.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-3.png)
 
 ## Importance of Sequences in NLP Tasks
 
@@ -149,7 +149,7 @@ efficient and reducing the number of parameters.
 
 ### RNN Architecture
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-4.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-4.png)
 
 Vector h — is the output of the hidden state after the
 activation function has been applied to the hidden
@@ -163,7 +163,7 @@ zeroth h vector will always start as a vector of 0’s
 because the algorithm has no information preceding
 the first element in the sequence.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-5.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-5.png)
 
 The hidden state at t=2, takes as input the output from t-1 and x at t.
 Matrices Wx, Wy, Wh — are the weights of the RNN architecture which are shared
@@ -171,7 +171,7 @@ throughout the entire network. The model weights of Wx at t=1 are the exact same
 weights of Wx at t=2 and every other time step. Vector xᵢ — is the input to each hidden state
 where i=1, 2,…, n for each element in the input sequence
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-6.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-6.png)
 
 The hidden nodes are a concatenation of the previous state’s output weighted by the
 weight matrix Wh and the input x weighted by the weight matrix Wx. The tanh function is
@@ -222,7 +222,7 @@ network’s memory management.
 
 ### LSTM Architecture
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-7.jpeg?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-7.jpeg)
 
 Input Gate: Determines which values from the input
 should be used to modify the memory.
@@ -293,7 +293,7 @@ the information from the previous state should be
 carried over to the current state. It is a blend of the
 forget and input gates found in LSTMs.
 
-![image](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/nlp/part-5-8.png?raw=true)
+![image](/assets/img/post_assest/nlp/part-5-8.png)
 
 Reset Gate: It determines how much of the past
 information to forget, effectively allowing the model

@@ -46,7 +46,7 @@ An arbitrary group $G$ has a *matrix representation* if there is an injective gr
 	* $SE(3)$ are the 3-dim. **rigid-body motions**
 
 ##### Relationships between groups
-![Fig.1](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/matrix-groups-summary.png?raw=true)
+![Fig.1](/assets/img/post_assest/matrix-groups-summary.png)
 
 
 ### Kernel and Rank

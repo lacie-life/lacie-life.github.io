@@ -12,7 +12,7 @@ render_with_liquid: false
 
 [3D Object Detection for Autonomous Driving: A Comprehensive Survey](https://arxiv.org/abs/2206.09474)
 
-![overview](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/overview.JPG?raw=true)
+![overview](/assets/img/post_assest/3d-detection/overview.JPG)
 
 # 1. Data Source for 3D Object Detection
 
@@ -117,13 +117,13 @@ render_with_liquid: false
 
 ## 2.1. LiDAR-based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/lidarmap.JPG)
+![](/assets/img/post_assest/3d-detection/lidarmap.JPG)
 
 A chronological overview of the most prestigious LiDAR-based 3D object detection methods.
 
 ### 2.1.1. Point-based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/point.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/point.JPG)
 
 A general point-based detection framework contains a point-based backbone network and a prediction head. The point-based backbone consists of several blocks for point cloud
 sampling and feature learning, and the prediction head directly estimates 3D bounding boxes from the candidate points.
@@ -170,7 +170,7 @@ sampling and feature learning, and the prediction head directly estimates 3D bou
 
 ### 2.1.2. Grid-based 3D Object Detection (Voxel and Pillars)
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/grid.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/grid.JPG)
 
 The grid-based approaches rasterize point cloud into
 3 grid representations: voxels, pillars, and bird’s-eye view (BEV) feature maps. 2D convolutional neural networks or 3D
@@ -283,7 +283,7 @@ Convolutional Neural Networks [(ICRA 17)](http://www.cvlibs.net/projects/autonom
 
 ### 2.1.3. Point-voxel based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/pv.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/pv.JPG)
 
 Single-stage point-voxel detection framework fuses
 point and voxel features in the backbone network. Two-stage point-voxel detection framework first generates 3D object
@@ -353,7 +353,7 @@ proposals with a voxel-based 3D detector, and then refines these proposals using
 
 ### 2.1.4. Range-based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/range.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/range.JPG)
 
 The first category of range-based approaches directly predicts
 3D objects from pixels in range images, with standard 2D
@@ -389,7 +389,7 @@ and then detects 3D objects from the transformed view.
 
 ### 2.1.5. Anchor-based 3D object detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/anchor.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/anchor.JPG)
 
 3D anchor boxes are placed at each BEV grid cell. Those anchors
 that have high IoUs with ground truths are selected as
@@ -399,7 +399,7 @@ are predicted by bin-based classification and regression.
 
 ### 2.1.6. Anchor-free 3D object detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/anchorfree.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/anchorfree.JPG)
 
 The anchor-free
 learning targets can be assigned to diverse views, including
@@ -408,7 +408,7 @@ parameters are predicted directly from the positive samples.
 
 ## 2.2 Camera-based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/cameramap.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/cameramap.JPG)
 
 A chronological overview of the camera-based 3D object detection methods.
 
@@ -416,7 +416,7 @@ A chronological overview of the camera-based 3D object detection methods.
 
 - <b> Image only </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/imageonly.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/imageonly.JPG)
 
 Single-stage anchor-based approaches
 predict 3D object parameters leveraging both image features
@@ -429,7 +429,7 @@ the 3D space by predicting 3D object parameters from the
 
 - <b> Depth-assisted </b> 
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/depth.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/depth.JPG)
 
 Depth-image based approaches obtain
 depth-aware image features by fusing information from both the RGB image and the depth image. Pseudo-LiDAR based
@@ -439,7 +439,7 @@ apply a 2D neural network on the coordinate map for detection.
 
 - <b> Prior-guided monocular </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/prior.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/prior.JPG)
 
 Prior-guided approaches leverage object shape priors, geometric priors, segmentation and temporal constrains to help detect 3D objects.
 
@@ -731,7 +731,7 @@ image, wireframe 3D shape, ground.
 
 ### 2.2.2. Stereo-based 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/stereo.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/stereo.JPG)
 
 2D-detection based methods first generate a pair of 2D
 proposals from the left and right image respectively, and then estimate 3D object parameters from the paired proposals.
@@ -808,7 +808,7 @@ for detection.
 
 ## 2.3 Multi-modal 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/fusionmap.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/fusionmap.JPG)
 
 A chronological overview of the most prestigious multi-modal 3D object detection methods.
 
@@ -816,7 +816,7 @@ A chronological overview of the most prestigious multi-modal 3D object detection
 
 <b> Early Fusion </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/early.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/early.JPG)
 
 Early-fusion approaches enhance point cloud
 features with image information before they are passed through a LiDAR-based 3D object detector. In region-level
@@ -828,7 +828,7 @@ cloud is finally passed through a LiDAR detector for 3D object detection.
 
 <b> Intermediate Fusion </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/inter.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/inter.JPG)
 
 Intermediate fusion approaches aim to
 conduct multi-modal fusion at the intermediate steps of a 3D object detection pipeline. In backbone networks, pixel-to-point
@@ -840,7 +840,7 @@ features are finally fused to refine the 3D object proposals for detection.
 
 <b> Late Fusion </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/late.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/late.JPG)
 
 Late-fusion based approaches operate on the
 outputs, i.e. 3D and 2D bounding boxes, generated from a LiDAR-based 3D object detector and an image-based 2D object
@@ -984,13 +984,13 @@ detector respectively. 3D boxes and 2D boxes are combined together and fused to 
 
 # 3. Temporal 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/temporalmap.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/temporalmap.JPG)
 
 A chronological overview of the most prestigious temporal 3D object detection methods.
 
 <b> 3D object detection from LiDAR sequences </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/lidarseq.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/lidarseq.JPG)
 
 In temporal 3D object detection from LiDAR sequences, diverse temporal aggregation modules
 are employed to fuse features and object proposals from
@@ -998,7 +998,7 @@ multi-frame point clouds.
 
 <b> 3D object detection from streaming data </b>
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/stream.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/stream.JPG)
 
 Detection from streaming data is conducted on each LiDAR
 packet before the scanner produces a complete sweep. 
@@ -1067,7 +1067,7 @@ packet before the scanner produces a complete sweep.
 
 ## 4.1. Domain Adaptation for 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/da.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/da.JPG)
 
 In real-world applications, 3D object detectors suffer from severe domain gaps across different datasets, sensors, and weather conditions.
 
@@ -1121,7 +1121,7 @@ In real-world applications, 3D object detectors suffer from severe domain gaps a
 
 ## 4.2. Weakly-supervised 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/weak.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/weak.JPG)
 
 Weakly-supervised approaches learn to
 detect 3D objects with weak supervisory signals. 
@@ -1158,7 +1158,7 @@ detect 3D objects with weak supervisory signals.
 
 ## 4.3. Semi-supervised 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/semi.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/semi.JPG)
 
 Semi-supervised approaches first pretrain
 a 3D detector on the labeled data, and then use the
@@ -1178,7 +1178,7 @@ to further boost the detection performance.
 
 ## 4.4. Self-supervised 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/self.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/self.JPG)
 
 Self-supervised approaches first pre-train
 a 3D detector on the unlabeled data in a self-supervised
@@ -1202,7 +1202,7 @@ manner, and then fine-tune the detector on the labeled data.
 
 ## 5.1. End-to-end Learning for Autonomous Driving
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/end.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/end.JPG)
 
 End-to-end autonomous driving aims to integrate all
 tasks in autonomous driving, e.g. perception, prediction, planning, control, mapping, localization, into a unified framework
@@ -1378,7 +1378,7 @@ and learn these tasks in an end-to-end manner.
 
 ## 5.4. Cooperative 3D Object Detection
 
-![](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/3d-detection/coopr.JPG?raw=true)
+![](/assets/img/post_assest/3d-detection/coopr.JPG)
 
 In collaborative 3D object detection, different
 vehicles can communicate with each other to obtain a more

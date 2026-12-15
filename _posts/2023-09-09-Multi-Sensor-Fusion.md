@@ -74,7 +74,7 @@ plenty of research concentrates on how to effectively represent the features of 
 strategies used by related algorithms is helpful for further
 research of fusion algorithms design.
 
-![The fusion methodology](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-1.png?raw=true)
+![The fusion methodology](/assets/img/post_assest/sensor-1.png)
 
 We first summarize the fusion strategies into two types,
 as symmetrical fusion and asymmetric fusion, according to
@@ -103,7 +103,7 @@ The data–data fusion is carried out <b> based on the spatial correspondence am
 data are <b> spatially transformed into the same coordinate system for fusion </b>, and then single-modal data are augmented
 and further processed as input to subsequent modules.
 
-![ A data–data fusion strategy architecture. RGB: red–green–blue; FOV: field of view](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-2.png?raw=true)
+![ A data–data fusion strategy architecture. RGB: red–green–blue; FOV: field of view](/assets/img/post_assest/sensor-2.png)
 
 
 We believe that data–data fusion is easy to implement
@@ -112,7 +112,7 @@ this kind of fusion provides algorithms the possibility to
 extract more discriminative semantic information after a
 further encoding process.
 
-![An example data–data fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-3.png?raw=true)
+![An example data–data fusion architecture](/assets/img/post_assest/sensor-3.png)
 
 ### 2.2.2. Feature–Feature Fusion
 
@@ -121,7 +121,7 @@ are projected into the same coordinate system for fusion </b> ,
 such as projecting the point cloud features into the image
 space, and fused with image features through simply addition or concatenation.
 
-![A feature–feature fusion strategy architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-4.png?raw=true)
+![A feature–feature fusion strategy architecture](/assets/img/post_assest/sensor-4.png)
 
 We believe that feature–feature fusion can realize the
 combination of different modal semantic information at the
@@ -132,7 +132,7 @@ a high degree of coupling of multi-sensor branches; thus,
 all branches need to be trained and tuned together, which
 makes the modification of the model more difficult.
 
-![An example feature–feature fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-5.png?raw=true)
+![An example feature–feature fusion architecture](/assets/img/post_assest/sensor-5.png)
 
 
 ### 2.2.3. Result–Result Fusion
@@ -140,7 +140,7 @@ makes the modification of the model more difficult.
 The result–result fusion <b> uses an additional model or rulebased strategy to fuse the independent perceptual results
 of each modal branch and gets the final result after an integration process </b>.
 
-![ A result–result fusion strategy architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-6.png?raw=true)
+![ A result–result fusion strategy architecture](/assets/img/post_assest/sensor-6.png)
 
 We believe that the fusion step of result–result fusion
 is independent of the encoding process of multimodal
@@ -151,7 +151,7 @@ not fully utilize the opportunity to perform a deeper fusion
 of various types of data at the feature level and generate
 higher-level features.
 
-![An example result–result fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-7.png?raw=true)
+![An example result–result fusion architecture](/assets/img/post_assest/sensor-7.png)
 
 
 ## 2.3. Asymmetric Fusion Strategies
@@ -169,7 +169,7 @@ The data–feature fusion uses the encoded features of one
 modality to enhance the raw data of other modalities, and
 the augmented data are processed to obtain the final perceptual result, which is actually the data of the dominant modality. 
 
-![A data–feature fusion strategy architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-8.png?raw=true)
+![A data–feature fusion strategy architecture](/assets/img/post_assest/sensor-8.png)
 
 We believe that the advantage of data–feature fusion
 is that the encoding process of different modalities is arranged sequentially; the coupling
@@ -183,7 +183,7 @@ lower than that of feature–feature
 fusion, and the final effect of the algorithm depends more
 on the performance of the latter enhanced branch.
 
-![An example data–feature fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-9.png?raw=true)
+![An example data–feature fusion architecture](/assets/img/post_assest/sensor-9.png)
 
 ### 2.3.2. Feature–Result Fusion
 
@@ -194,7 +194,7 @@ from all branches. After feature selection, features are
 fused and input to the second-stage modules for further
 perception refinement </b>.
 
-![A feature–result fusion strategy architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-10.png?raw=true)
+![A feature–result fusion strategy architecture](/assets/img/post_assest/sensor-10.png)
 
 We believe that in the feature–result fusion, the branch
 that provides the one-stage resultant data can be partially
@@ -206,7 +206,7 @@ selected features. To conduct results refinement in the second
 stage often requires multiple branches to be trained together,
 and thus, the model becomes more complex. 
 
-![An example feature–result fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-11.png?raw=true)
+![An example feature–result fusion architecture](/assets/img/post_assest/sensor-11.png)
 
 ### 2.3.3. Data–Result Fusion
 
@@ -216,7 +216,7 @@ other branches for feature selection or raw data selection
 based on the corresponding spatial region. The enhanced
 raw data or feature is then processed for final perception </b>.
 
-![A data–result fusion strategy architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-12.png?raw=true)
+![A data–result fusion strategy architecture](/assets/img/post_assest/sensor-12.png)
 
 We argue that the pros and cons of data–result fusion are
 similar to feature–result fusion, and the branch that provides raw data is more efficient since the feature encoding
@@ -225,7 +225,7 @@ because the encoded features tend to be rich in information
 with wider receptive fields, and the selection of data from
 raw data relatively filters out more information that might be useful for subsequent processing.
 
-![An example data–result fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-13.png?raw=true)
+![An example data–result fusion architecture](/assets/img/post_assest/sensor-13.png)
 
 ### 2.3.4. Result-Selecttive Fusion
 
@@ -234,17 +234,17 @@ represented by the proposals are used as the data range of
 other modalities for raw data selection. The filtered data
 are then input to the latter network for efficient processing </b>.
 
-![A result-selective fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-14.png?raw=true)
+![A result-selective fusion architecture](/assets/img/post_assest/sensor-14.png)
 
 We believe that the coupling of each modal branch in
 the result-selective fusion is low, and due to the raw data
 selection, the latter branch becomes more efficient but might lose some vital information at the same time.
 
-![An example result-selective fusion architecture](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-15.png?raw=true)
+![An example result-selective fusion architecture](/assets/img/post_assest/sensor-15.png)
 
 ## 2.4. Summary
 
-![ A timeline of image and point cloud fusion methods and their corresponding fusion levels](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-16.png?raw=true)
+![ A timeline of image and point cloud fusion methods and their corresponding fusion levels](/assets/img/post_assest/sensor-16.png)
 
 # 3. Multi-Sensor Fusion for Cooperative Perception
 
@@ -259,7 +259,7 @@ necessity for effectively reducing the incidence of traffic accidents and improv
 
 The current two collaborative perception infrastructures are summarized, with the overall system logic schematic, in Figure below. 
 
-![The infrastructure of the two types of collaborative perception of V2V/V2I based on multi-sensor fusion, including various types of sensor devices, roadside computing units, roadside signal lights, and communication protocols.](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-17.png?raw=true)
+![The infrastructure of the two types of collaborative perception of V2V/V2I based on multi-sensor fusion, including various types of sensor devices, roadside computing units, roadside signal lights, and communication protocols.](/assets/img/post_assest/sensor-17.png)
 
 We draw the pipeline structure of
 multi-sensor fusion collaborative perception,
@@ -270,7 +270,7 @@ types of 2D image and 3D point cloud data, and multisensor coperception fusion s
 based on the multi-sensor fusion classification strategy
 proposed in this article.
 
-![A typical multi-sensor cooperative perception pipeline structure](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-18.png?raw=true)
+![A typical multi-sensor cooperative perception pipeline structure](/assets/img/post_assest/sensor-18.png)
 
 ## 3.1. V2V Collaborative Perception
 
@@ -294,7 +294,7 @@ pipeline can be easily integrated with existing 3D lidar
 detectors and achieve outstanding performance even
 with large compression rates.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-19.png?raw=true)
+![img](/assets/img/post_assest/sensor-19.png)
 
 [Chen et al.](https://arxiv.org/abs/1909.06459) propose
 a <b> point cloud feature-based collaborative perception
@@ -306,7 +306,7 @@ of network congestion. Experimental results show that
 better detection results can be achieved by fusing features.
 Specifically, the accuracy within 20 m and at long distances is improved by about 10% and 30%, and the edge computing communication delay at lower speeds is shorter.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-21.png?raw=true)
+![img](/assets/img/post_assest/sensor-21.png)
 
 [Wang et al.](https://arxiv.org/abs/2008.07519) adopt V2V communication to improve
 the perception and motion prediction performance of
@@ -320,7 +320,7 @@ all nearby autonomous vehicles and intelligently combine information from differ
 network structure achieves high accuracy while meeting
 the communication bandwidth requirements.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-20.png?raw=true)
+![img](/assets/img/post_assest/sensor-20.png)
 
 V2VNet has three main stages: 
 
@@ -338,12 +338,12 @@ PV-RCNN, Fusion PV-RCNN (FPV-RCNN) </b>, for collective perception. The paper ma
 improving the perception accuracy and safety of AD. The
 FPV-RCNN method not only outperforms the perceptual performance of the method using BEV feature fusion but also reduces the data size of CPM communication transmission.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-22.png?raw=true)
+![img](/assets/img/post_assest/sensor-22.png)
 
 [Marvasti et al.](https://arxiv.org/abs/2002.08440) propose a method for <b> collaborative object detection using lidar sensor data by introducing the concept of feature sharing for cooperative object detection </b>. By sharing part of the processed data, the main data part refers to features derived from the middle layers of deep neural networks to better understand the data among environmental cooperative vehicles while maintaining a balance between
 the computational and communication loads.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-23.png?raw=true)
+![img](/assets/img/post_assest/sensor-23.png)
 
 [Xu et al.](https://arxiv.org/abs/2203.10638) propose <b> a unified transformer architecture (V2X-ViT) for V2X collaborative perception, which efficiently fuses information from agents (i.e., vehicles and infrastructure) </b>. V2X-ViT consists of alternating layers
 of heterogeneous multiagent self-attention and multiscale
@@ -354,9 +354,9 @@ structure creates a large-scale OPV2V collaborative dataset
 with CARLA and OpenCDA for robust 3D object detection
 even in harsh noisy environments.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-24.png?raw=true)
+![img](/assets/img/post_assest/sensor-24.png)
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-25.png?raw=true)
+![img](/assets/img/post_assest/sensor-25.png)
 
 ## 3.2. V2I Collaborative Perception
 
@@ -393,7 +393,7 @@ only provide high-level reasoning for improving safety, such as abnormal behavio
 but also contribute to global planning and control, such as traffic
 flow prediction and adaptive traffic signal control.
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-26.png?raw=true)
+![img](/assets/img/post_assest/sensor-26.png)
 
 [Duan et al.](https://ieeexplore.ieee.org/document/9495350) propose a framework, <b> RGB-PVRCNN, to improve
 the environment perception capability of autonomous vehicles at intersections by utilizing
@@ -478,7 +478,7 @@ taxonomy of fusion strategies proposed in this article.
 
 ## 4.2. Datasets of Multimodal Fusion and Cooperative Perception
 
-![img](https://github.com/lacie-life/lacie-life.github.io/blob/main/assets/img/post_assest/sensor-27.png?raw=true)
+![img](/assets/img/post_assest/sensor-27.png)
 
 ## 4.3. Challenges of Cooperative Perception
 
