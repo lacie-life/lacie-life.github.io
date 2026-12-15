@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Reinforcement Learning Algorithms - [Part 1]
 
 ## An introduction to RL
 

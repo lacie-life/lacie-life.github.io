@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Paper note - [Week 6]
 
 ## [A customized residual neural network and bi-directional gated recurrent unit-based automatic speech recognition model](https://doi.org/10.1016/j.eswa.2022.119293)
 

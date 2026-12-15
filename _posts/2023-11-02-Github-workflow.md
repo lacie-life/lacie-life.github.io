@@ -10,7 +10,7 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Github workflow
+
 - Sync branch main 
 - Create new branch to work (create a name with meaning for everyone to know what we are doing)
 - git reset --hard HEAD^^^ 

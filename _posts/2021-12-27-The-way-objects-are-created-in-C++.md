@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# The way objects are created in C++
 
 ## Stack allocation 
 

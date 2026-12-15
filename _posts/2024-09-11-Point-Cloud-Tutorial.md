@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Point Cloud Processing
 
 ### Introduction
 

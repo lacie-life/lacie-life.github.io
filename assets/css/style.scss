@@ -4,3 +4,71 @@
 @import '{{ site.theme }}';
 
 /* append your custom style below */
+
+/* ---------- Reading layout ---------- */
+.post-content {
+  line-height: 1.75;
+
+  > p {
+    margin-bottom: 1.1rem;
+  }
+
+  /* section headings: clear separation, a hairline under h1/h2 */
+  h1,
+  h2 {
+    margin-top: 2.6rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--main-border-color);
+  }
+
+  h1 {
+    font-size: 1.55rem; /* a body h1 is a subtitle, not a second page title */
+  }
+
+  h3 {
+    margin-top: 1.9rem;
+  }
+
+  /* ---------- Images ---------- */
+  img {
+    border-radius: 6px;
+    max-height: 75vh;
+    object-fit: contain;
+  }
+
+  /* caption written as _text_ right below an image */
+  a.popup + em,
+  img + em {
+    margin-top: 0.35rem;
+    margin-bottom: 1.4rem;
+    line-height: 1.5;
+  }
+
+  /* ---------- Tables ---------- */
+  .table-wrapper > table {
+    font-size: 0.93rem;
+
+    th {
+      white-space: nowrap;
+    }
+  }
+
+  /* ---------- Blockquote / prompts ---------- */
+  blockquote[class^='prompt-'] {
+    margin: 1.4rem 0;
+  }
+}
+
+/* ---------- Math ---------- */
+/* long display equations scroll sideways on phones instead of overflowing the page */
+mjx-container[display='true'] {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.3rem 0;
+  margin: 1.2rem 0 !important;
+}
+
+mjx-container[display='true']::-webkit-scrollbar {
+  height: 4px;
+}

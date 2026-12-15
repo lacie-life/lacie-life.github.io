@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# DocumentDB
 
 ## 1. What Is Amazon DocumentDB (with MongoDB Compatibility)?
 

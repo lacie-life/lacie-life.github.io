@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Reinforcement Learning Algorithms - [Part 3]
 
 ## The OpenAI Gym API and Gymnasium
 

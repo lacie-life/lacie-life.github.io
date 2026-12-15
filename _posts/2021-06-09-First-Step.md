@@ -9,7 +9,6 @@ tags: [Note]
 render_with_liquid: false
 ---
 
-# OpenCV 4.2.0 with CUDA 10.2 and Qt support
 
 ## Install dependencies
 ```

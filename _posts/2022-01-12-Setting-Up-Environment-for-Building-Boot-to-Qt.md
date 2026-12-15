@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Setting Up Environment for Building Boot to Qt (Raspberri Pi 4)
 
 ## Google repo tools install
 

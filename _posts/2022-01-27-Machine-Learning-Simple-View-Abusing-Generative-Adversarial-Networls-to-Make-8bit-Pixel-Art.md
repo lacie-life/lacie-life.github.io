@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Machine Learning is Fun!: Abusing Generative Adversarial Networks to Make 8-bit Pixel Art
 
 Generative models allow a computer to create data — like photos, movies or music — by itself.
 

@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Pointers in C/C++ with Examples
 
 ## What are Pointers?
 

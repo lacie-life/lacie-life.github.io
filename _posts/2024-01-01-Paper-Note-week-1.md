@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Paper note - [Week 1]
 
 ## BEV-MODNet: Monocular Camera based Bird’s Eye View Moving Object Detection for Autonomous Driving
 [2021 IEEE Intelligent Transportation Systems Conference (ITSC)]

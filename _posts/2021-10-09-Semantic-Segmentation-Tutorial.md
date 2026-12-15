@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Semantic segmentation tutorial [Part 1 Image Segmentaion]
 
 ![Computer vision task](https://nanonets.com/blog/content/images/size/w1000/2020/08/59b6d0529299e.png)
 

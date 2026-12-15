@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Function Pointers in C and C++
 
 ## Define 
 

@@ -9,7 +9,6 @@ tags: [Theory]
 render_with_liquid: false
 ---
 
-# Object Oriented Programming
 
 ## What is object-oriented programming?
 

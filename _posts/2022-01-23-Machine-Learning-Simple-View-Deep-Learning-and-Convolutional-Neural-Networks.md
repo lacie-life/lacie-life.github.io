@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Machine Learning is Fun!: Deep Learning and Convolutional Neural Networks
 
 Are you tired of reading endless news stories about deep learning and not really knowing what that means? Let’s change that!
 

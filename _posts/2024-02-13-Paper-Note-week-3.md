@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Paper note - [Week 3]
 
 ## [Monocular 3D Vehicle Detection Using Uncalibrated Traffic Cameras through Homography](https://arxiv.org/pdf/2103.15293.pdf)
 

@@ -9,7 +9,6 @@ tags: [Note]
 render_with_liquid: false
 ---
 
-# Main Challenges of Machine Learning
 
 ## "Bad Data"
 

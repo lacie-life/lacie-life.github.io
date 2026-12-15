@@ -10,7 +10,6 @@ img_path: /assets/img/post_assest/pvo/
 render_with_liquid: false
 ---
 
-# Reinforcement Learning Algorithms - Value-based methods - [Part 5]
 
 ## Tabular Learning and the Bellman Equation
 

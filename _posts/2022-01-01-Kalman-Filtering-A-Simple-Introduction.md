@@ -9,7 +9,6 @@ tags: [Theory]
 render_with_liquid: false
 ---
 
-# Kalman Filtering: A Simple Introduction
 
 *If a dynamic system is linear and with Gaussian noise, the optimal estimator of the hidden states is the Kalman Filter.*
 

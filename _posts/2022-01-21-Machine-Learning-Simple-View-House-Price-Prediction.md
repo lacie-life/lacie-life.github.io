@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Machine Learning is Fun: Predicting housing prices
 
 [Source](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 

@@ -9,7 +9,6 @@ tags: [Tutorial]
 render_with_liquid: false
 ---
 
-# Machine Learning is Fun!: Using Machine Learning to generate Super Mario Maker levels
 
 [Source](https://medium.com/@ageitgey/machine-learning-is-fun-part-2-a26a10b68df3)
 

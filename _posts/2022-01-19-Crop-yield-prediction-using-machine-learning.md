@@ -9,8 +9,6 @@ tags: [Paper]
 render_with_liquid: false
 ---
 
-# Crop yield prediction using machine learning: A systematic literature review
-
 
 ## Machine Learning
 
