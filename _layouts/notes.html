@@ -22,7 +22,9 @@ every post is listed by date in <a href="{{ '/archives/' | relative_url }}">Arch
     {% endif %}
     <ol class="series-list">
       {% for p in items %}
-        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+        {% assign short = p.title %}
+        {% if short contains '] - ' %}{% assign short = short | split: '] - ' | last %}{% endif %}
+        <li><a href="{{ p.url | relative_url }}" title="{{ p.title }}">{{ short }}</a></li>
       {% endfor %}
     </ol>
   {% endif %}

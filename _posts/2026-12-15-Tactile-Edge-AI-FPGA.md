@@ -16,7 +16,6 @@ mermaid: true
 render_with_liquid: false
 ---
 
-# Tactile Edge AI on FPGA: Simulating It from A to Z on WSL2
 
 ## Introduction
 

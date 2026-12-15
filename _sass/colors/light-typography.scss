@@ -6,24 +6,24 @@
   /* Framework color */
   --main-bg: white;
   --mask-bg: #c1c3c5;
-  --main-border-color: #f3f3f3;
+  --main-border-color: #eceff3;
 
   /* Common color */
-  --text-color: #34343c;
-  --text-muted-color: #757575;
-  --heading-color: black;
-  --label-color: #4d4d5b;
-  --blockquote-border-color: #eeeeee;
-  --blockquote-text-color: #757575;
-  --link-color: #0153ab;
-  --link-underline-color: #dee2e6;
+  --text-color: #2e3338;
+  --text-muted-color: #6b7480;
+  --heading-color: #14181c;
+  --label-color: #4a5260;
+  --blockquote-border-color: #e3e7ec;
+  --blockquote-text-color: #6b7480;
+  --link-color: #0a7287;
+  --link-underline-color: rgba(10, 114, 135, 0.28);
   --button-bg: #ffffff;
-  --btn-border-color: #e9ecef;
+  --btn-border-color: #e6e9ee;
   --btn-backtotop-color: #686868;
   --btn-backtotop-border-color: #f1f1f1;
   --btn-box-shadow: #eaeaea;
   --checkbox-color: #c5c5c5;
-  --checkbox-checked-color: #07a8f7;
+  --checkbox-checked-color: #0a7287;
   --img-bg: radial-gradient(
     circle,
     rgb(255, 255, 255) 0%,
@@ -37,57 +37,57 @@
   );
 
   /* Sidebar */
-  --site-title-color: rgb(113, 113, 113);
-  --site-subtitle-color: #717171;
-  --sidebar-bg: #f6f8fa;
-  --sidebar-muted-color: #545454;
-  --sidebar-active-color: #1d1d1d;
-  --sidebar-hover-bg: rgb(223, 233, 241, 0.64);
+  --site-title-color: #14181c;
+  --site-subtitle-color: #6b7480;
+  --sidebar-bg: #f5f7f9;
+  --sidebar-muted-color: #59616c;
+  --sidebar-active-color: #0a7287;
+  --sidebar-hover-bg: rgba(10, 114, 135, 0.07);
   --sidebar-btn-bg: white;
-  --sidebar-btn-color: #8e8e8e;
+  --sidebar-btn-color: #6b7480;
   --avatar-border-color: white;
 
   /* Topbar */
-  --topbar-bg: rgb(255, 255, 255, 0.7);
-  --topbar-text-color: rgb(78, 78, 78);
-  --search-wrapper-border-color: rgb(240, 240, 240);
+  --topbar-bg: rgba(255, 255, 255, 0.85);
+  --topbar-text-color: #3d444c;
+  --search-wrapper-border-color: #e6e9ee;
   --search-tag-bg: #f8f9fa;
   --search-icon-color: #c2c6cc;
-  --input-focus-border-color: #b8b8b8;
+  --input-focus-border-color: #0a7287;
 
   /* Home page */
-  --post-list-text-color: dimgray;
+  --post-list-text-color: #4a5260;
   --btn-patinator-text-color: #555555;
   --btn-paginator-hover-color: var(--sidebar-bg);
   --btn-paginator-border-color: var(--sidebar-bg);
   --btn-text-color: #676666;
 
   /* Posts */
-  --toc-highlight: #47566c;
+  --toc-highlight: #0a7287;
   --btn-share-hover-color: var(--link-color);
   --card-bg: white;
-  --card-hovor-bg: #e2e2e2;
+  --card-hovor-bg: #f1f4f7;
   --card-shadow: rgb(104, 104, 104, 0.05) 0 2px 6px 0,
     rgba(211, 209, 209, 0.15) 0 0 0 1px;
-  --footnote-target-bg: lightcyan;
-  --tag-border: #dee2e6;
+  --footnote-target-bg: #e3f4f7;
+  --tag-border: #e1e5ea;
   --tag-shadow: var(--btn-border-color);
-  --tag-hover: rgb(222, 226, 230);
-  --tb-odd-bg: #fbfcfd;
-  --tb-border-color: #eaeaea;
+  --tag-hover: #eef2f5;
+  --tb-odd-bg: #fafbfc;
+  --tb-border-color: #eceff3;
   --dash-color: silver;
   --kbd-wrap-color: #bdbdbd;
   --kbd-text-color: var(--text-color);
   --kbd-bg-color: white;
-  --prompt-text-color: rgb(46, 46, 46, 0.77);
-  --prompt-tip-bg: rgb(123, 247, 144, 0.2);
-  --prompt-tip-icon-color: #03b303;
-  --prompt-info-bg: #e1f5fe;
-  --prompt-info-icon-color: #0070cb;
-  --prompt-warning-bg: rgb(255, 243, 205);
-  --prompt-warning-icon-color: #ef9c03;
-  --prompt-danger-bg: rgb(248, 215, 218, 0.56);
-  --prompt-danger-icon-color: #df3c30;
+  --prompt-text-color: rgba(30, 34, 38, 0.82);
+  --prompt-tip-bg: rgba(46, 160, 67, 0.09);
+  --prompt-tip-icon-color: #1a7f37;
+  --prompt-info-bg: rgba(10, 114, 135, 0.07);
+  --prompt-info-icon-color: #0a7287;
+  --prompt-warning-bg: rgba(212, 167, 44, 0.13);
+  --prompt-warning-icon-color: #b07d05;
+  --prompt-danger-bg: rgba(207, 34, 46, 0.08);
+  --prompt-danger-icon-color: #cf222e;
 
   [class^='prompt-'] {
     --link-underline-color: rgb(219, 216, 216);

@@ -175,3 +175,28 @@ mjx-container[display='true']::-webkit-scrollbar {
 .series-list li {
   margin-bottom: 0.2rem;
 }
+
+/* ---------- Sidebar ---------- */
+#sidebar {
+  border-right: 1px solid var(--main-border-color);
+
+  .site-title a {
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  .nav-item.active .nav-link {
+    font-weight: 600;
+  }
+}
+
+/* link lists: no underline, the list itself shows they are links */
+.series-list a,
+.landing-recent a,
+.project-links a {
+  border-bottom: none !important;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

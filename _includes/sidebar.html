@@ -26,7 +26,7 @@
 
   <ul class="nav flex-column flex-grow-1 w-100 ps-0">
     <!-- home -->
-    <li class="nav-item{% if page.layout == 'home' %}{{ " active" }}{% endif %}">
+    <li class="nav-item{% if page.layout == 'home' or page.layout == 'landing' %}{{ " active" }}{% endif %}">
       <a href="{{ '/' | relative_url }}" class="nav-link">
         <i class="fa-fw fas fa-home"></i>
         <span>{{ site.data.locales[include.lang].tabs.home | upcase }}</span>
