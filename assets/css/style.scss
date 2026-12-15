@@ -144,9 +144,23 @@ mjx-container[display='true']::-webkit-scrollbar {
     max-height: none;
   }
 
+  .project-img.fit-contain {
+    background: #ffffff;
+
+    img {
+      object-fit: contain;
+      padding: 0.5rem;
+    }
+  }
+
+  .project-paper {
+    font-size: 0.88rem;
+    color: var(--text-muted-color);
+    margin-bottom: 0.5rem;
+  }
+
   h3.card-title {
     font-size: 1.15rem;
-    margin-top: 0;
   }
 
   .card-text {
@@ -199,4 +213,10 @@ mjx-container[display='true']::-webkit-scrollbar {
   &:hover {
     text-decoration: underline;
   }
+}
+
+/* Chirpy gives #core-wrapper headings a 2.5rem top margin; not wanted inside cards */
+#core-wrapper .project-card h3.card-title {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
 }

@@ -32,7 +32,7 @@ refactor: false
 
   <h2>Projects</h2>
   <div class="row project-grid">
-    {% assign featured = site.data.projects | where: 'featured', true %}
+    {% assign featured = site.data.projects | where: 'featured', true | sort: 'order' %}
     {% for p in featured %}
       {% include project-card.html p=p %}
     {% endfor %}

@@ -1,9 +1,40 @@
-# Projects shown on the home page (featured: true) and on the Projects tab.
+# Projects shown on the home page (featured: true) and on the Projects tab, sorted by `order`.
+# Optional: paper (accepted venue), video, image_fit: contain (show the whole image instead of cropping).
+
+- title: Socially compliant navigation with MPPI (VSCBF)
+  summary: "Personal space around each pedestrian is modelled as an anisotropic, uncertainty-aware soft barrier inside MPPI control, so the robot keeps social distance without the freezing-robot problem of hard constraints. ROS 2 Humble, Navigation2, Gazebo with simulated crowds."
+  image: /assets/img/projects/vs-cbf.png
+  tags: [ROS 2, Nav2, MPPI, Control barrier functions, Social navigation]
+  code: https://github.com/AET-Automation-Engineer-Training/vs-cbf
+  video: https://www.youtube.com/playlist?list=PLJVh23tSYeJ_heGxY1AITG5Npxdda1Fy_
+  order: 1
+  featured: true
+
 - title: Tactile edge AI on FPGA
   summary: "A 3-axis tactile sensor stream classified by a multiplier-free reservoir and an int8 readout, written in Verilog and verified bit-exact against Python, step by step on WSL2 with open-source tools."
   image: /assets/img/post_assest/tactile-fpga/tactile-fpga-s1_signals.png
   tags: [FPGA, Verilog, Reservoir computing, Tactile sensing]
   code: https://github.com/lacie-life/tactile-fpga-example
   post: /posts/Tactile-Edge-AI-FPGA/
-  year: 2026
+  order: 2
+  featured: true
+
+- title: K-HybridRAG, constraint-based hybrid RAG
+  summary: "Advisory system for Vietnamese real estate: a BFO-grounded ontology, a QLoRA-tuned LLaMA-3 8B that turns listings into knowledge-graph triples, and Neo4j graph constraints checked as hard filters before semantic vector search, to stop the model from mixing up similar listings."
+  image: /assets/img/projects/k-hybridrag.png
+  image_fit: contain
+  tags: [RAG, LLM, Knowledge graph, Neo4j, QLoRA]
+  code: https://github.com/lacie-life/K-HybridRAG
+  paper: "Expert Systems, accepted 2026"
+  order: 3
+  featured: true
+
+- title: LibraAI, conversational book consultation
+  summary: "A lightweight assistant for book shopping: scheduled crawling of book data, a deterministic knowledge graph for authors, prices and categories, LightRAG retrieval, and small local LLMs served with Ollama."
+  image: /assets/img/projects/libraai.png
+  image_fit: contain
+  tags: [RAG, LightRAG, Ollama, E-commerce]
+  code: https://github.com/minehuogneee/LibraAI
+  paper: "Electronic Commerce Research, 2026"
+  order: 4
   featured: true

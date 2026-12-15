@@ -2,10 +2,10 @@
 layout: page
 ---
 
-<p>Small, reproducible projects: each one has a public repository with step-by-step tags and a write-up that explains the results.</p>
+<p>Research code and small reproducible projects, each with a public repository.</p>
 
 <div class="row project-grid">
-  {% assign projects = site.data.projects | sort: 'year' | reverse %}
+  {% assign projects = site.data.projects | sort: 'order' %}
   {% for p in projects %}
     {% include project-card.html p=p %}
   {% endfor %}
