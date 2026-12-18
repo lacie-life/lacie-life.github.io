@@ -2,6 +2,10 @@
 # `source` is shown on the Notes page and in a box at the top of every post of the series.
 # Leave `source` empty to show no attribution box.
 
+- title: Formal Logic for Human–Robot Tasks
+  match: ["-formal-logic-for-human-robot-tasks-"]
+  source: "A self-study series on task specification, verification, grounding, and human–robot collaboration. The articles link to the papers, tools, and labs used in the series."
+
 - title: Visual Odometry and Visual Algorithms
   match: ["-VO-VIO-"]
   source: "Lecture notes on *Vision Algorithms for Mobile Robotics* (Prof. Davide Scaramuzza, University of Zurich). Figures and part of the text come from the course material."
